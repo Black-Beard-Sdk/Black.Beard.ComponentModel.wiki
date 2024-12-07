@@ -5,6 +5,16 @@
 
 - [BusySession](#T-Bb-BusySession 'Bb.BusySession')
   - [#ctor(parent,parentInstance)](#M-Bb-BusySession-#ctor-Bb-IBusyService,System-String,System-Object,System-Action{Bb-BusySession}- 'Bb.BusySession.#ctor(Bb.IBusyService,System.String,System.Object,System.Action{Bb.BusySession})')
+  - [BusyStatus](#P-Bb-BusySession-BusyStatus 'Bb.BusySession.BusyStatus')
+  - [Instance](#P-Bb-BusySession-Instance 'Bb.BusySession.Instance')
+  - [Message](#P-Bb-BusySession-Message 'Bb.BusySession.Message')
+  - [ProgressPercent](#P-Bb-BusySession-ProgressPercent 'Bb.BusySession.ProgressPercent')
+  - [Title](#P-Bb-BusySession-Title 'Bb.BusySession.Title')
+  - [Add(action)](#M-Bb-BusySession-Add-System-Action{Bb-BusySession}- 'Bb.BusySession.Add(System.Action{Bb.BusySession})')
+  - [Close()](#M-Bb-BusySession-Close 'Bb.BusySession.Close')
+  - [Dispose()](#M-Bb-BusySession-Dispose 'Bb.BusySession.Dispose')
+  - [Run()](#M-Bb-BusySession-Run 'Bb.BusySession.Run')
+  - [Update(message,percent)](#M-Bb-BusySession-Update-System-String,System-Int32- 'Bb.BusySession.Update(System.String,System.Int32)')
 - [CultureProviderList](#T-Bb-ComponentModel-Attributes-CultureProviderList 'Bb.ComponentModel.Attributes.CultureProviderList')
   - [GetItems()](#M-Bb-ComponentModel-Attributes-CultureProviderList-GetItems 'Bb.ComponentModel.Attributes.CultureProviderList.GetItems')
 - [DataTranslation](#T-Bb-ComponentModel-Translations-DataTranslation 'Bb.ComponentModel.Translations.DataTranslation')
@@ -16,6 +26,8 @@
 - [DependOfAttribute](#T-Bb-ComponentModel-Attributes-DependOfAttribute 'Bb.ComponentModel.Attributes.DependOfAttribute')
   - [#ctor(type)](#M-Bb-ComponentModel-Attributes-DependOfAttribute-#ctor-System-Type- 'Bb.ComponentModel.Attributes.DependOfAttribute.#ctor(System.Type)')
 - [EnumerationProviderAttribute](#T-Bb-ComponentModel-Attributes-EnumerationProviderAttribute 'Bb.ComponentModel.Attributes.EnumerationProviderAttribute')
+- [EvaluatorEventArgs\`1](#T-Bb-EvaluatorEventArgs`1 'Bb.EvaluatorEventArgs`1')
+  - [#ctor(evaluator)](#M-Bb-EvaluatorEventArgs`1-#ctor-System-Func{`0,System-Object,System-Boolean},System-Action{`0,System-Object}- 'Bb.EvaluatorEventArgs`1.#ctor(System.Func{`0,System.Object,System.Boolean},System.Action{`0,System.Object})')
 - [ExposeClassAttribute](#T-Bb-ComponentModel-Attributes-ExposeClassAttribute 'Bb.ComponentModel.Attributes.ExposeClassAttribute')
   - [#ctor()](#M-Bb-ComponentModel-Attributes-ExposeClassAttribute-#ctor 'Bb.ComponentModel.Attributes.ExposeClassAttribute.#ctor')
   - [#ctor(context)](#M-Bb-ComponentModel-Attributes-ExposeClassAttribute-#ctor-System-String- 'Bb.ComponentModel.Attributes.ExposeClassAttribute.#ctor(System.String)')
@@ -41,6 +53,9 @@
   - [OrderPriority](#P-Bb-ComponentModel-Loaders-IApplicationBuilderInitializer-OrderPriority 'Bb.ComponentModel.Loaders.IApplicationBuilderInitializer.OrderPriority')
   - [Type](#P-Bb-ComponentModel-Loaders-IApplicationBuilderInitializer-Type 'Bb.ComponentModel.Loaders.IApplicationBuilderInitializer.Type')
 - [IBusyService](#T-Bb-IBusyService 'Bb.IBusyService')
+- [IFocusedService\`1](#T-Bb-IFocusedService`1 'Bb.IFocusedService`1')
+  - [FocusChange(sender,test)](#M-Bb-IFocusedService`1-FocusChange-System-Object,System-Func{`0,System-Object,System-Boolean}- 'Bb.IFocusedService`1.FocusChange(System.Object,System.Func{`0,System.Object,System.Boolean})')
+  - [FocusChange(sender,test,action)](#M-Bb-IFocusedService`1-FocusChange-System-Object,System-Func{`0,System-Object,System-Boolean},System-Action{`0,System-Object}- 'Bb.IFocusedService`1.FocusChange(System.Object,System.Func{`0,System.Object,System.Boolean},System.Action{`0,System.Object})')
 - [IInjectBuilder](#T-Bb-ComponentModel-IInjectBuilder 'Bb.ComponentModel.IInjectBuilder')
   - [FriendlyName](#P-Bb-ComponentModel-IInjectBuilder-FriendlyName 'Bb.ComponentModel.IInjectBuilder.FriendlyName')
   - [Type](#P-Bb-ComponentModel-IInjectBuilder-Type 'Bb.ComponentModel.IInjectBuilder.Type')
@@ -54,6 +69,8 @@
   - [Property](#P-Bb-ComponentModel-DataAnnotations-IListProvider-Property 'Bb.ComponentModel.DataAnnotations.IListProvider.Property')
   - [GetItems()](#M-Bb-ComponentModel-DataAnnotations-IListProvider-GetItems 'Bb.ComponentModel.DataAnnotations.IListProvider.GetItems')
   - [GetOriginalValue(item)](#M-Bb-ComponentModel-DataAnnotations-IListProvider-GetOriginalValue-Bb-ComponentModel-DataAnnotations-ListItem- 'Bb.ComponentModel.DataAnnotations.IListProvider.GetOriginalValue(Bb.ComponentModel.DataAnnotations.ListItem)')
+- [IProjectedService\`1](#T-Bb-IProjectedService`1 'Bb.IProjectedService`1')
+  - [FocusChange(sender,test)](#M-Bb-IProjectedService`1-FocusChange-System-Object,System-Func{`0,System-Object,System-Boolean}- 'Bb.IProjectedService`1.FocusChange(System.Object,System.Func{`0,System.Object,System.Boolean})')
 - [ITranslateContainer](#T-Bb-ComponentModel-Translations-ITranslateContainer 'Bb.ComponentModel.Translations.ITranslateContainer')
   - [Add(key)](#M-Bb-ComponentModel-Translations-ITranslateContainer-Add-Bb-ComponentModel-Translations-TranslatedKeyLabel- 'Bb.ComponentModel.Translations.ITranslateContainer.Add(Bb.ComponentModel.Translations.TranslatedKeyLabel)')
   - [Get(key,culture)](#M-Bb-ComponentModel-Translations-ITranslateContainer-Get-Bb-ComponentModel-Translations-TranslatedKeyLabel,System-Globalization-CultureInfo- 'Bb.ComponentModel.Translations.ITranslateContainer.Get(Bb.ComponentModel.Translations.TranslatedKeyLabel,System.Globalization.CultureInfo)')
@@ -154,7 +171,7 @@ Bb
 
 ##### Summary
 
-
+Initialize a new busy session
 
 ##### Parameters
 
@@ -162,6 +179,117 @@ Bb
 | ---- | ---- | ----------- |
 | parent | [Bb.IBusyService](#T-Bb-IBusyService 'Bb.IBusyService') |  |
 | parentInstance | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+
+<a name='P-Bb-BusySession-BusyStatus'></a>
+### BusyStatus `property`
+
+##### Summary
+
+Status of the busy session
+
+<a name='P-Bb-BusySession-Instance'></a>
+### Instance `property`
+
+##### Summary
+
+Instance processed in the session
+
+<a name='P-Bb-BusySession-Message'></a>
+### Message `property`
+
+##### Summary
+
+Current message of the busy session
+
+<a name='P-Bb-BusySession-ProgressPercent'></a>
+### ProgressPercent `property`
+
+##### Summary
+
+Progress percent of the session
+
+<a name='P-Bb-BusySession-Title'></a>
+### Title `property`
+
+##### Summary
+
+Title of the session
+
+<a name='M-Bb-BusySession-Add-System-Action{Bb-BusySession}-'></a>
+### Add(action) `method`
+
+##### Summary
+
+Append a new action to execute
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| action | [System.Action{Bb.BusySession}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.BusySession}') |  |
+
+<a name='M-Bb-BusySession-Close'></a>
+### Close() `method`
+
+##### Summary
+
+Close the session
+
+##### Returns
+
+
+
+##### Parameters
+
+This method has no parameters.
+
+<a name='M-Bb-BusySession-Dispose'></a>
+### Dispose() `method`
+
+##### Summary
+
+Dispose the session
+
+##### Parameters
+
+This method has no parameters.
+
+<a name='M-Bb-BusySession-Run'></a>
+### Run() `method`
+
+##### Summary
+
+Run the session
+
+##### Returns
+
+
+
+##### Parameters
+
+This method has no parameters.
+
+<a name='M-Bb-BusySession-Update-System-String,System-Int32-'></a>
+### Update(message,percent) `method`
+
+##### Summary
+
+Update the message form busy session
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| message | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+| percent | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') |  |
 
 <a name='T-Bb-ComponentModel-Attributes-CultureProviderList'></a>
 ## CultureProviderList `type`
@@ -257,6 +385,36 @@ Bb.ComponentModel.Attributes
 ##### Summary
 
 Enumeration provider attribute
+
+<a name='T-Bb-EvaluatorEventArgs`1'></a>
+## EvaluatorEventArgs\`1 `type`
+
+##### Namespace
+
+Bb
+
+##### Summary
+
+Event arguments for evaluator
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T |  |
+
+<a name='M-Bb-EvaluatorEventArgs`1-#ctor-System-Func{`0,System-Object,System-Boolean},System-Action{`0,System-Object}-'></a>
+### #ctor(evaluator) `constructor`
+
+##### Summary
+
+Initialize the evaluator event arguments
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| evaluator | [System.Func{\`0,System.Object,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{`0,System.Object,System.Boolean}') |  |
 
 <a name='T-Bb-ComponentModel-Attributes-ExposeClassAttribute'></a>
 ## ExposeClassAttribute `type`
@@ -490,6 +648,46 @@ Bb
 
 Busy service
 
+<a name='T-Bb-IFocusedService`1'></a>
+## IFocusedService\`1 `type`
+
+##### Namespace
+
+Bb
+
+##### Summary
+
+Project the focused object on target object
+
+<a name='M-Bb-IFocusedService`1-FocusChange-System-Object,System-Func{`0,System-Object,System-Boolean}-'></a>
+### FocusChange(sender,test) `method`
+
+##### Summary
+
+Project the object on focus
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| sender | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | object source |
+| test | [System.Func{\`0,System.Object,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{`0,System.Object,System.Boolean}') | Test to evaluate before change the focus |
+
+<a name='M-Bb-IFocusedService`1-FocusChange-System-Object,System-Func{`0,System-Object,System-Boolean},System-Action{`0,System-Object}-'></a>
+### FocusChange(sender,test,action) `method`
+
+##### Summary
+
+Project the object on focus
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| sender | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | object source |
+| test | [System.Func{\`0,System.Object,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{`0,System.Object,System.Boolean}') | Test to evaluate before change the focus |
+| action | [System.Action{\`0,System.Object}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{`0,System.Object}') | method to execute |
+
 <a name='T-Bb-ComponentModel-IInjectBuilder'></a>
 ## IInjectBuilder `type`
 
@@ -650,6 +848,31 @@ Return the new value that can be set in the property
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | item | [Bb.ComponentModel.DataAnnotations.ListItem](#T-Bb-ComponentModel-DataAnnotations-ListItem 'Bb.ComponentModel.DataAnnotations.ListItem') | ListItem source |
+
+<a name='T-Bb-IProjectedService`1'></a>
+## IProjectedService\`1 `type`
+
+##### Namespace
+
+Bb
+
+##### Summary
+
+Project the focused object on target object
+
+<a name='M-Bb-IProjectedService`1-FocusChange-System-Object,System-Func{`0,System-Object,System-Boolean}-'></a>
+### FocusChange(sender,test) `method`
+
+##### Summary
+
+Project the object on focus
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| sender | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | object source |
+| test | [System.Func{\`0,System.Object,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{`0,System.Object,System.Boolean}') | Test to evaluate before change the focus |
 
 <a name='T-Bb-ComponentModel-Translations-ITranslateContainer'></a>
 ## ITranslateContainer `type`

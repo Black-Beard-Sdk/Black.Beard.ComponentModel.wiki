@@ -25,10 +25,12 @@
   - [Union()](#M-ICSharpCode-Decompiler-TypeSystem-AccessibilityExtensions-Union-ICSharpCode-Decompiler-TypeSystem-Accessibility,ICSharpCode-Decompiler-TypeSystem-Accessibility- 'ICSharpCode.Decompiler.TypeSystem.AccessibilityExtensions.Union(ICSharpCode.Decompiler.TypeSystem.Accessibility,ICSharpCode.Decompiler.TypeSystem.Accessibility)')
 - [Accessor](#T-ICSharpCode-Decompiler-CSharp-Syntax-Accessor 'ICSharpCode.Decompiler.CSharp.Syntax.Accessor')
   - [Keyword](#P-ICSharpCode-Decompiler-CSharp-Syntax-Accessor-Keyword 'ICSharpCode.Decompiler.CSharp.Syntax.Accessor.Keyword')
+- [AccessorExtensions](#T-Bb-ComponentModel-Accessors-AccessorExtensions 'Bb.ComponentModel.Accessors.AccessorExtensions')
+  - [GetAccessors(type,strategy)](#M-Bb-ComponentModel-Accessors-AccessorExtensions-GetAccessors-System-Type,Bb-ComponentModel-Accessors-AccessorStrategyEnum- 'Bb.ComponentModel.Accessors.AccessorExtensions.GetAccessors(System.Type,Bb.ComponentModel.Accessors.AccessorStrategyEnum)')
 - [AccessorItem](#T-Bb-ComponentModel-Accessors-AccessorItem 'Bb.ComponentModel.Accessors.AccessorItem')
-  - [#ctor(memberTypeEnum)](#M-Bb-ComponentModel-Accessors-AccessorItem-#ctor-Bb-ComponentModel-Accessors-MemberTypeEnum- 'Bb.ComponentModel.Accessors.AccessorItem.#ctor(Bb.ComponentModel.Accessors.MemberTypeEnum)')
-  - [_accessors](#F-Bb-ComponentModel-Accessors-AccessorItem-_accessors 'Bb.ComponentModel.Accessors.AccessorItem._accessors')
+  - [#ctor(memberTypeEnum)](#M-Bb-ComponentModel-Accessors-AccessorItem-#ctor-Bb-ComponentModel-Accessors-MemberTypeEnum,Bb-ComponentModel-Accessors-AccessorStrategyEnum- 'Bb.ComponentModel.Accessors.AccessorItem.#ctor(Bb.ComponentModel.Accessors.MemberTypeEnum,Bb.ComponentModel.Accessors.AccessorStrategyEnum)')
   - [_lock](#F-Bb-ComponentModel-Accessors-AccessorItem-_lock 'Bb.ComponentModel.Accessors.AccessorItem._lock')
+  - [_strategyPropertiesAccessors](#F-Bb-ComponentModel-Accessors-AccessorItem-_strategyPropertiesAccessors 'Bb.ComponentModel.Accessors.AccessorItem._strategyPropertiesAccessors')
   - [CanRead](#P-Bb-ComponentModel-Accessors-AccessorItem-CanRead 'Bb.ComponentModel.Accessors.AccessorItem.CanRead')
   - [CanWrite](#P-Bb-ComponentModel-Accessors-AccessorItem-CanWrite 'Bb.ComponentModel.Accessors.AccessorItem.CanWrite')
   - [Category](#P-Bb-ComponentModel-Accessors-AccessorItem-Category 'Bb.ComponentModel.Accessors.AccessorItem.Category')
@@ -43,14 +45,16 @@
   - [Name](#P-Bb-ComponentModel-Accessors-AccessorItem-Name 'Bb.ComponentModel.Accessors.AccessorItem.Name')
   - [Required](#P-Bb-ComponentModel-Accessors-AccessorItem-Required 'Bb.ComponentModel.Accessors.AccessorItem.Required')
   - [SetValue](#P-Bb-ComponentModel-Accessors-AccessorItem-SetValue 'Bb.ComponentModel.Accessors.AccessorItem.SetValue')
+  - [Strategy](#P-Bb-ComponentModel-Accessors-AccessorItem-Strategy 'Bb.ComponentModel.Accessors.AccessorItem.Strategy')
   - [Tag](#P-Bb-ComponentModel-Accessors-AccessorItem-Tag 'Bb.ComponentModel.Accessors.AccessorItem.Tag')
   - [Type](#P-Bb-ComponentModel-Accessors-AccessorItem-Type 'Bb.ComponentModel.Accessors.AccessorItem.Type')
   - [TypeEnum](#P-Bb-ComponentModel-Accessors-AccessorItem-TypeEnum 'Bb.ComponentModel.Accessors.AccessorItem.TypeEnum')
   - [ContainsAttribute\`\`1()](#M-Bb-ComponentModel-Accessors-AccessorItem-ContainsAttribute``1 'Bb.ComponentModel.Accessors.AccessorItem.ContainsAttribute``1')
-  - [Get(componentType,withPropertiesEmbeddedInSubType)](#M-Bb-ComponentModel-Accessors-AccessorItem-Get-System-Type,System-Boolean- 'Bb.ComponentModel.Accessors.AccessorItem.Get(System.Type,System.Boolean)')
+  - [ConvertBeforeSettingValue(instance,value)](#M-Bb-ComponentModel-Accessors-AccessorItem-ConvertBeforeSettingValue-System-Object,System-Object- 'Bb.ComponentModel.Accessors.AccessorItem.ConvertBeforeSettingValue(System.Object,System.Object)')
   - [GetAttributes()](#M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes 'Bb.ComponentModel.Accessors.AccessorItem.GetAttributes')
   - [GetAttributes\`\`1()](#M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes``1 'Bb.ComponentModel.Accessors.AccessorItem.GetAttributes``1')
-  - [GetTypedValue\`\`1(item)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetTypedValue``1-System-Object- 'Bb.ComponentModel.Accessors.AccessorItem.GetTypedValue``1(System.Object)')
+  - [GetPropertiesImpl(componentType,strategy)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetPropertiesImpl-System-Type,Bb-ComponentModel-Accessors-AccessorStrategyEnum- 'Bb.ComponentModel.Accessors.AccessorItem.GetPropertiesImpl(System.Type,Bb.ComponentModel.Accessors.AccessorStrategyEnum)')
+  - [GetTypedValue\`\`1(instance)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetTypedValue``1-System-Object- 'Bb.ComponentModel.Accessors.AccessorItem.GetTypedValue``1(System.Object)')
   - [GetValidatedValue(instance,attributes)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetValidatedValue-System-Object,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}- 'Bb.ComponentModel.Accessors.AccessorItem.GetValidatedValue(System.Object,System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute})')
   - [GetValidationException(model,_a)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetValidationException-System-Object,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}- 'Bb.ComponentModel.Accessors.AccessorItem.GetValidationException(System.Object,System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute})')
   - [IfAttribute\`\`1()](#M-Bb-ComponentModel-Accessors-AccessorItem-IfAttribute``1-``0@- 'Bb.ComponentModel.Accessors.AccessorItem.IfAttribute``1(``0@)')
@@ -74,6 +78,8 @@
   - [TryGetValue(name,member)](#M-Bb-ComponentModel-Accessors-AccessorList-TryGetValue-System-String,Bb-ComponentModel-Accessors-AccessorItem@- 'Bb.ComponentModel.Accessors.AccessorList.TryGetValue(System.String,Bb.ComponentModel.Accessors.AccessorItem@)')
   - [Validate(instance)](#M-Bb-ComponentModel-Accessors-AccessorList-Validate-System-Object- 'Bb.ComponentModel.Accessors.AccessorList.Validate(System.Object)')
   - [ValidateMember(value,member,attributes)](#M-Bb-ComponentModel-Accessors-AccessorList-ValidateMember-System-Object,System-Reflection-MemberInfo,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}- 'Bb.ComponentModel.Accessors.AccessorList.ValidateMember(System.Object,System.Reflection.MemberInfo,System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute})')
+- [AccessorStrategyEnum](#T-Bb-ComponentModel-Accessors-AccessorStrategyEnum 'Bb.ComponentModel.Accessors.AccessorStrategyEnum')
+  - [Direct](#F-Bb-ComponentModel-Accessors-AccessorStrategyEnum-Direct 'Bb.ComponentModel.Accessors.AccessorStrategyEnum.Direct')
 - [AddCheckedBlocks](#T-ICSharpCode-Decompiler-CSharp-Transforms-AddCheckedBlocks 'ICSharpCode.Decompiler.CSharp.Transforms.AddCheckedBlocks')
 - [AddXmlDocumentationTransform](#T-ICSharpCode-Decompiler-CSharp-Transforms-AddXmlDocumentationTransform 'ICSharpCode.Decompiler.CSharp.Transforms.AddXmlDocumentationTransform')
 - [AddonsResolver](#T-Bb-ComponentModel-AddonsResolver 'Bb.ComponentModel.AddonsResolver')
@@ -607,29 +613,6 @@
   - [TryGetExit()](#M-ICSharpCode-Decompiler-IL-ControlFlow-ConditionDetection-TryGetExit-ICSharpCode-Decompiler-IL-ILInstruction,ICSharpCode-Decompiler-IL-ILInstruction@- 'ICSharpCode.Decompiler.IL.ControlFlow.ConditionDetection.TryGetExit(ICSharpCode.Decompiler.IL.ILInstruction,ICSharpCode.Decompiler.IL.ILInstruction@)')
   - [WillShortCircuit()](#M-ICSharpCode-Decompiler-IL-ControlFlow-ConditionDetection-WillShortCircuit-ICSharpCode-Decompiler-IL-Block,ICSharpCode-Decompiler-IL-IfInstruction,ICSharpCode-Decompiler-IL-ILInstruction- 'ICSharpCode.Decompiler.IL.ControlFlow.ConditionDetection.WillShortCircuit(ICSharpCode.Decompiler.IL.Block,ICSharpCode.Decompiler.IL.IfInstruction,ICSharpCode.Decompiler.IL.ILInstruction)')
 - [ConditionalExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-ConditionalExpression 'ICSharpCode.Decompiler.CSharp.Syntax.ConditionalExpression')
-- [ConfigurationDescriptor](#T-Bb-TypeDescriptors-ConfigurationDescriptor 'Bb.TypeDescriptors.ConfigurationDescriptor')
-  - [#ctor()](#M-Bb-TypeDescriptors-ConfigurationDescriptor-#ctor-System-Type- 'Bb.TypeDescriptors.ConfigurationDescriptor.#ctor(System.Type)')
-  - [AddProperties(customs)](#M-Bb-TypeDescriptors-ConfigurationDescriptor-AddProperties-Bb-TypeDescriptors-ConfigurationPropertyDescriptor[]- 'Bb.TypeDescriptors.ConfigurationDescriptor.AddProperties(Bb.TypeDescriptors.ConfigurationPropertyDescriptor[])')
-  - [AddProperty(name,type,initializer)](#M-Bb-TypeDescriptors-ConfigurationDescriptor-AddProperty-System-String,System-Type,System-Action{Bb-TypeDescriptors-ConfigurationPropertyDescriptor}- 'Bb.TypeDescriptors.ConfigurationDescriptor.AddProperty(System.String,System.Type,System.Action{Bb.TypeDescriptors.ConfigurationPropertyDescriptor})')
-  - [Property(name,type,initializer)](#M-Bb-TypeDescriptors-ConfigurationDescriptor-Property-System-String,System-Action{Bb-TypeDescriptors-ConfigurationPropertyDescriptor}- 'Bb.TypeDescriptors.ConfigurationDescriptor.Property(System.String,System.Action{Bb.TypeDescriptors.ConfigurationPropertyDescriptor})')
-  - [RemoveProperties(names)](#M-Bb-TypeDescriptors-ConfigurationDescriptor-RemoveProperties-System-String[]- 'Bb.TypeDescriptors.ConfigurationDescriptor.RemoveProperties(System.String[])')
-- [ConfigurationDescriptorSelector](#T-Bb-TypeDescriptors-ConfigurationDescriptorSelector 'Bb.TypeDescriptors.ConfigurationDescriptorSelector')
-  - [#ctor()](#M-Bb-TypeDescriptors-ConfigurationDescriptorSelector-#ctor 'Bb.TypeDescriptors.ConfigurationDescriptorSelector.#ctor')
-  - [List](#P-Bb-TypeDescriptors-ConfigurationDescriptorSelector-List 'Bb.TypeDescriptors.ConfigurationDescriptorSelector.List')
-  - [Add(configuration)](#M-Bb-TypeDescriptors-ConfigurationDescriptorSelector-Add-Bb-TypeDescriptors-ConfigurationDescriptor- 'Bb.TypeDescriptors.ConfigurationDescriptorSelector.Add(Bb.TypeDescriptors.ConfigurationDescriptor)')
-  - [Get(instance)](#M-Bb-TypeDescriptors-ConfigurationDescriptorSelector-Get-System-Object- 'Bb.TypeDescriptors.ConfigurationDescriptorSelector.Get(System.Object)')
-- [ConfigurationPropertyDescriptor](#T-Bb-TypeDescriptors-ConfigurationPropertyDescriptor 'Bb.TypeDescriptors.ConfigurationPropertyDescriptor')
-  - [Clone()](#M-Bb-TypeDescriptors-ConfigurationPropertyDescriptor-Clone 'Bb.TypeDescriptors.ConfigurationPropertyDescriptor.Clone')
-- [ConfigurationPropertyDescriptorExtension](#T-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension 'Bb.TypeDescriptors.ConfigurationPropertyDescriptorExtension')
-  - [CanResetValue(self,value)](#M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-CanResetValue-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-Boolean- 'Bb.TypeDescriptors.ConfigurationPropertyDescriptorExtension.CanResetValue(Bb.TypeDescriptors.ConfigurationPropertyDescriptor,System.Boolean)')
-  - [Category(self,value)](#M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-Category-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-String- 'Bb.TypeDescriptors.ConfigurationPropertyDescriptorExtension.Category(Bb.TypeDescriptors.ConfigurationPropertyDescriptor,System.String)')
-  - [DefaultValue(self,defaultValue)](#M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-DefaultValue-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-Object- 'Bb.TypeDescriptors.ConfigurationPropertyDescriptorExtension.DefaultValue(Bb.TypeDescriptors.ConfigurationPropertyDescriptor,System.Object)')
-  - [Description(self,value)](#M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-Description-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-String- 'Bb.TypeDescriptors.ConfigurationPropertyDescriptorExtension.Description(Bb.TypeDescriptors.ConfigurationPropertyDescriptor,System.String)')
-  - [DisplayName(self,value)](#M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-DisplayName-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-String- 'Bb.TypeDescriptors.ConfigurationPropertyDescriptorExtension.DisplayName(Bb.TypeDescriptors.ConfigurationPropertyDescriptor,System.String)')
-  - [IsBrowsable(self,isBrowsable)](#M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-IsBrowsable-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-Boolean- 'Bb.TypeDescriptors.ConfigurationPropertyDescriptorExtension.IsBrowsable(Bb.TypeDescriptors.ConfigurationPropertyDescriptor,System.Boolean)')
-  - [IsReadOnly(self,value)](#M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-IsReadOnly-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-Boolean- 'Bb.TypeDescriptors.ConfigurationPropertyDescriptorExtension.IsReadOnly(Bb.TypeDescriptors.ConfigurationPropertyDescriptor,System.Boolean)')
-  - [PropertyOrder(self,value)](#M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-PropertyOrder-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-Int32- 'Bb.TypeDescriptors.ConfigurationPropertyDescriptorExtension.PropertyOrder(Bb.TypeDescriptors.ConfigurationPropertyDescriptor,System.Int32)')
-  - [ShouldSerializeValue(self,value)](#M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-ShouldSerializeValue-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-Boolean- 'Bb.TypeDescriptors.ConfigurationPropertyDescriptorExtension.ShouldSerializeValue(Bb.TypeDescriptors.ConfigurationPropertyDescriptor,System.Boolean)')
 - [ConstantResolveResult](#T-ICSharpCode-Decompiler-Semantics-ConstantResolveResult 'ICSharpCode.Decompiler.Semantics.ConstantResolveResult')
 - [Constraint](#T-ICSharpCode-Decompiler-CSharp-Syntax-Constraint 'ICSharpCode.Decompiler.CSharp.Syntax.Constraint')
 - [ContainerKind](#T-ICSharpCode-Decompiler-IL-ContainerKind 'ICSharpCode.Decompiler.IL.ContainerKind')
@@ -738,6 +721,7 @@
   - [DefaultCultureInfo](#P-Bb-Converters-ConverterContext-DefaultCultureInfo 'Bb.Converters.ConverterContext.DefaultCultureInfo')
 - [ConverterHelper](#T-Bb-Expressions-ConverterHelper 'Bb.Expressions.ConverterHelper')
   - [#cctor()](#M-Bb-Expressions-ConverterHelper-#cctor 'Bb.Expressions.ConverterHelper.#cctor')
+  - [AppendConverter(method,replaceExisting)](#M-Bb-Expressions-ConverterHelper-AppendConverter-System-Delegate,System-Boolean- 'Bb.Expressions.ConverterHelper.AppendConverter(System.Delegate,System.Boolean)')
   - [AppendConverters(type,replaceExisting,bindings)](#M-Bb-Expressions-ConverterHelper-AppendConverters-System-Type,System-Nullable{System-Boolean},System-Reflection-BindingFlags,System-Func{System-Reflection-MethodInfo,System-Boolean}- 'Bb.Expressions.ConverterHelper.AppendConverters(System.Type,System.Nullable{System.Boolean},System.Reflection.BindingFlags,System.Func{System.Reflection.MethodInfo,System.Boolean})')
   - [AppendConverters(replaceExisting,ms)](#M-Bb-Expressions-ConverterHelper-AppendConverters-System-Nullable{System-Boolean},System-Reflection-MethodInfo[]- 'Bb.Expressions.ConverterHelper.AppendConverters(System.Nullable{System.Boolean},System.Reflection.MethodInfo[])')
   - [AppendConverters(ms)](#M-Bb-Expressions-ConverterHelper-AppendConverters-System-Reflection-ConstructorInfo[]- 'Bb.Expressions.ConverterHelper.AppendConverters(System.Reflection.ConstructorInfo[])')
@@ -747,11 +731,66 @@
   - [Methods(filter)](#M-Bb-Expressions-ConverterHelper-Methods-System-Predicate{Bb-Converters-MethodTypeConverter}- 'Bb.Expressions.ConverterHelper.Methods(System.Predicate{Bb.Converters.MethodTypeConverter})')
   - [Register(newMethod)](#M-Bb-Expressions-ConverterHelper-Register-Bb-Converters-MethodConverter- 'Bb.Expressions.ConverterHelper.Register(Bb.Converters.MethodConverter)')
   - [Reset(type)](#M-Bb-Expressions-ConverterHelper-Reset-System-Type- 'Bb.Expressions.ConverterHelper.Reset(System.Type)')
+  - [ToBoolean(self)](#M-Bb-Expressions-ConverterHelper-ToBoolean-System-String- 'Bb.Expressions.ConverterHelper.ToBoolean(System.String)')
+  - [ToBoolean(self)](#M-Bb-Expressions-ConverterHelper-ToBoolean-System-Int32- 'Bb.Expressions.ConverterHelper.ToBoolean(System.Int32)')
+  - [ToByte(value)](#M-Bb-Expressions-ConverterHelper-ToByte-System-Char[]- 'Bb.Expressions.ConverterHelper.ToByte(System.Char[])')
+  - [ToByte(value)](#M-Bb-Expressions-ConverterHelper-ToByte-System-Byte[]- 'Bb.Expressions.ConverterHelper.ToByte(System.Byte[])')
+  - [ToByte(self)](#M-Bb-Expressions-ConverterHelper-ToByte-System-Single- 'Bb.Expressions.ConverterHelper.ToByte(System.Single)')
+  - [ToByteArray(value)](#M-Bb-Expressions-ConverterHelper-ToByteArray-System-String- 'Bb.Expressions.ConverterHelper.ToByteArray(System.String)')
+  - [ToByteArray(value)](#M-Bb-Expressions-ConverterHelper-ToByteArray-System-Char[]- 'Bb.Expressions.ConverterHelper.ToByteArray(System.Char[])')
+  - [ToByteArray(value)](#M-Bb-Expressions-ConverterHelper-ToByteArray-System-Char- 'Bb.Expressions.ConverterHelper.ToByteArray(System.Char)')
+  - [ToByteArray(value)](#M-Bb-Expressions-ConverterHelper-ToByteArray-System-Int32- 'Bb.Expressions.ConverterHelper.ToByteArray(System.Int32)')
+  - [ToChar(self)](#M-Bb-Expressions-ConverterHelper-ToChar-System-Single- 'Bb.Expressions.ConverterHelper.ToChar(System.Single)')
+  - [ToChar(self)](#M-Bb-Expressions-ConverterHelper-ToChar-System-Double- 'Bb.Expressions.ConverterHelper.ToChar(System.Double)')
+  - [ToChar(self)](#M-Bb-Expressions-ConverterHelper-ToChar-System-Boolean- 'Bb.Expressions.ConverterHelper.ToChar(System.Boolean)')
+  - [ToChar(self)](#M-Bb-Expressions-ConverterHelper-ToChar-System-Decimal- 'Bb.Expressions.ConverterHelper.ToChar(System.Decimal)')
+  - [ToChar(self)](#M-Bb-Expressions-ConverterHelper-ToChar-System-Int32- 'Bb.Expressions.ConverterHelper.ToChar(System.Int32)')
+  - [ToChar(value)](#M-Bb-Expressions-ConverterHelper-ToChar-System-Byte[]- 'Bb.Expressions.ConverterHelper.ToChar(System.Byte[])')
+  - [ToChar(value)](#M-Bb-Expressions-ConverterHelper-ToChar-System-SByte[]- 'Bb.Expressions.ConverterHelper.ToChar(System.SByte[])')
+  - [ToChar(value)](#M-Bb-Expressions-ConverterHelper-ToChar-System-Char[]- 'Bb.Expressions.ConverterHelper.ToChar(System.Char[])')
+  - [ToCharArray(value)](#M-Bb-Expressions-ConverterHelper-ToCharArray-System-Int32- 'Bb.Expressions.ConverterHelper.ToCharArray(System.Int32)')
+  - [ToCharArray(value)](#M-Bb-Expressions-ConverterHelper-ToCharArray-System-Guid- 'Bb.Expressions.ConverterHelper.ToCharArray(System.Guid)')
+  - [ToCharArray(value)](#M-Bb-Expressions-ConverterHelper-ToCharArray-System-Byte[]- 'Bb.Expressions.ConverterHelper.ToCharArray(System.Byte[])')
   - [ToDateTime(value)](#M-Bb-Expressions-ConverterHelper-ToDateTime-System-DateTimeOffset- 'Bb.Expressions.ConverterHelper.ToDateTime(System.DateTimeOffset)')
+  - [ToDateTimeOffser(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffser-System-TimeSpan- 'Bb.Expressions.ConverterHelper.ToDateTimeOffser(System.TimeSpan)')
   - [ToDateTimeOffset(value,cultureInfo)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-String,System-Globalization-CultureInfo- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.String,System.Globalization.CultureInfo)')
   - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-DateTime- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.DateTime)')
+  - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-SByte- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.SByte)')
+  - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Byte- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.Byte)')
+  - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Int16- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.Int16)')
+  - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-UInt16- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.UInt16)')
+  - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Int32- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.Int32)')
+  - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-UInt32- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.UInt32)')
+  - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Int64- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.Int64)')
+  - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-UInt64- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.UInt64)')
+  - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Boolean- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.Boolean)')
+  - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Char- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.Char)')
+  - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Single- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.Single)')
+  - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Double- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.Double)')
+  - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Decimal- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.Decimal)')
+  - [ToDecimal(value)](#M-Bb-Expressions-ConverterHelper-ToDecimal-System-Char- 'Bb.Expressions.ConverterHelper.ToDecimal(System.Char)')
+  - [ToDouble(value)](#M-Bb-Expressions-ConverterHelper-ToDouble-System-Char- 'Bb.Expressions.ConverterHelper.ToDouble(System.Char)')
+  - [ToGuid(value)](#M-Bb-Expressions-ConverterHelper-ToGuid-System-Char[]- 'Bb.Expressions.ConverterHelper.ToGuid(System.Char[])')
+  - [ToInt16(value)](#M-Bb-Expressions-ConverterHelper-ToInt16-System-Single- 'Bb.Expressions.ConverterHelper.ToInt16(System.Single)')
+  - [ToInt16(value)](#M-Bb-Expressions-ConverterHelper-ToInt16-System-Double- 'Bb.Expressions.ConverterHelper.ToInt16(System.Double)')
+  - [ToInt16(value)](#M-Bb-Expressions-ConverterHelper-ToInt16-System-Char- 'Bb.Expressions.ConverterHelper.ToInt16(System.Char)')
+  - [ToInt32(value)](#M-Bb-Expressions-ConverterHelper-ToInt32-System-Single- 'Bb.Expressions.ConverterHelper.ToInt32(System.Single)')
+  - [ToInt32(value)](#M-Bb-Expressions-ConverterHelper-ToInt32-System-Double- 'Bb.Expressions.ConverterHelper.ToInt32(System.Double)')
+  - [ToInt32(value)](#M-Bb-Expressions-ConverterHelper-ToInt32-System-Char- 'Bb.Expressions.ConverterHelper.ToInt32(System.Char)')
+  - [ToInt64(value)](#M-Bb-Expressions-ConverterHelper-ToInt64-System-Single- 'Bb.Expressions.ConverterHelper.ToInt64(System.Single)')
+  - [ToInt64(value)](#M-Bb-Expressions-ConverterHelper-ToInt64-System-Double- 'Bb.Expressions.ConverterHelper.ToInt64(System.Double)')
+  - [ToInt64(value)](#M-Bb-Expressions-ConverterHelper-ToInt64-System-Char- 'Bb.Expressions.ConverterHelper.ToInt64(System.Char)')
   - [ToObject(self,targetType)](#M-Bb-Expressions-ConverterHelper-ToObject-System-Object,System-Type,Bb-Converters-ConverterContext- 'Bb.Expressions.ConverterHelper.ToObject(System.Object,System.Type,Bb.Converters.ConverterContext)')
   - [ToObject\`\`1(self)](#M-Bb-Expressions-ConverterHelper-ToObject``1-System-Object- 'Bb.Expressions.ConverterHelper.ToObject``1(System.Object)')
+  - [ToSByte(value)](#M-Bb-Expressions-ConverterHelper-ToSByte-System-Char[]- 'Bb.Expressions.ConverterHelper.ToSByte(System.Char[])')
+  - [ToSByte(value)](#M-Bb-Expressions-ConverterHelper-ToSByte-System-Byte[]- 'Bb.Expressions.ConverterHelper.ToSByte(System.Byte[])')
+  - [ToSByte(value)](#M-Bb-Expressions-ConverterHelper-ToSByte-System-SByte[]- 'Bb.Expressions.ConverterHelper.ToSByte(System.SByte[])')
+  - [ToSingle(value)](#M-Bb-Expressions-ConverterHelper-ToSingle-System-Char- 'Bb.Expressions.ConverterHelper.ToSingle(System.Char)')
+  - [ToString(value)](#M-Bb-Expressions-ConverterHelper-ToString-System-Guid- 'Bb.Expressions.ConverterHelper.ToString(System.Guid)')
+  - [ToString(self)](#M-Bb-Expressions-ConverterHelper-ToString-System-Char[]- 'Bb.Expressions.ConverterHelper.ToString(System.Char[])')
+  - [ToString(self)](#M-Bb-Expressions-ConverterHelper-ToString-System-Byte[]- 'Bb.Expressions.ConverterHelper.ToString(System.Byte[])')
+  - [ToTimeSpan(value)](#M-Bb-Expressions-ConverterHelper-ToTimeSpan-System-DateTime- 'Bb.Expressions.ConverterHelper.ToTimeSpan(System.DateTime)')
+  - [ToTimeSpan(value)](#M-Bb-Expressions-ConverterHelper-ToTimeSpan-System-DateTimeOffset- 'Bb.Expressions.ConverterHelper.ToTimeSpan(System.DateTimeOffset)')
 - [ConverterHelperNullable](#T-Bb-Expressions-ConverterHelperNullable 'Bb.Expressions.ConverterHelperNullable')
   - [ToDateTime(value)](#M-Bb-Expressions-ConverterHelperNullable-ToDateTime-System-DateTimeOffset- 'Bb.Expressions.ConverterHelperNullable.ToDateTime(System.DateTimeOffset)')
   - [ToDateTime(value)](#M-Bb-Expressions-ConverterHelperNullable-ToDateTime-System-Nullable{System-DateTimeOffset}- 'Bb.Expressions.ConverterHelperNullable.ToDateTime(System.Nullable{System.DateTimeOffset})')
@@ -934,43 +973,6 @@
 - [DynamicCompoundAssign](#T-ICSharpCode-Decompiler-IL-DynamicCompoundAssign 'ICSharpCode.Decompiler.IL.DynamicCompoundAssign')
 - [DynamicConvertInstruction](#T-ICSharpCode-Decompiler-IL-DynamicConvertInstruction 'ICSharpCode.Decompiler.IL.DynamicConvertInstruction')
   - [Type](#P-ICSharpCode-Decompiler-IL-DynamicConvertInstruction-Type 'ICSharpCode.Decompiler.IL.DynamicConvertInstruction.Type')
-- [DynamicDescriptorInstanceContainer](#T-Bb-TypeDescriptors-DynamicDescriptorInstanceContainer 'Bb.TypeDescriptors.DynamicDescriptorInstanceContainer')
-  - [#ctor(parent)](#M-Bb-TypeDescriptors-DynamicDescriptorInstanceContainer-#ctor-System-Object- 'Bb.TypeDescriptors.DynamicDescriptorInstanceContainer.#ctor(System.Object)')
-  - [GetProperty(name)](#M-Bb-TypeDescriptors-DynamicDescriptorInstanceContainer-GetProperty-System-String- 'Bb.TypeDescriptors.DynamicDescriptorInstanceContainer.GetProperty(System.String)')
-  - [GetPropertyToString(name)](#M-Bb-TypeDescriptors-DynamicDescriptorInstanceContainer-GetPropertyToString-System-String- 'Bb.TypeDescriptors.DynamicDescriptorInstanceContainer.GetPropertyToString(System.String)')
-  - [SetProperty(name,value)](#M-Bb-TypeDescriptors-DynamicDescriptorInstanceContainer-SetProperty-System-String,System-Object- 'Bb.TypeDescriptors.DynamicDescriptorInstanceContainer.SetProperty(System.String,System.Object)')
-- [DynamicExistingPropertyDescriptor](#T-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor')
-  - [#ctor(descriptor)](#M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-#ctor-System-ComponentModel-PropertyDescriptor,Bb-ComponentModel-Accessors-AccessorItem- 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.#ctor(System.ComponentModel.PropertyDescriptor,Bb.ComponentModel.Accessors.AccessorItem)')
-  - [_active](#F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_active 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor._active')
-  - [_categoryOverride](#F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_categoryOverride 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor._categoryOverride')
-  - [_converterOverride](#F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_converterOverride 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor._converterOverride')
-  - [_descriptionOverride](#F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_descriptionOverride 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor._descriptionOverride')
-  - [_descriptor](#F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_descriptor 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor._descriptor')
-  - [_displayNameOverride](#F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_displayNameOverride 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor._displayNameOverride')
-  - [_editorDictionary](#F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_editorDictionary 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor._editorDictionary')
-  - [_isReadOnlyOverride](#F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_isReadOnlyOverride 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor._isReadOnlyOverride')
-  - [Active](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-Active 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.Active')
-  - [Category](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-Category 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.Category')
-  - [ComponentType](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-ComponentType 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.ComponentType')
-  - [Converter](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-Converter 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.Converter')
-  - [Description](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-Description 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.Description')
-  - [DisplayName](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-DisplayName 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.DisplayName')
-  - [IsReadOnly](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-IsReadOnly 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.IsReadOnly')
-  - [PropertyOrder](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-PropertyOrder 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.PropertyOrder')
-  - [PropertyType](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-PropertyType 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.PropertyType')
-  - [CanResetValue(component)](#M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-CanResetValue-System-Object- 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.CanResetValue(System.Object)')
-  - [GetEditor(editorBaseType)](#M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-GetEditor-System-Type- 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.GetEditor(System.Type)')
-  - [GetValue(component)](#M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-GetValue-System-Object- 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.GetValue(System.Object)')
-  - [ResetValue(component)](#M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-ResetValue-System-Object- 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.ResetValue(System.Object)')
-  - [SetActive(active)](#M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetActive-System-Boolean- 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.SetActive(System.Boolean)')
-  - [SetCategory(category)](#M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetCategory-System-String- 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.SetCategory(System.String)')
-  - [SetConverter(converter)](#M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetConverter-System-ComponentModel-TypeConverter- 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.SetConverter(System.ComponentModel.TypeConverter)')
-  - [SetDescription(description)](#M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetDescription-System-String- 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.SetDescription(System.String)')
-  - [SetDisplayName(displayName)](#M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetDisplayName-System-String- 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.SetDisplayName(System.String)')
-  - [SetEditor(editorBaseType,editor)](#M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetEditor-System-Type,System-Object- 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.SetEditor(System.Type,System.Object)')
-  - [SetReadOnly(readOnly)](#M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetReadOnly-System-Nullable{System-Boolean}- 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.SetReadOnly(System.Nullable{System.Boolean})')
-  - [SetValue(component,value)](#M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetValue-System-Object,System-Object- 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.SetValue(System.Object,System.Object)')
-  - [ShouldSerializeValue(component)](#M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-ShouldSerializeValue-System-Object- 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.ShouldSerializeValue(System.Object)')
 - [DynamicGetIndexInstruction](#T-ICSharpCode-Decompiler-IL-DynamicGetIndexInstruction 'ICSharpCode.Decompiler.IL.DynamicGetIndexInstruction')
 - [DynamicGetMemberInstruction](#T-ICSharpCode-Decompiler-IL-DynamicGetMemberInstruction 'ICSharpCode.Decompiler.IL.DynamicGetMemberInstruction')
 - [DynamicInstruction](#T-ICSharpCode-Decompiler-IL-DynamicInstruction 'ICSharpCode.Decompiler.IL.DynamicInstruction')
@@ -995,33 +997,8 @@
 - [DynamicMemberResolveResult](#T-ICSharpCode-Decompiler-CSharp-Resolver-DynamicMemberResolveResult 'ICSharpCode.Decompiler.CSharp.Resolver.DynamicMemberResolveResult')
   - [Member](#F-ICSharpCode-Decompiler-CSharp-Resolver-DynamicMemberResolveResult-Member 'ICSharpCode.Decompiler.CSharp.Resolver.DynamicMemberResolveResult.Member')
   - [Target](#F-ICSharpCode-Decompiler-CSharp-Resolver-DynamicMemberResolveResult-Target 'ICSharpCode.Decompiler.CSharp.Resolver.DynamicMemberResolveResult.Target')
-- [DynamicPropertyDescriptor](#T-Bb-TypeDescriptors-DynamicPropertyDescriptor 'Bb.TypeDescriptors.DynamicPropertyDescriptor')
-  - [PropertyOrder](#P-Bb-TypeDescriptors-DynamicPropertyDescriptor-PropertyOrder 'Bb.TypeDescriptors.DynamicPropertyDescriptor.PropertyOrder')
-- [DynamicPropertyDescriptorComparer](#T-Bb-TypeDescriptors-DynamicPropertyDescriptorComparer 'Bb.TypeDescriptors.DynamicPropertyDescriptorComparer')
-  - [sc](#F-Bb-TypeDescriptors-DynamicPropertyDescriptorComparer-sc 'Bb.TypeDescriptors.DynamicPropertyDescriptorComparer.sc')
-  - [Compare(x,y)](#M-Bb-TypeDescriptors-DynamicPropertyDescriptorComparer-Compare-System-ComponentModel-PropertyDescriptor,System-ComponentModel-PropertyDescriptor- 'Bb.TypeDescriptors.DynamicPropertyDescriptorComparer.Compare(System.ComponentModel.PropertyDescriptor,System.ComponentModel.PropertyDescriptor)')
 - [DynamicSetIndexInstruction](#T-ICSharpCode-Decompiler-IL-DynamicSetIndexInstruction 'ICSharpCode.Decompiler.IL.DynamicSetIndexInstruction')
 - [DynamicSetMemberInstruction](#T-ICSharpCode-Decompiler-IL-DynamicSetMemberInstruction 'ICSharpCode.Decompiler.IL.DynamicSetMemberInstruction')
-- [DynamicTypeDescriptionProvider](#T-Bb-TypeDescriptors-DynamicTypeDescriptionProvider 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider')
-  - [#ctor(defaultTypeProvider,configuration)](#M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider-#ctor-System-Object,System-ComponentModel-TypeDescriptionProvider,Bb-TypeDescriptors-ConfigurationDescriptorSelector- 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider.#ctor(System.Object,System.ComponentModel.TypeDescriptionProvider,Bb.TypeDescriptors.ConfigurationDescriptorSelector)')
-  - [Configure\`\`1(instance,configure,filter)](#M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider-Configure``1-``0,System-Action{Bb-TypeDescriptors-ConfigurationDescriptor{``0}},System-Func{``0,System-Boolean}- 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider.Configure``1(``0,System.Action{Bb.TypeDescriptors.ConfigurationDescriptor{``0}},System.Func{``0,System.Boolean})')
-  - [Configure\`\`1(configure,filter)](#M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider-Configure``1-System-Action{Bb-TypeDescriptors-ConfigurationDescriptor{``0}},System-Func{``0,System-Boolean}- 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider.Configure``1(System.Action{Bb.TypeDescriptors.ConfigurationDescriptor{``0}},System.Func{``0,System.Boolean})')
-  - [Dispose(disposing)](#M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider-Dispose-System-Boolean- 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider.Dispose(System.Boolean)')
-  - [Dispose()](#M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider-Dispose 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider.Dispose')
-  - [GetTypeDescriptor(objectType,instance)](#M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider-GetTypeDescriptor-System-Type,System-Object- 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider.GetTypeDescriptor(System.Type,System.Object)')
-  - [Merge(configuration)](#M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider-Merge-Bb-TypeDescriptors-ConfigurationDescriptorSelector- 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider.Merge(Bb.TypeDescriptors.ConfigurationDescriptorSelector)')
-- [DynamicTypeDescriptionProvider\`1](#T-Bb-TypeDescriptors-DynamicTypeDescriptionProvider`1 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider`1')
-  - [#ctor(defaultTypeProvider,configuration)](#M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider`1-#ctor-System-ComponentModel-TypeDescriptionProvider,Bb-TypeDescriptors-ConfigurationDescriptorSelector- 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider`1.#ctor(System.ComponentModel.TypeDescriptionProvider,Bb.TypeDescriptors.ConfigurationDescriptorSelector)')
-  - [#ctor()](#M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider`1-#ctor-System-ComponentModel-TypeDescriptionProvider- 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider`1.#ctor(System.ComponentModel.TypeDescriptionProvider)')
-  - [InstanceType](#P-Bb-TypeDescriptors-DynamicTypeDescriptionProvider`1-InstanceType 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider`1.InstanceType')
-  - [Configure(configure,filter)](#M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider`1-Configure-`0,System-Action{Bb-TypeDescriptors-ConfigurationDescriptor{`0}},System-Func{`0,System-Boolean}- 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider`1.Configure(`0,System.Action{Bb.TypeDescriptors.ConfigurationDescriptor{`0}},System.Func{`0,System.Boolean})')
-  - [Configure(configure,filter)](#M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider`1-Configure-System-Action{Bb-TypeDescriptors-ConfigurationDescriptor{`0}},System-Func{`0,System-Boolean}- 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider`1.Configure(System.Action{Bb.TypeDescriptors.ConfigurationDescriptor{`0}},System.Func{`0,System.Boolean})')
-  - [RemoveType()](#M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider`1-RemoveType 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider`1.RemoveType')
-- [DynamicTypeDescriptor](#T-Bb-TypeDescriptors-DynamicTypeDescriptor 'Bb.TypeDescriptors.DynamicTypeDescriptor')
-  - [_comparer](#F-Bb-TypeDescriptors-DynamicTypeDescriptor-_comparer 'Bb.TypeDescriptors.DynamicTypeDescriptor._comparer')
-  - [GetProperties()](#M-Bb-TypeDescriptors-DynamicTypeDescriptor-GetProperties 'Bb.TypeDescriptors.DynamicTypeDescriptor.GetProperties')
-  - [GetProperties(attributes)](#M-Bb-TypeDescriptors-DynamicTypeDescriptor-GetProperties-System-Attribute[]- 'Bb.TypeDescriptors.DynamicTypeDescriptor.GetProperties(System.Attribute[])')
-  - [OnPropertyChanged(propertyName)](#M-Bb-TypeDescriptors-DynamicTypeDescriptor-OnPropertyChanged-System-String- 'Bb.TypeDescriptors.DynamicTypeDescriptor.OnPropertyChanged(System.String)')
 - [DynamicUnaryOperatorInstruction](#T-ICSharpCode-Decompiler-IL-DynamicUnaryOperatorInstruction 'ICSharpCode.Decompiler.IL.DynamicUnaryOperatorInstruction')
 - [EmptyStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-EmptyStatement 'ICSharpCode.Decompiler.CSharp.Syntax.EmptyStatement')
 - [Enumerator](#T-ICSharpCode-Decompiler-IL-InstructionCollection`1-Enumerator 'ICSharpCode.Decompiler.IL.InstructionCollection`1.Enumerator')
@@ -1069,8 +1046,13 @@
   - [AsConstant(self,type)](#M-Bb-Expressions-ExpressionHelper-AsConstant-System-Object,System-Type- 'Bb.Expressions.ExpressionHelper.AsConstant(System.Object,System.Type)')
   - [AssignFrom(left,right)](#M-Bb-Expressions-ExpressionHelper-AssignFrom-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.AssignFrom(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
   - [Call(self,methodName,arguments)](#M-Bb-Expressions-ExpressionHelper-Call-System-Linq-Expressions-Expression,System-String,System-Linq-Expressions-Expression[]- 'Bb.Expressions.ExpressionHelper.Call(System.Linq.Expressions.Expression,System.String,System.Linq.Expressions.Expression[])')
+  - [Call(self,type,methodName,arguments)](#M-Bb-Expressions-ExpressionHelper-Call-System-Linq-Expressions-Expression,System-Type,System-String,System-Linq-Expressions-Expression[]- 'Bb.Expressions.ExpressionHelper.Call(System.Linq.Expressions.Expression,System.Type,System.String,System.Linq.Expressions.Expression[])')
   - [Call(self,methodTarget,arguments)](#M-Bb-Expressions-ExpressionHelper-Call-System-Linq-Expressions-Expression,System-Reflection-MethodInfo,System-Linq-Expressions-Expression[]- 'Bb.Expressions.ExpressionHelper.Call(System.Linq.Expressions.Expression,System.Reflection.MethodInfo,System.Linq.Expressions.Expression[])')
   - [Call(self,arguments)](#M-Bb-Expressions-ExpressionHelper-Call-System-Reflection-MethodInfo,System-Linq-Expressions-Expression[]- 'Bb.Expressions.ExpressionHelper.Call(System.Reflection.MethodInfo,System.Linq.Expressions.Expression[])')
+  - [CallIsAssignableFrom(left,right)](#M-Bb-Expressions-ExpressionHelper-CallIsAssignableFrom-System-Type,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.CallIsAssignableFrom(System.Type,System.Linq.Expressions.Expression)')
+  - [CallIsAssignableFrom(left,right)](#M-Bb-Expressions-ExpressionHelper-CallIsAssignableFrom-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.CallIsAssignableFrom(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
+  - [CallIsAssignableTo(left,right)](#M-Bb-Expressions-ExpressionHelper-CallIsAssignableTo-System-Type,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.CallIsAssignableTo(System.Type,System.Linq.Expressions.Expression)')
+  - [CallIsAssignableTo(left,right)](#M-Bb-Expressions-ExpressionHelper-CallIsAssignableTo-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.CallIsAssignableTo(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
   - [CallStatic(self,arguments)](#M-Bb-Expressions-ExpressionHelper-CallStatic-System-Reflection-MethodInfo,System-Linq-Expressions-Expression[]- 'Bb.Expressions.ExpressionHelper.CallStatic(System.Reflection.MethodInfo,System.Linq.Expressions.Expression[])')
   - [CanBeConverted(targetType,sourceType)](#M-Bb-Expressions-ExpressionHelper-CanBeConverted-System-Type,System-Type- 'Bb.Expressions.ExpressionHelper.CanBeConverted(System.Type,System.Type)')
   - [Coalesce(left,right)](#M-Bb-Expressions-ExpressionHelper-Coalesce-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.Coalesce(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
@@ -1084,12 +1066,19 @@
   - [Equal(left,right)](#M-Bb-Expressions-ExpressionHelper-Equal-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.Equal(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
   - [ExclusiveOr(left,right)](#M-Bb-Expressions-ExpressionHelper-ExclusiveOr-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.ExclusiveOr(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
   - [ExclusiveOrAssign(left,right)](#M-Bb-Expressions-ExpressionHelper-ExclusiveOrAssign-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.ExclusiveOrAssign(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
+  - [Field(self,fieldName)](#M-Bb-Expressions-ExpressionHelper-Field-System-Linq-Expressions-Expression,System-String- 'Bb.Expressions.ExpressionHelper.Field(System.Linq.Expressions.Expression,System.String)')
+  - [Field(self,fieldName,binding)](#M-Bb-Expressions-ExpressionHelper-Field-System-Linq-Expressions-Expression,System-String,System-Reflection-BindingFlags- 'Bb.Expressions.ExpressionHelper.Field(System.Linq.Expressions.Expression,System.String,System.Reflection.BindingFlags)')
+  - [Field(self,field)](#M-Bb-Expressions-ExpressionHelper-Field-System-Linq-Expressions-Expression,System-Reflection-FieldInfo- 'Bb.Expressions.ExpressionHelper.Field(System.Linq.Expressions.Expression,System.Reflection.FieldInfo)')
+  - [GetBestMethod(arguments,methods)](#M-Bb-Expressions-ExpressionHelper-GetBestMethod-System-Linq-Expressions-Expression[],System-Collections-Generic-List{System-Reflection-MethodInfo}- 'Bb.Expressions.ExpressionHelper.GetBestMethod(System.Linq.Expressions.Expression[],System.Collections.Generic.List{System.Reflection.MethodInfo})')
+  - [GetBestMethod(types,methods)](#M-Bb-Expressions-ExpressionHelper-GetBestMethod-System-Type[],System-Collections-Generic-List{System-Reflection-MethodInfo}- 'Bb.Expressions.ExpressionHelper.GetBestMethod(System.Type[],System.Collections.Generic.List{System.Reflection.MethodInfo})')
+  - [GetFieldName(expression)](#M-Bb-Expressions-ExpressionHelper-GetFieldName-System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.GetFieldName(System.Linq.Expressions.Expression)')
   - [GetPropertyName(expression)](#M-Bb-Expressions-ExpressionHelper-GetPropertyName-System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.GetPropertyName(System.Linq.Expressions.Expression)')
   - [GreaterThan(left,right)](#M-Bb-Expressions-ExpressionHelper-GreaterThan-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.GreaterThan(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
   - [GreaterThanOrEqual(left,right)](#M-Bb-Expressions-ExpressionHelper-GreaterThanOrEqual-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.GreaterThanOrEqual(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
   - [Increment(left)](#M-Bb-Expressions-ExpressionHelper-Increment-System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.Increment(System.Linq.Expressions.Expression)')
   - [IsFalse(left)](#M-Bb-Expressions-ExpressionHelper-IsFalse-System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.IsFalse(System.Linq.Expressions.Expression)')
   - [IsTrue(left)](#M-Bb-Expressions-ExpressionHelper-IsTrue-System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.IsTrue(System.Linq.Expressions.Expression)')
+  - [Loop(body)](#M-Bb-Expressions-ExpressionHelper-Loop-System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.Loop(System.Linq.Expressions.Expression)')
   - [Modulo(left,right)](#M-Bb-Expressions-ExpressionHelper-Modulo-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.Modulo(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
   - [ModuloAssign(left,right)](#M-Bb-Expressions-ExpressionHelper-ModuloAssign-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.ModuloAssign(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
   - [Multiply(left,right)](#M-Bb-Expressions-ExpressionHelper-Multiply-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.Multiply(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
@@ -1102,6 +1091,7 @@
   - [Or(left,right)](#M-Bb-Expressions-ExpressionHelper-Or-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.Or(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
   - [OrAssign(left,right)](#M-Bb-Expressions-ExpressionHelper-OrAssign-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.OrAssign(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
   - [OrElse(left,right)](#M-Bb-Expressions-ExpressionHelper-OrElse-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.OrElse(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
+  - [OrderMethods(methods,type)](#M-Bb-Expressions-ExpressionHelper-OrderMethods-System-Collections-Generic-List{System-Reflection-MethodInfo},System-Type- 'Bb.Expressions.ExpressionHelper.OrderMethods(System.Collections.Generic.List{System.Reflection.MethodInfo},System.Type)')
   - [PostDecrementAssign(left)](#M-Bb-Expressions-ExpressionHelper-PostDecrementAssign-System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.PostDecrementAssign(System.Linq.Expressions.Expression)')
   - [PostIncrementAssign(left)](#M-Bb-Expressions-ExpressionHelper-PostIncrementAssign-System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.PostIncrementAssign(System.Linq.Expressions.Expression)')
   - [Power(left,right)](#M-Bb-Expressions-ExpressionHelper-Power-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.Power(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
@@ -1114,10 +1104,13 @@
   - [ResolveType(self)](#M-Bb-Expressions-ExpressionHelper-ResolveType-System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.ResolveType(System.Linq.Expressions.Expression)')
   - [RightShift(left,right)](#M-Bb-Expressions-ExpressionHelper-RightShift-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.RightShift(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
   - [RightShiftAssign(left,right)](#M-Bb-Expressions-ExpressionHelper-RightShiftAssign-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.RightShiftAssign(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
+  - [SortBestMethod(arguments,methods)](#M-Bb-Expressions-ExpressionHelper-SortBestMethod-System-Linq-Expressions-Expression[],System-Collections-Generic-List{System-Reflection-MethodInfo}- 'Bb.Expressions.ExpressionHelper.SortBestMethod(System.Linq.Expressions.Expression[],System.Collections.Generic.List{System.Reflection.MethodInfo})')
+  - [SortBestMethod(types,methods)](#M-Bb-Expressions-ExpressionHelper-SortBestMethod-System-Type[],System-Collections-Generic-List{System-Reflection-MethodInfo}- 'Bb.Expressions.ExpressionHelper.SortBestMethod(System.Type[],System.Collections.Generic.List{System.Reflection.MethodInfo})')
   - [Subtract(left,right)](#M-Bb-Expressions-ExpressionHelper-Subtract-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.Subtract(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
   - [SubtractAssign(left,right)](#M-Bb-Expressions-ExpressionHelper-SubtractAssign-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression- 'Bb.Expressions.ExpressionHelper.SubtractAssign(System.Linq.Expressions.Expression,System.Linq.Expressions.Expression)')
   - [Throw(type,args)](#M-Bb-Expressions-ExpressionHelper-Throw-System-Type,System-Linq-Expressions-Expression[]- 'Bb.Expressions.ExpressionHelper.Throw(System.Type,System.Linq.Expressions.Expression[])')
   - [TypeAs(left,type)](#M-Bb-Expressions-ExpressionHelper-TypeAs-System-Linq-Expressions-Expression,System-Type- 'Bb.Expressions.ExpressionHelper.TypeAs(System.Linq.Expressions.Expression,System.Type)')
+  - [TypeAsConstant(self)](#M-Bb-Expressions-ExpressionHelper-TypeAsConstant-System-Type- 'Bb.Expressions.ExpressionHelper.TypeAsConstant(System.Type)')
   - [TypeEqual(left,type)](#M-Bb-Expressions-ExpressionHelper-TypeEqual-System-Linq-Expressions-Expression,System-Type- 'Bb.Expressions.ExpressionHelper.TypeEqual(System.Linq.Expressions.Expression,System.Type)')
   - [TypeIs(left,type)](#M-Bb-Expressions-ExpressionHelper-TypeIs-System-Linq-Expressions-Expression,System-Type- 'Bb.Expressions.ExpressionHelper.TypeIs(System.Linq.Expressions.Expression,System.Type)')
 - [ExpressionMemberVisitor](#T-Bb-Expressions-ExpressionMemberVisitor 'Bb.Expressions.ExpressionMemberVisitor')
@@ -1160,6 +1153,8 @@
   - [CallInstance(args)](#M-Bb-ComponentModel-Factories-Factory`1-CallInstance-System-Object[]- 'Bb.ComponentModel.Factories.Factory`1.CallInstance(System.Object[])')
   - [Reset(args)](#M-Bb-ComponentModel-Factories-Factory`1-Reset 'Bb.ComponentModel.Factories.Factory`1.Reset')
 - [FakeMember](#T-ICSharpCode-Decompiler-TypeSystem-Implementation-FakeMember 'ICSharpCode.Decompiler.TypeSystem.Implementation.FakeMember')
+- [FieldAccessor](#T-Bb-ComponentModel-Accessors-FieldAccessor 'Bb.ComponentModel.Accessors.FieldAccessor')
+  - [#ctor(componentType,field)](#M-Bb-ComponentModel-Accessors-FieldAccessor-#ctor-System-Type,System-Reflection-FieldInfo,Bb-ComponentModel-Accessors-AccessorStrategyEnum- 'Bb.ComponentModel.Accessors.FieldAccessor.#ctor(System.Type,System.Reflection.FieldInfo,Bb.ComponentModel.Accessors.AccessorStrategyEnum)')
 - [FindResultType](#T-ICSharpCode-Decompiler-IL-Transforms-ILInlining-FindResultType 'ICSharpCode.Decompiler.IL.Transforms.ILInlining.FindResultType')
   - [Continue](#F-ICSharpCode-Decompiler-IL-Transforms-ILInlining-FindResultType-Continue 'ICSharpCode.Decompiler.IL.Transforms.ILInlining.FindResultType.Continue')
   - [Deconstruction](#F-ICSharpCode-Decompiler-IL-Transforms-ILInlining-FindResultType-Deconstruction 'ICSharpCode.Decompiler.IL.Transforms.ILInlining.FindResultType.Deconstruction')
@@ -1300,8 +1295,6 @@
 - [IDecompilerTypeSystem](#T-ICSharpCode-Decompiler-TypeSystem-IDecompilerTypeSystem 'ICSharpCode.Decompiler.TypeSystem.IDecompilerTypeSystem')
 - [IDocumentationProvider](#T-ICSharpCode-Decompiler-Documentation-IDocumentationProvider 'ICSharpCode.Decompiler.Documentation.IDocumentationProvider')
   - [GetDocumentation()](#M-ICSharpCode-Decompiler-Documentation-IDocumentationProvider-GetDocumentation-ICSharpCode-Decompiler-TypeSystem-IEntity- 'ICSharpCode.Decompiler.Documentation.IDocumentationProvider.GetDocumentation(ICSharpCode.Decompiler.TypeSystem.IEntity)')
-- [IDynamicComparerProperty](#T-Bb-TypeDescriptors-IDynamicComparerProperty 'Bb.TypeDescriptors.IDynamicComparerProperty')
-  - [PropertyOrder](#P-Bb-TypeDescriptors-IDynamicComparerProperty-PropertyOrder 'Bb.TypeDescriptors.IDynamicComparerProperty.PropertyOrder')
 - [IEntity](#T-ICSharpCode-Decompiler-TypeSystem-IEntity 'ICSharpCode.Decompiler.TypeSystem.IEntity')
   - [Accessibility](#P-ICSharpCode-Decompiler-TypeSystem-IEntity-Accessibility 'ICSharpCode.Decompiler.TypeSystem.IEntity.Accessibility')
   - [DeclaringType](#P-ICSharpCode-Decompiler-TypeSystem-IEntity-DeclaringType 'ICSharpCode.Decompiler.TypeSystem.IEntity.DeclaringType')
@@ -2122,6 +2115,9 @@
   - [ShowMetadataTokensInBase10](#P-ICSharpCode-Decompiler-Disassembler-MethodBodyDisassembler-ShowMetadataTokensInBase10 'ICSharpCode.Decompiler.Disassembler.MethodBodyDisassembler.ShowMetadataTokensInBase10')
   - [ShowSequencePoints](#P-ICSharpCode-Decompiler-Disassembler-MethodBodyDisassembler-ShowSequencePoints 'ICSharpCode.Decompiler.Disassembler.MethodBodyDisassembler.ShowSequencePoints')
 - [MethodConverter](#T-Bb-Converters-MethodConverter 'Bb.Converters.MethodConverter')
+  - [#ctor(delegate)](#M-Bb-Converters-MethodConverter-#ctor-System-Delegate- 'Bb.Converters.MethodConverter.#ctor(System.Delegate)')
+  - [#ctor(method)](#M-Bb-Converters-MethodConverter-#ctor-System-Reflection-ConstructorInfo- 'Bb.Converters.MethodConverter.#ctor(System.Reflection.ConstructorInfo)')
+  - [#ctor(method)](#M-Bb-Converters-MethodConverter-#ctor-System-Reflection-MethodInfo- 'Bb.Converters.MethodConverter.#ctor(System.Reflection.MethodInfo)')
   - [Case](#P-Bb-Converters-MethodConverter-Case 'Bb.Converters.MethodConverter.Case')
   - [IsGenericConverter](#P-Bb-Converters-MethodConverter-IsGenericConverter 'Bb.Converters.MethodConverter.IsGenericConverter')
   - [IsStatic](#P-Bb-Converters-MethodConverter-IsStatic 'Bb.Converters.MethodConverter.IsStatic')
@@ -2135,6 +2131,9 @@
   - [Equals(obj)](#M-Bb-Converters-MethodConverter-Equals-System-Object- 'Bb.Converters.MethodConverter.Equals(System.Object)')
   - [GetHashCode()](#M-Bb-Converters-MethodConverter-GetHashCode 'Bb.Converters.MethodConverter.GetHashCode')
   - [ToString()](#M-Bb-Converters-MethodConverter-ToString 'Bb.Converters.MethodConverter.ToString')
+  - [op_Implicit(delegate)](#M-Bb-Converters-MethodConverter-op_Implicit-System-Delegate-~Bb-Converters-MethodConverter 'Bb.Converters.MethodConverter.op_Implicit(System.Delegate)~Bb.Converters.MethodConverter')
+  - [op_Implicit(method)](#M-Bb-Converters-MethodConverter-op_Implicit-System-Reflection-MethodInfo-~Bb-Converters-MethodConverter 'Bb.Converters.MethodConverter.op_Implicit(System.Reflection.MethodInfo)~Bb.Converters.MethodConverter')
+  - [op_Implicit(method)](#M-Bb-Converters-MethodConverter-op_Implicit-System-Reflection-ConstructorInfo-~Bb-Converters-MethodConverter 'Bb.Converters.MethodConverter.op_Implicit(System.Reflection.ConstructorInfo)~Bb.Converters.MethodConverter')
 - [MethodDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-MethodDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.MethodDeclaration')
   - [PrivateImplementationType](#P-ICSharpCode-Decompiler-CSharp-Syntax-MethodDeclaration-PrivateImplementationType 'ICSharpCode.Decompiler.CSharp.Syntax.MethodDeclaration.PrivateImplementationType')
 - [MethodDiscovery](#T-Bb-ComponentModel-MethodDiscovery 'Bb.ComponentModel.MethodDiscovery')
@@ -2473,9 +2472,6 @@
 - [PointerReferenceExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-PointerReferenceExpression 'ICSharpCode.Decompiler.CSharp.Syntax.PointerReferenceExpression')
 - [PreProcessorDirective](#T-ICSharpCode-Decompiler-CSharp-Syntax-PreProcessorDirective 'ICSharpCode.Decompiler.CSharp.Syntax.PreProcessorDirective')
   - [Take](#P-ICSharpCode-Decompiler-CSharp-Syntax-PreProcessorDirective-Take 'ICSharpCode.Decompiler.CSharp.Syntax.PreProcessorDirective.Take')
-- [Preconditions](#T-Bb-TypeDescriptors-Preconditions 'Bb.TypeDescriptors.Preconditions')
-  - [CheckNotNullOrEmpty(value,parameterName)](#M-Bb-TypeDescriptors-Preconditions-CheckNotNullOrEmpty-System-String,System-String- 'Bb.TypeDescriptors.Preconditions.CheckNotNullOrEmpty(System.String,System.String)')
-  - [CheckNotNull\`\`1(value,parameterName)](#M-Bb-TypeDescriptors-Preconditions-CheckNotNull``1-``0,System-String- 'Bb.TypeDescriptors.Preconditions.CheckNotNull``1(``0,System.String)')
 - [PrettifyAssignments](#T-ICSharpCode-Decompiler-CSharp-Transforms-PrettifyAssignments 'ICSharpCode.Decompiler.CSharp.Transforms.PrettifyAssignments')
 - [PrimitiveExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-PrimitiveExpression 'ICSharpCode.Decompiler.CSharp.Syntax.PrimitiveExpression')
 - [PrimitiveType](#T-ICSharpCode-Decompiler-IL-PrimitiveType 'ICSharpCode.Decompiler.IL.PrimitiveType')
@@ -2497,9 +2493,7 @@
   - [FilePath](#P-ICSharpCode-Decompiler-Solution-ProjectItem-FilePath 'ICSharpCode.Decompiler.Solution.ProjectItem.FilePath')
   - [ProjectName](#P-ICSharpCode-Decompiler-Solution-ProjectItem-ProjectName 'ICSharpCode.Decompiler.Solution.ProjectItem.ProjectName')
 - [PropertyAccessor](#T-Bb-ComponentModel-Accessors-PropertyAccessor 'Bb.ComponentModel.Accessors.PropertyAccessor')
-  - [#ctor(componentType,property)](#M-Bb-ComponentModel-Accessors-PropertyAccessor-#ctor-System-Type,System-Reflection-PropertyInfo- 'Bb.ComponentModel.Accessors.PropertyAccessor.#ctor(System.Type,System.Reflection.PropertyInfo)')
-  - [GetProperties(componentType,withSubType)](#M-Bb-ComponentModel-Accessors-PropertyAccessor-GetProperties-System-Type,System-Boolean- 'Bb.ComponentModel.Accessors.PropertyAccessor.GetProperties(System.Type,System.Boolean)')
-  - [GetProperty(componentType,name)](#M-Bb-ComponentModel-Accessors-PropertyAccessor-GetProperty-System-Type,System-String- 'Bb.ComponentModel.Accessors.PropertyAccessor.GetProperty(System.Type,System.String)')
+  - [#ctor(componentType,property)](#M-Bb-ComponentModel-Accessors-PropertyAccessor-#ctor-System-Type,System-Reflection-PropertyInfo,Bb-ComponentModel-Accessors-AccessorStrategyEnum- 'Bb.ComponentModel.Accessors.PropertyAccessor.#ctor(System.Type,System.Reflection.PropertyInfo,Bb.ComponentModel.Accessors.AccessorStrategyEnum)')
 - [PropertyBinder\`2](#T-Bb-ComponentModel-Binders-PropertyBinder`2 'Bb.ComponentModel.Binders.PropertyBinder`2')
   - [#ctor()](#M-Bb-ComponentModel-Binders-PropertyBinder`2-#ctor 'Bb.ComponentModel.Binders.PropertyBinder`2.#ctor')
   - [Bind\`\`1(expression,action)](#M-Bb-ComponentModel-Binders-PropertyBinder`2-Bind``1-System-Linq-Expressions-Expression{System-Func{`0,``0}},System-Action{`1,``0}- 'Bb.ComponentModel.Binders.PropertyBinder`2.Bind``1(System.Linq.Expressions.Expression{System.Func{`0,``0}},System.Action{`1,``0})')
@@ -2558,6 +2552,9 @@
   - [ToTypeReference(type)](#M-ICSharpCode-Decompiler-TypeSystem-ReflectionHelper-ToTypeReference-System-Type- 'ICSharpCode.Decompiler.TypeSystem.ReflectionHelper.ToTypeReference(System.Type)')
   - [ToTypeReference(typeCode)](#M-ICSharpCode-Decompiler-TypeSystem-ReflectionHelper-ToTypeReference-System-TypeCode- 'ICSharpCode.Decompiler.TypeSystem.ReflectionHelper.ToTypeReference(System.TypeCode)')
 - [ReflectionNameParseException](#T-ICSharpCode-Decompiler-TypeSystem-ReflectionNameParseException 'ICSharpCode.Decompiler.TypeSystem.ReflectionNameParseException')
+- [ReflexionHelper](#T-Bb-Expressions-ReflexionHelper 'Bb.Expressions.ReflexionHelper')
+  - [GetMethodList(self)](#M-Bb-Expressions-ReflexionHelper-GetMethodList-System-Type- 'Bb.Expressions.ReflexionHelper.GetMethodList(System.Type)')
+  - [GetMethods(self,filter)](#M-Bb-Expressions-ReflexionHelper-GetMethods-System-Type,System-Func{System-Reflection-MethodInfo,System-Boolean}- 'Bb.Expressions.ReflexionHelper.GetMethods(System.Type,System.Func{System.Reflection.MethodInfo,System.Boolean})')
 - [RemoveCLSCompliantAttribute](#T-ICSharpCode-Decompiler-CSharp-Transforms-RemoveCLSCompliantAttribute 'ICSharpCode.Decompiler.CSharp.Transforms.RemoveCLSCompliantAttribute')
 - [RemoveCompilerGeneratedAssemblyAttributes](#T-ICSharpCode-Decompiler-CSharp-Transforms-RemoveCompilerGeneratedAssemblyAttributes 'ICSharpCode.Decompiler.CSharp.Transforms.RemoveCompilerGeneratedAssemblyAttributes')
 - [RemoveDeadVariableInit](#T-ICSharpCode-Decompiler-IL-Transforms-RemoveDeadVariableInit 'ICSharpCode.Decompiler.IL.Transforms.RemoveDeadVariableInit')
@@ -2914,15 +2911,6 @@
   - [ElementNames](#P-ICSharpCode-Decompiler-TypeSystem-TupleTypeReference-ElementNames 'ICSharpCode.Decompiler.TypeSystem.TupleTypeReference.ElementNames')
   - [ElementTypes](#P-ICSharpCode-Decompiler-TypeSystem-TupleTypeReference-ElementTypes 'ICSharpCode.Decompiler.TypeSystem.TupleTypeReference.ElementTypes')
 - [TypeDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-TypeDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.TypeDeclaration')
-- [TypeDescriptorExtension](#T-Bb-TypeDescriptors-TypeDescriptorExtension 'Bb.TypeDescriptors.TypeDescriptorExtension')
-  - [GetAttribute\`\`1(property)](#M-Bb-TypeDescriptors-TypeDescriptorExtension-GetAttribute``1-System-ComponentModel-PropertyDescriptor- 'Bb.TypeDescriptors.TypeDescriptorExtension.GetAttribute``1(System.ComponentModel.PropertyDescriptor)')
-  - [GetAttribute\`\`1(event)](#M-Bb-TypeDescriptors-TypeDescriptorExtension-GetAttribute``1-System-ComponentModel-EventDescriptor- 'Bb.TypeDescriptors.TypeDescriptorExtension.GetAttribute``1(System.ComponentModel.EventDescriptor)')
-  - [GetAttributes\`\`1(property)](#M-Bb-TypeDescriptors-TypeDescriptorExtension-GetAttributes``1-System-ComponentModel-PropertyDescriptor- 'Bb.TypeDescriptors.TypeDescriptorExtension.GetAttributes``1(System.ComponentModel.PropertyDescriptor)')
-  - [GetAttributes\`\`1(event)](#M-Bb-TypeDescriptors-TypeDescriptorExtension-GetAttributes``1-System-ComponentModel-EventDescriptor- 'Bb.TypeDescriptors.TypeDescriptorExtension.GetAttributes``1(System.ComponentModel.EventDescriptor)')
-  - [GetEventDescriptors(type,names)](#M-Bb-TypeDescriptors-TypeDescriptorExtension-GetEventDescriptors-System-Type,System-String[]- 'Bb.TypeDescriptors.TypeDescriptorExtension.GetEventDescriptors(System.Type,System.String[])')
-  - [GetEventDescriptors(type,filter)](#M-Bb-TypeDescriptors-TypeDescriptorExtension-GetEventDescriptors-System-Type,System-Predicate{System-ComponentModel-EventDescriptor}- 'Bb.TypeDescriptors.TypeDescriptorExtension.GetEventDescriptors(System.Type,System.Predicate{System.ComponentModel.EventDescriptor})')
-  - [GetPropertyDescriptors(type,names)](#M-Bb-TypeDescriptors-TypeDescriptorExtension-GetPropertyDescriptors-System-Type,System-String[]- 'Bb.TypeDescriptors.TypeDescriptorExtension.GetPropertyDescriptors(System.Type,System.String[])')
-  - [GetPropertyDescriptors(type,filter)](#M-Bb-TypeDescriptors-TypeDescriptorExtension-GetPropertyDescriptors-System-Type,System-Predicate{System-ComponentModel-PropertyDescriptor}- 'Bb.TypeDescriptors.TypeDescriptorExtension.GetPropertyDescriptors(System.Type,System.Predicate{System.ComponentModel.PropertyDescriptor})')
 - [TypeDiscovery](#T-Bb-ComponentModel-TypeDiscovery 'Bb.ComponentModel.TypeDiscovery')
   - [Assemblies](#F-Bb-ComponentModel-TypeDiscovery-Assemblies 'Bb.ComponentModel.TypeDiscovery.Assemblies')
   - [OnRegisterException](#F-Bb-ComponentModel-TypeDiscovery-OnRegisterException 'Bb.ComponentModel.TypeDiscovery.OnRegisterException')
@@ -3505,6 +3493,31 @@ get/set/add/remove
 
 Gets the 'get'/'set'/'init'/'add'/'remove' keyword
 
+<a name='T-Bb-ComponentModel-Accessors-AccessorExtensions'></a>
+## AccessorExtensions `type`
+
+##### Namespace
+
+Bb.ComponentModel.Accessors
+
+<a name='M-Bb-ComponentModel-Accessors-AccessorExtensions-GetAccessors-System-Type,Bb-ComponentModel-Accessors-AccessorStrategyEnum-'></a>
+### GetAccessors(type,strategy) `method`
+
+##### Summary
+
+Returns the property accessor list.
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
+| strategy | [Bb.ComponentModel.Accessors.AccessorStrategyEnum](#T-Bb-ComponentModel-Accessors-AccessorStrategyEnum 'Bb.ComponentModel.Accessors.AccessorStrategyEnum') |  |
+
 <a name='T-Bb-ComponentModel-Accessors-AccessorItem'></a>
 ## AccessorItem `type`
 
@@ -3516,7 +3529,7 @@ Bb.ComponentModel.Accessors
 
 Base accessor
 
-<a name='M-Bb-ComponentModel-Accessors-AccessorItem-#ctor-Bb-ComponentModel-Accessors-MemberTypeEnum-'></a>
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-#ctor-Bb-ComponentModel-Accessors-MemberTypeEnum,Bb-ComponentModel-Accessors-AccessorStrategyEnum-'></a>
 ### #ctor(memberTypeEnum) `constructor`
 
 ##### Summary
@@ -3529,19 +3542,19 @@ Initializes a new instance of the [AccessorItem](#T-Bb-ComponentModel-Accessors-
 | ---- | ---- | ----------- |
 | memberTypeEnum | [Bb.ComponentModel.Accessors.MemberTypeEnum](#T-Bb-ComponentModel-Accessors-MemberTypeEnum 'Bb.ComponentModel.Accessors.MemberTypeEnum') | The member type enum. |
 
-<a name='F-Bb-ComponentModel-Accessors-AccessorItem-_accessors'></a>
-### _accessors `constants`
-
-##### Summary
-
-The _accessors
-
 <a name='F-Bb-ComponentModel-Accessors-AccessorItem-_lock'></a>
 ### _lock `constants`
 
 ##### Summary
 
 The _lock
+
+<a name='F-Bb-ComponentModel-Accessors-AccessorItem-_strategyPropertiesAccessors'></a>
+### _strategyPropertiesAccessors `constants`
+
+##### Summary
+
+The _accessors
 
 <a name='P-Bb-ComponentModel-Accessors-AccessorItem-CanRead'></a>
 ### CanRead `property`
@@ -3649,6 +3662,13 @@ Gets a value indicating whether this [IAccessorItem](#T-IAccessorItem 'IAccessor
 
 Gets or sets the set value method.
 
+<a name='P-Bb-ComponentModel-Accessors-AccessorItem-Strategy'></a>
+### Strategy `property`
+
+##### Summary
+
+Gets the strategy accessor.
+
 <a name='P-Bb-ComponentModel-Accessors-AccessorItem-Tag'></a>
 ### Tag `property`
 
@@ -3691,23 +3711,19 @@ This method has no parameters.
 | ---- | ----------- |
 | T |  |
 
-<a name='M-Bb-ComponentModel-Accessors-AccessorItem-Get-System-Type,System-Boolean-'></a>
-### Get(componentType,withPropertiesEmbeddedInSubType) `method`
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-ConvertBeforeSettingValue-System-Object,System-Object-'></a>
+### ConvertBeforeSettingValue(instance,value) `method`
 
 ##### Summary
 
-Gets the specified component type.
-
-##### Returns
-
-
+Convert value before setting it.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| componentType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | Type of the component. |
-| withPropertiesEmbeddedInSubType | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | if set to `true` [with sub type]. |
+| instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') |  |
+| value | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') |  |
 
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes'></a>
 ### GetAttributes() `method`
@@ -3739,12 +3755,12 @@ Gets the attribute's list.
 
 This method has no parameters.
 
-<a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetTypedValue``1-System-Object-'></a>
-### GetTypedValue\`\`1(item) `method`
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetPropertiesImpl-System-Type,Bb-ComponentModel-Accessors-AccessorStrategyEnum-'></a>
+### GetPropertiesImpl(componentType,strategy) `method`
 
 ##### Summary
 
-Gets the typed value.
+Gets the specified component type.
 
 ##### Returns
 
@@ -3754,13 +3770,31 @@ Gets the typed value.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| item | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The item. |
+| componentType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | Type of the component. |
+| strategy | [Bb.ComponentModel.Accessors.AccessorStrategyEnum](#T-Bb-ComponentModel-Accessors-AccessorStrategyEnum 'Bb.ComponentModel.Accessors.AccessorStrategyEnum') | strategy to use |
+
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetTypedValue``1-System-Object-'></a>
+### GetTypedValue\`\`1(instance) `method`
+
+##### Summary
+
+Gets the typed value converted in specified type.
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The instance. |
 
 ##### Generic Types
 
 | Name | Description |
 | ---- | ----------- |
-| T1 | The type of the 1. |
+| T1 | The type of the returned value. |
 
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetValidatedValue-System-Object,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}-'></a>
 ### GetValidatedValue(instance,attributes) `method`
@@ -4102,6 +4136,20 @@ Validates the specified dob.
 | value | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The value to validate. |
 | member | [System.Reflection.MemberInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.MemberInfo 'System.Reflection.MemberInfo') | The member. |
 | attributes | [System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}') | The attributes. |
+
+<a name='T-Bb-ComponentModel-Accessors-AccessorStrategyEnum'></a>
+## AccessorStrategyEnum `type`
+
+##### Namespace
+
+Bb.ComponentModel.Accessors
+
+<a name='F-Bb-ComponentModel-Accessors-AccessorStrategyEnum-Direct'></a>
+### Direct `constants`
+
+##### Summary
+
+direct copy of the value in the property
 
 <a name='T-ICSharpCode-Decompiler-CSharp-Transforms-AddCheckedBlocks'></a>
 ## AddCheckedBlocks `type`
@@ -10513,349 +10561,6 @@ ICSharpCode.Decompiler.CSharp.Syntax
 
 Condition ? TrueExpression : FalseExpression
 
-<a name='T-Bb-TypeDescriptors-ConfigurationDescriptor'></a>
-## ConfigurationDescriptor `type`
-
-##### Namespace
-
-Bb.TypeDescriptors
-
-##### Summary
-
-Configuration descriptor
-
-<a name='M-Bb-TypeDescriptors-ConfigurationDescriptor-#ctor-System-Type-'></a>
-### #ctor() `constructor`
-
-##### Summary
-
-initializes a new instance of the [ConfigurationDescriptor](#T-Bb-TypeDescriptors-ConfigurationDescriptor 'Bb.TypeDescriptors.ConfigurationDescriptor') class.
-
-##### Parameters
-
-This constructor has no parameters.
-
-<a name='M-Bb-TypeDescriptors-ConfigurationDescriptor-AddProperties-Bb-TypeDescriptors-ConfigurationPropertyDescriptor[]-'></a>
-### AddProperties(customs) `method`
-
-##### Summary
-
-add properties to the configuration descriptor
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| customs | [Bb.TypeDescriptors.ConfigurationPropertyDescriptor[]](#T-Bb-TypeDescriptors-ConfigurationPropertyDescriptor[] 'Bb.TypeDescriptors.ConfigurationPropertyDescriptor[]') |  |
-
-<a name='M-Bb-TypeDescriptors-ConfigurationDescriptor-AddProperty-System-String,System-Type,System-Action{Bb-TypeDescriptors-ConfigurationPropertyDescriptor}-'></a>
-### AddProperty(name,type,initializer) `method`
-
-##### Summary
-
-Add a property to the configuration descriptor
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
-| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
-| initializer | [System.Action{Bb.TypeDescriptors.ConfigurationPropertyDescriptor}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.TypeDescriptors.ConfigurationPropertyDescriptor}') |  |
-
-<a name='M-Bb-TypeDescriptors-ConfigurationDescriptor-Property-System-String,System-Action{Bb-TypeDescriptors-ConfigurationPropertyDescriptor}-'></a>
-### Property(name,type,initializer) `method`
-
-##### Summary
-
-Add a property to the configuration descriptor
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
-| type | [System.Action{Bb.TypeDescriptors.ConfigurationPropertyDescriptor}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.TypeDescriptors.ConfigurationPropertyDescriptor}') |  |
-
-<a name='M-Bb-TypeDescriptors-ConfigurationDescriptor-RemoveProperties-System-String[]-'></a>
-### RemoveProperties(names) `method`
-
-##### Summary
-
-remove properties from the configuration descriptor and mark the property as excluded
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| names | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') |  |
-
-<a name='T-Bb-TypeDescriptors-ConfigurationDescriptorSelector'></a>
-## ConfigurationDescriptorSelector `type`
-
-##### Namespace
-
-Bb.TypeDescriptors
-
-##### Summary
-
-configuration descriptor selector
-
-<a name='M-Bb-TypeDescriptors-ConfigurationDescriptorSelector-#ctor'></a>
-### #ctor() `constructor`
-
-##### Summary
-
-Initializes a new instance of the [ConfigurationDescriptorSelector](#T-Bb-TypeDescriptors-ConfigurationDescriptorSelector 'Bb.TypeDescriptors.ConfigurationDescriptorSelector') class.
-
-##### Parameters
-
-This constructor has no parameters.
-
-<a name='P-Bb-TypeDescriptors-ConfigurationDescriptorSelector-List'></a>
-### List `property`
-
-##### Summary
-
-List of configuration descriptors
-
-<a name='M-Bb-TypeDescriptors-ConfigurationDescriptorSelector-Add-Bb-TypeDescriptors-ConfigurationDescriptor-'></a>
-### Add(configuration) `method`
-
-##### Summary
-
-Add a new configuration descriptor
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| configuration | [Bb.TypeDescriptors.ConfigurationDescriptor](#T-Bb-TypeDescriptors-ConfigurationDescriptor 'Bb.TypeDescriptors.ConfigurationDescriptor') |  |
-
-<a name='M-Bb-TypeDescriptors-ConfigurationDescriptorSelector-Get-System-Object-'></a>
-### Get(instance) `method`
-
-##### Summary
-
-Get the configuration descriptor for a specific instance
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') |  |
-
-<a name='T-Bb-TypeDescriptors-ConfigurationPropertyDescriptor'></a>
-## ConfigurationPropertyDescriptor `type`
-
-##### Namespace
-
-Bb.TypeDescriptors
-
-<a name='M-Bb-TypeDescriptors-ConfigurationPropertyDescriptor-Clone'></a>
-### Clone() `method`
-
-##### Summary
-
-Clone the property descriptor
-
-##### Returns
-
-
-
-##### Parameters
-
-This method has no parameters.
-
-<a name='T-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension'></a>
-## ConfigurationPropertyDescriptorExtension `type`
-
-##### Namespace
-
-Bb.TypeDescriptors
-
-<a name='M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-CanResetValue-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-Boolean-'></a>
-### CanResetValue(self,value) `method`
-
-##### Summary
-
-Set the value CanResetValue of the configuration property descriptor
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| self | [Bb.TypeDescriptors.ConfigurationPropertyDescriptor](#T-Bb-TypeDescriptors-ConfigurationPropertyDescriptor 'Bb.TypeDescriptors.ConfigurationPropertyDescriptor') |  |
-| value | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') |  |
-
-<a name='M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-Category-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-String-'></a>
-### Category(self,value) `method`
-
-##### Summary
-
-Set the value Category of the configuration property descriptor
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| self | [Bb.TypeDescriptors.ConfigurationPropertyDescriptor](#T-Bb-TypeDescriptors-ConfigurationPropertyDescriptor 'Bb.TypeDescriptors.ConfigurationPropertyDescriptor') |  |
-| value | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
-
-<a name='M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-DefaultValue-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-Object-'></a>
-### DefaultValue(self,defaultValue) `method`
-
-##### Summary
-
-Set the default value of the property
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| self | [Bb.TypeDescriptors.ConfigurationPropertyDescriptor](#T-Bb-TypeDescriptors-ConfigurationPropertyDescriptor 'Bb.TypeDescriptors.ConfigurationPropertyDescriptor') |  |
-| defaultValue | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') |  |
-
-<a name='M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-Description-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-String-'></a>
-### Description(self,value) `method`
-
-##### Summary
-
-Set the value Description of the configuration property descriptor
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| self | [Bb.TypeDescriptors.ConfigurationPropertyDescriptor](#T-Bb-TypeDescriptors-ConfigurationPropertyDescriptor 'Bb.TypeDescriptors.ConfigurationPropertyDescriptor') |  |
-| value | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
-
-<a name='M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-DisplayName-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-String-'></a>
-### DisplayName(self,value) `method`
-
-##### Summary
-
-Set the value DisplayName of the configuration property descriptor
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| self | [Bb.TypeDescriptors.ConfigurationPropertyDescriptor](#T-Bb-TypeDescriptors-ConfigurationPropertyDescriptor 'Bb.TypeDescriptors.ConfigurationPropertyDescriptor') |  |
-| value | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
-
-<a name='M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-IsBrowsable-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-Boolean-'></a>
-### IsBrowsable(self,isBrowsable) `method`
-
-##### Summary
-
-Make the property browsable in the property grid
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| self | [Bb.TypeDescriptors.ConfigurationPropertyDescriptor](#T-Bb-TypeDescriptors-ConfigurationPropertyDescriptor 'Bb.TypeDescriptors.ConfigurationPropertyDescriptor') |  |
-| isBrowsable | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') |  |
-
-<a name='M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-IsReadOnly-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-Boolean-'></a>
-### IsReadOnly(self,value) `method`
-
-##### Summary
-
-Set the value IsReadOnly of the configuration property descriptor
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| self | [Bb.TypeDescriptors.ConfigurationPropertyDescriptor](#T-Bb-TypeDescriptors-ConfigurationPropertyDescriptor 'Bb.TypeDescriptors.ConfigurationPropertyDescriptor') |  |
-| value | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') |  |
-
-<a name='M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-PropertyOrder-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-Int32-'></a>
-### PropertyOrder(self,value) `method`
-
-##### Summary
-
-Set the order in the list of propetyDescriptor
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| self | [Bb.TypeDescriptors.ConfigurationPropertyDescriptor](#T-Bb-TypeDescriptors-ConfigurationPropertyDescriptor 'Bb.TypeDescriptors.ConfigurationPropertyDescriptor') |  |
-| value | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') |  |
-
-<a name='M-Bb-TypeDescriptors-ConfigurationPropertyDescriptorExtension-ShouldSerializeValue-Bb-TypeDescriptors-ConfigurationPropertyDescriptor,System-Boolean-'></a>
-### ShouldSerializeValue(self,value) `method`
-
-##### Summary
-
-Set the value ShouldSerializeValue of the configuration property descriptor
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| self | [Bb.TypeDescriptors.ConfigurationPropertyDescriptor](#T-Bb-TypeDescriptors-ConfigurationPropertyDescriptor 'Bb.TypeDescriptors.ConfigurationPropertyDescriptor') |  |
-| value | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') |  |
-
 <a name='T-ICSharpCode-Decompiler-Semantics-ConstantResolveResult'></a>
 ## ConstantResolveResult `type`
 
@@ -11835,6 +11540,20 @@ Constructor
 
 This method has no parameters.
 
+<a name='M-Bb-Expressions-ConverterHelper-AppendConverter-System-Delegate,System-Boolean-'></a>
+### AppendConverter(method,replaceExisting) `method`
+
+##### Summary
+
+Append new method to register
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| method | [System.Delegate](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Delegate 'System.Delegate') |  |
+| replaceExisting | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') |  |
+
 <a name='M-Bb-Expressions-ConverterHelper-AppendConverters-System-Type,System-Nullable{System-Boolean},System-Reflection-BindingFlags,System-Func{System-Reflection-MethodInfo,System-Boolean}-'></a>
 ### AppendConverters(type,replaceExisting,bindings) `method`
 
@@ -11985,6 +11704,346 @@ Remove specified type
 | ---- | ---- | ----------- |
 | type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | specified type to remove |
 
+<a name='M-Bb-Expressions-ConverterHelper-ToBoolean-System-String-'></a>
+### ToBoolean(self) `method`
+
+##### Summary
+
+Convert a string to boolean
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToBoolean-System-Int32-'></a>
+### ToBoolean(self) `method`
+
+##### Summary
+
+Convert a string to boolean
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToByte-System-Char[]-'></a>
+### ToByte(value) `method`
+
+##### Summary
+
+Convert a string to byte
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Char[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char[] 'System.Char[]') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToByte-System-Byte[]-'></a>
+### ToByte(value) `method`
+
+##### Summary
+
+Convert a string to byte
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Byte[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Byte[] 'System.Byte[]') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToByte-System-Single-'></a>
+### ToByte(self) `method`
+
+##### Summary
+
+Convert a string to byte
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Single](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Single 'System.Single') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToByteArray-System-String-'></a>
+### ToByteArray(value) `method`
+
+##### Summary
+
+Convert a string to byte array
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToByteArray-System-Char[]-'></a>
+### ToByteArray(value) `method`
+
+##### Summary
+
+Convert a string to byte array
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Char[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char[] 'System.Char[]') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToByteArray-System-Char-'></a>
+### ToByteArray(value) `method`
+
+##### Summary
+
+Convert a string to byte array
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Char](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char 'System.Char') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToByteArray-System-Int32-'></a>
+### ToByteArray(value) `method`
+
+##### Summary
+
+Convert a string to byte array
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToChar-System-Single-'></a>
+### ToChar(self) `method`
+
+##### Summary
+
+Convert a string to char
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Single](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Single 'System.Single') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToChar-System-Double-'></a>
+### ToChar(self) `method`
+
+##### Summary
+
+Convert a string to char
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Double](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Double 'System.Double') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToChar-System-Boolean-'></a>
+### ToChar(self) `method`
+
+##### Summary
+
+Convert a string to char
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToChar-System-Decimal-'></a>
+### ToChar(self) `method`
+
+##### Summary
+
+Convert a string to char
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Decimal](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Decimal 'System.Decimal') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToChar-System-Int32-'></a>
+### ToChar(self) `method`
+
+##### Summary
+
+Convert a string to char
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToChar-System-Byte[]-'></a>
+### ToChar(value) `method`
+
+##### Summary
+
+Convert a string to char
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Byte[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Byte[] 'System.Byte[]') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToChar-System-SByte[]-'></a>
+### ToChar(value) `method`
+
+##### Summary
+
+Convert a string to char
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.SByte[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.SByte[] 'System.SByte[]') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToChar-System-Char[]-'></a>
+### ToChar(value) `method`
+
+##### Summary
+
+Convert a string to char
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Char[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char[] 'System.Char[]') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToCharArray-System-Int32-'></a>
+### ToCharArray(value) `method`
+
+##### Summary
+
+Convert a string to char array
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToCharArray-System-Guid-'></a>
+### ToCharArray(value) `method`
+
+##### Summary
+
+Convert a string to char array
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Guid](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Guid 'System.Guid') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToCharArray-System-Byte[]-'></a>
+### ToCharArray(value) `method`
+
+##### Summary
+
+Convert a string to char array
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Byte[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Byte[] 'System.Byte[]') |  |
+
 <a name='M-Bb-Expressions-ConverterHelper-ToDateTime-System-DateTimeOffset-'></a>
 ### ToDateTime(value) `method`
 
@@ -12001,6 +12060,23 @@ Convert a DateTime to a DateTimeOffset
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | value | [System.DateTimeOffset](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTimeOffset 'System.DateTimeOffset') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDateTimeOffser-System-TimeSpan-'></a>
+### ToDateTimeOffser(value) `method`
+
+##### Summary
+
+Convert a string to DateTimeOffset
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.TimeSpan](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.TimeSpan 'System.TimeSpan') |  |
 
 <a name='M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-String,System-Globalization-CultureInfo-'></a>
 ### ToDateTimeOffset(value,cultureInfo) `method`
@@ -12036,6 +12112,431 @@ Convert a DateTimeOffset to a DateTime
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | value | [System.DateTime](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTime 'System.DateTime') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-SByte-'></a>
+### ToDateTimeOffset(value) `method`
+
+##### Summary
+
+Convert a DateTimeOffset to a DateTime
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.SByte](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.SByte 'System.SByte') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Byte-'></a>
+### ToDateTimeOffset(value) `method`
+
+##### Summary
+
+Convert a DateTimeOffset to a DateTime
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Byte](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Byte 'System.Byte') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Int16-'></a>
+### ToDateTimeOffset(value) `method`
+
+##### Summary
+
+Convert a DateTimeOffset to a DateTime
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Int16](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int16 'System.Int16') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-UInt16-'></a>
+### ToDateTimeOffset(value) `method`
+
+##### Summary
+
+Convert a DateTimeOffset to a DateTime
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.UInt16](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.UInt16 'System.UInt16') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Int32-'></a>
+### ToDateTimeOffset(value) `method`
+
+##### Summary
+
+Convert a DateTimeOffset to a DateTime
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-UInt32-'></a>
+### ToDateTimeOffset(value) `method`
+
+##### Summary
+
+Convert a DateTimeOffset to a DateTime
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.UInt32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.UInt32 'System.UInt32') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Int64-'></a>
+### ToDateTimeOffset(value) `method`
+
+##### Summary
+
+Convert a DateTimeOffset to a DateTime
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'System.Int64') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-UInt64-'></a>
+### ToDateTimeOffset(value) `method`
+
+##### Summary
+
+Convert a DateTimeOffset to a DateTime
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.UInt64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.UInt64 'System.UInt64') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Boolean-'></a>
+### ToDateTimeOffset(value) `method`
+
+##### Summary
+
+Convert a DateTimeOffset to a DateTime
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Char-'></a>
+### ToDateTimeOffset(value) `method`
+
+##### Summary
+
+Convert a DateTimeOffset to a DateTime
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Char](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char 'System.Char') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Single-'></a>
+### ToDateTimeOffset(value) `method`
+
+##### Summary
+
+Convert a DateTimeOffset to a DateTime
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Single](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Single 'System.Single') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Double-'></a>
+### ToDateTimeOffset(value) `method`
+
+##### Summary
+
+Convert a DateTimeOffset to a DateTime
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Double](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Double 'System.Double') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Decimal-'></a>
+### ToDateTimeOffset(value) `method`
+
+##### Summary
+
+Convert a DateTimeOffset to a DateTime
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Decimal](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Decimal 'System.Decimal') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDecimal-System-Char-'></a>
+### ToDecimal(value) `method`
+
+##### Summary
+
+Convert a string to Decimal
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Char](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char 'System.Char') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDouble-System-Char-'></a>
+### ToDouble(value) `method`
+
+##### Summary
+
+Convert a string to Double
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Char](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char 'System.Char') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToGuid-System-Char[]-'></a>
+### ToGuid(value) `method`
+
+##### Summary
+
+Convert a string to Guid
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Char[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char[] 'System.Char[]') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToInt16-System-Single-'></a>
+### ToInt16(value) `method`
+
+##### Summary
+
+Convert a string to Int16
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Single](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Single 'System.Single') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToInt16-System-Double-'></a>
+### ToInt16(value) `method`
+
+##### Summary
+
+Convert a string to Int16
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Double](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Double 'System.Double') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToInt16-System-Char-'></a>
+### ToInt16(value) `method`
+
+##### Summary
+
+Convert a string to Int16
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Char](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char 'System.Char') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToInt32-System-Single-'></a>
+### ToInt32(value) `method`
+
+##### Summary
+
+Convert a string to Int32
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Single](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Single 'System.Single') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToInt32-System-Double-'></a>
+### ToInt32(value) `method`
+
+##### Summary
+
+Convert a string to Int32
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Double](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Double 'System.Double') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToInt32-System-Char-'></a>
+### ToInt32(value) `method`
+
+##### Summary
+
+Convert a string to Int32
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Char](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char 'System.Char') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToInt64-System-Single-'></a>
+### ToInt64(value) `method`
+
+##### Summary
+
+Convert a string to Int64
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Single](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Single 'System.Single') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToInt64-System-Double-'></a>
+### ToInt64(value) `method`
+
+##### Summary
+
+Convert a string to Int64
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Double](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Double 'System.Double') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToInt64-System-Char-'></a>
+### ToInt64(value) `method`
+
+##### Summary
+
+Convert a string to Int64
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Char](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char 'System.Char') |  |
 
 <a name='M-Bb-Expressions-ConverterHelper-ToObject-System-Object,System-Type,Bb-Converters-ConverterContext-'></a>
 ### ToObject(self,targetType) `method`
@@ -12077,6 +12578,159 @@ Convert a value to specified target type
 | Name | Description |
 | ---- | ----------- |
 | T | Target type |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToSByte-System-Char[]-'></a>
+### ToSByte(value) `method`
+
+##### Summary
+
+Convert a string to sbyte
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Char[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char[] 'System.Char[]') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToSByte-System-Byte[]-'></a>
+### ToSByte(value) `method`
+
+##### Summary
+
+Convert a string to sbyte
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Byte[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Byte[] 'System.Byte[]') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToSByte-System-SByte[]-'></a>
+### ToSByte(value) `method`
+
+##### Summary
+
+Convert a string to sbyte
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.SByte[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.SByte[] 'System.SByte[]') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToSingle-System-Char-'></a>
+### ToSingle(value) `method`
+
+##### Summary
+
+Convert a string to Single
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Char](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char 'System.Char') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToString-System-Guid-'></a>
+### ToString(value) `method`
+
+##### Summary
+
+Convert a DateTime to string
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.Guid](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Guid 'System.Guid') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToString-System-Char[]-'></a>
+### ToString(self) `method`
+
+##### Summary
+
+Convert a DateTime to string
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Char[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char[] 'System.Char[]') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToString-System-Byte[]-'></a>
+### ToString(self) `method`
+
+##### Summary
+
+Convert a DateTime to string
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Byte[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Byte[] 'System.Byte[]') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToTimeSpan-System-DateTime-'></a>
+### ToTimeSpan(value) `method`
+
+##### Summary
+
+Convert a DateTime to TimeSpan
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.DateTime](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTime 'System.DateTime') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToTimeSpan-System-DateTimeOffset-'></a>
+### ToTimeSpan(value) `method`
+
+##### Summary
+
+Convert a DateTimeOffset to TimeSpan
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| value | [System.DateTimeOffset](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTimeOffset 'System.DateTimeOffset') |  |
 
 <a name='T-Bb-Expressions-ConverterHelperNullable'></a>
 ## ConverterHelperNullable `type`
@@ -14008,445 +14662,6 @@ ILAst representation of a cast inside a dynamic expression (maps to Binder.Conve
 
 Returns the type operand.
 
-<a name='T-Bb-TypeDescriptors-DynamicDescriptorInstanceContainer'></a>
-## DynamicDescriptorInstanceContainer `type`
-
-##### Namespace
-
-Bb.TypeDescriptors
-
-<a name='M-Bb-TypeDescriptors-DynamicDescriptorInstanceContainer-#ctor-System-Object-'></a>
-### #ctor(parent) `constructor`
-
-##### Summary
-
-Initializes a new instance of the [DynamicDescriptorInstanceContainer](#T-Bb-TypeDescriptors-DynamicDescriptorInstanceContainer 'Bb.TypeDescriptors.DynamicDescriptorInstanceContainer') class.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| parent | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') |  |
-
-<a name='M-Bb-TypeDescriptors-DynamicDescriptorInstanceContainer-GetProperty-System-String-'></a>
-### GetProperty(name) `method`
-
-##### Summary
-
-return the value of the property specified by the name
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
-
-<a name='M-Bb-TypeDescriptors-DynamicDescriptorInstanceContainer-GetPropertyToString-System-String-'></a>
-### GetPropertyToString(name) `method`
-
-##### Summary
-
-return the value of the property in string format
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
-
-<a name='M-Bb-TypeDescriptors-DynamicDescriptorInstanceContainer-SetProperty-System-String,System-Object-'></a>
-### SetProperty(name,value) `method`
-
-##### Summary
-
-Set the value of the property specified by the name
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
-| value | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') |  |
-
-<a name='T-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor'></a>
-## DynamicExistingPropertyDescriptor `type`
-
-##### Namespace
-
-Bb.TypeDescriptors
-
-##### Summary
-
-A runtime-customizable implementation of [PropertyDescriptor](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.PropertyDescriptor 'System.ComponentModel.PropertyDescriptor').
-
-<a name='M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-#ctor-System-ComponentModel-PropertyDescriptor,Bb-ComponentModel-Accessors-AccessorItem-'></a>
-### #ctor(descriptor) `constructor`
-
-##### Summary
-
-Initializes a new instance of the [DynamicPropertyDescriptor](#T-Bb-TypeDescriptors-DynamicPropertyDescriptor 'Bb.TypeDescriptors.DynamicPropertyDescriptor') class.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| descriptor | [System.ComponentModel.PropertyDescriptor](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.PropertyDescriptor 'System.ComponentModel.PropertyDescriptor') | The [PropertyDescriptor](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.PropertyDescriptor 'System.ComponentModel.PropertyDescriptor') will be based. |
-
-<a name='F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_active'></a>
-### _active `constants`
-
-##### Summary
-
-Gets or sets a value indicating whether the dynamic property descriptor is active.
-If not, it won't be returned by the [GetProperties](#M-Bb-TypeDescriptors-DynamicTypeDescriptor-GetProperties 'Bb.TypeDescriptors.DynamicTypeDescriptor.GetProperties') 
-or [GetProperties](#M-Bb-TypeDescriptors-DynamicTypeDescriptor-GetProperties-System-Attribute[]- 'Bb.TypeDescriptors.DynamicTypeDescriptor.GetProperties(System.Attribute[])') methods.
-
-<a name='F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_categoryOverride'></a>
-### _categoryOverride `constants`
-
-##### Summary
-
-If this value is not null, it will be returned by the Category property;
-otherwise, the base descriptor's Category property will be returned.
-
-<a name='F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_converterOverride'></a>
-### _converterOverride `constants`
-
-##### Summary
-
-If this value is not null, it will be returned by the Converter property;
-otherwise, the base descriptor's Converter property will be returned.
-
-<a name='F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_descriptionOverride'></a>
-### _descriptionOverride `constants`
-
-##### Summary
-
-If this value is not null, it will be returned by the Description property;
-otherwise, the base descriptor's Description property will be returned.
-
-<a name='F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_descriptor'></a>
-### _descriptor `constants`
-
-##### Summary
-
-The [PropertyDescriptor](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.PropertyDescriptor 'System.ComponentModel.PropertyDescriptor') on which this [DynamicPropertyDescriptor](#T-Bb-TypeDescriptors-DynamicPropertyDescriptor 'Bb.TypeDescriptors.DynamicPropertyDescriptor') is based.
-
-<a name='F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_displayNameOverride'></a>
-### _displayNameOverride `constants`
-
-##### Summary
-
-If this value is not null, it will be returned by the DisplayName property;
-otherwise, the base descriptor's DisplayName property will be returned.
-
-<a name='F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_editorDictionary'></a>
-### _editorDictionary `constants`
-
-##### Summary
-
-A dictionary mapping editor base types to editor instances.
-
-<a name='F-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-_isReadOnlyOverride'></a>
-### _isReadOnlyOverride `constants`
-
-##### Summary
-
-If this value is not null, it will be returned by the IsReadOnly property;
-otherwise, the base descriptor's IsReadOnly property will be returned.
-
-<a name='P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-Active'></a>
-### Active `property`
-
-##### Summary
-
-Gets or sets a value indicating whether the dynamic property descriptor is active.
-If not, it won't be returned by the [GetProperties](#M-Bb-TypeDescriptors-DynamicTypeDescriptor-GetProperties 'Bb.TypeDescriptors.DynamicTypeDescriptor.GetProperties')
-or [GetProperties](#M-Bb-TypeDescriptors-DynamicTypeDescriptor-GetProperties-System-Attribute[]- 'Bb.TypeDescriptors.DynamicTypeDescriptor.GetProperties(System.Attribute[])') methods.
-
-<a name='P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-Category'></a>
-### Category `property`
-
-##### Summary
-
-Gets the name of the category to which the member belongs,
-as specified in the [CategoryAttribute](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.CategoryAttribute 'System.ComponentModel.CategoryAttribute').
-
-<a name='P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-ComponentType'></a>
-### ComponentType `property`
-
-##### Summary
-
-Gets the type of the component this property is bound to.
-
-<a name='P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-Converter'></a>
-### Converter `property`
-
-##### Summary
-
-Gets the type converter for this property.
-
-<a name='P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-Description'></a>
-### Description `property`
-
-##### Summary
-
-Gets the description of the member,
-as specified in the [DescriptionAttribute](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.DescriptionAttribute 'System.ComponentModel.DescriptionAttribute').
-
-<a name='P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-DisplayName'></a>
-### DisplayName `property`
-
-##### Summary
-
-Gets the name that can be displayed in a window, such as a Properties window.
-
-<a name='P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-IsReadOnly'></a>
-### IsReadOnly `property`
-
-##### Summary
-
-Gets a value indicating whether this property is read-only.
-
-<a name='P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-PropertyOrder'></a>
-### PropertyOrder `property`
-
-##### Summary
-
-Gets the order in which this property will be retrieved from its type descriptor.
-
-<a name='P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-PropertyType'></a>
-### PropertyType `property`
-
-##### Summary
-
-Gets the type of the property.
-
-<a name='M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-CanResetValue-System-Object-'></a>
-### CanResetValue(component) `method`
-
-##### Summary
-
-Returns a value indicating whether resetting an object changes its value.
-
-##### Returns
-
-true if resetting the component changes its value; otherwise, false.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| component | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The component to test for reset capability. |
-
-<a name='M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-GetEditor-System-Type-'></a>
-### GetEditor(editorBaseType) `method`
-
-##### Summary
-
-Gets an editor of the specified type.
-
-##### Returns
-
-An instance of the requested editor type, or null if an editor cannot be found.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| editorBaseType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | The base type of editor, which is used to differentiate between multiple
-editors that a property supports. |
-
-<a name='M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-GetValue-System-Object-'></a>
-### GetValue(component) `method`
-
-##### Summary
-
-Returns the current value of the property on a component.
-
-##### Returns
-
-The value of a property for a given component.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| component | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The component with the property for which to retrieve the value. |
-
-<a name='M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-ResetValue-System-Object-'></a>
-### ResetValue(component) `method`
-
-##### Summary
-
-Resets the value for this property of the component to the default value.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| component | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The component with the property value that is to be reset to the default value. |
-
-<a name='M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetActive-System-Boolean-'></a>
-### SetActive(active) `method`
-
-##### Summary
-
-Sets value that determines whether the dynamic property descriptor is active.
-
-##### Returns
-
-This [DynamicPropertyDescriptor](#T-Bb-TypeDescriptors-DynamicPropertyDescriptor 'Bb.TypeDescriptors.DynamicPropertyDescriptor') instance.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| active | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | The value that determines whether the dynamic property descriptor is active. |
-
-<a name='M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetCategory-System-String-'></a>
-### SetCategory(category) `method`
-
-##### Summary
-
-Sets the override for the [Category](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-Category 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.Category') property.
-
-##### Returns
-
-This [DynamicPropertyDescriptor](#T-Bb-TypeDescriptors-DynamicPropertyDescriptor 'Bb.TypeDescriptors.DynamicPropertyDescriptor') instance.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| category | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The new value for the [Category](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-Category 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.Category') property. |
-
-<a name='M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetConverter-System-ComponentModel-TypeConverter-'></a>
-### SetConverter(converter) `method`
-
-##### Summary
-
-Sets the override for the [Converter](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-Converter 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.Converter') property.
-
-##### Returns
-
-This [DynamicPropertyDescriptor](#T-Bb-TypeDescriptors-DynamicPropertyDescriptor 'Bb.TypeDescriptors.DynamicPropertyDescriptor') instance.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| converter | [System.ComponentModel.TypeConverter](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.TypeConverter 'System.ComponentModel.TypeConverter') | The new value for the [Converter](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-Converter 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.Converter') property. |
-
-<a name='M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetDescription-System-String-'></a>
-### SetDescription(description) `method`
-
-##### Summary
-
-Sets the override for the [Description](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-Description 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.Description') property.
-
-##### Returns
-
-This [DynamicPropertyDescriptor](#T-Bb-TypeDescriptors-DynamicPropertyDescriptor 'Bb.TypeDescriptors.DynamicPropertyDescriptor') instance.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| description | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The new value for the [Description](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-Description 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.Description') property. |
-
-<a name='M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetDisplayName-System-String-'></a>
-### SetDisplayName(displayName) `method`
-
-##### Summary
-
-Sets the override for the [DisplayName](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-DisplayName 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.DisplayName') property.
-
-##### Returns
-
-This [DynamicPropertyDescriptor](#T-Bb-TypeDescriptors-DynamicPropertyDescriptor 'Bb.TypeDescriptors.DynamicPropertyDescriptor') instance.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| displayName | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The new value for the [DisplayName](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-DisplayName 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.DisplayName') property. |
-
-<a name='M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetEditor-System-Type,System-Object-'></a>
-### SetEditor(editorBaseType,editor) `method`
-
-##### Summary
-
-Sets the editor for this type.
-
-##### Returns
-
-This [DynamicPropertyDescriptor](#T-Bb-TypeDescriptors-DynamicPropertyDescriptor 'Bb.TypeDescriptors.DynamicPropertyDescriptor') instance.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| editorBaseType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | The base type of editor, which is used to differentiate between multiple editors
-that a property supports. |
-| editor | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | An instance of the requested editor type. |
-
-<a name='M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetReadOnly-System-Nullable{System-Boolean}-'></a>
-### SetReadOnly(readOnly) `method`
-
-##### Summary
-
-Sets the override for the [IsReadOnly](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-IsReadOnly 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.IsReadOnly') property.
-
-##### Returns
-
-This [DynamicPropertyDescriptor](#T-Bb-TypeDescriptors-DynamicPropertyDescriptor 'Bb.TypeDescriptors.DynamicPropertyDescriptor') instance.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| readOnly | [System.Nullable{System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Nullable 'System.Nullable{System.Boolean}') | The new value for the [IsReadOnly](#P-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-IsReadOnly 'Bb.TypeDescriptors.DynamicExistingPropertyDescriptor.IsReadOnly') property. |
-
-<a name='M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-SetValue-System-Object,System-Object-'></a>
-### SetValue(component,value) `method`
-
-##### Summary
-
-Sets the value of the component to a different value.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| component | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The component with the property value that is to be set. |
-| value | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The new value. |
-
-<a name='M-Bb-TypeDescriptors-DynamicExistingPropertyDescriptor-ShouldSerializeValue-System-Object-'></a>
-### ShouldSerializeValue(component) `method`
-
-##### Summary
-
-Determines a value indicating whether the value of this property needs to be persisted.
-
-##### Returns
-
-true if the property should be persisted; otherwise, false.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| component | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The component with the property to be examined for persistence. |
-
 <a name='T-ICSharpCode-Decompiler-IL-DynamicGetIndexInstruction'></a>
 ## DynamicGetIndexInstruction `type`
 
@@ -14673,58 +14888,6 @@ Name of the accessed member.
 
 Target of the member access (a dynamic object).
 
-<a name='T-Bb-TypeDescriptors-DynamicPropertyDescriptor'></a>
-## DynamicPropertyDescriptor `type`
-
-##### Namespace
-
-Bb.TypeDescriptors
-
-<a name='P-Bb-TypeDescriptors-DynamicPropertyDescriptor-PropertyOrder'></a>
-### PropertyOrder `property`
-
-##### Summary
-
-Gets the order in which this property will be retrieved from its type descriptor.
-
-<a name='T-Bb-TypeDescriptors-DynamicPropertyDescriptorComparer'></a>
-## DynamicPropertyDescriptorComparer `type`
-
-##### Namespace
-
-Bb.TypeDescriptors
-
-##### Summary
-
-An implementation of [IComparer\`1](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IComparer`1 'System.Collections.Generic.IComparer`1') for [DynamicPropertyDescriptorComparer](#T-Bb-TypeDescriptors-DynamicPropertyDescriptorComparer 'Bb.TypeDescriptors.DynamicPropertyDescriptorComparer') instances.
-
-<a name='F-Bb-TypeDescriptors-DynamicPropertyDescriptorComparer-sc'></a>
-### sc `constants`
-
-##### Summary
-
-The [StringComparer](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.StringComparer 'System.StringComparer') to use to compare property names when unable to use property order.
-
-<a name='M-Bb-TypeDescriptors-DynamicPropertyDescriptorComparer-Compare-System-ComponentModel-PropertyDescriptor,System-ComponentModel-PropertyDescriptor-'></a>
-### Compare(x,y) `method`
-
-##### Summary
-
-Compares two [DynamicPropertyDescriptor](#T-Bb-TypeDescriptors-DynamicPropertyDescriptor 'Bb.TypeDescriptors.DynamicPropertyDescriptor') instances and returns a value indicating
-whether one is less than, equal to, or greater than the other.
-
-##### Returns
-
-A value that is less than zero if x is less than y, zero if x equals y,
-or greater than zero if x is greater than y.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| x | [System.ComponentModel.PropertyDescriptor](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.PropertyDescriptor 'System.ComponentModel.PropertyDescriptor') | The first [DynamicPropertyDescriptor](#T-Bb-TypeDescriptors-DynamicPropertyDescriptor 'Bb.TypeDescriptors.DynamicPropertyDescriptor') instance to compare. |
-| y | [System.ComponentModel.PropertyDescriptor](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.PropertyDescriptor 'System.ComponentModel.PropertyDescriptor') | The second [DynamicPropertyDescriptor](#T-Bb-TypeDescriptors-DynamicPropertyDescriptor 'Bb.TypeDescriptors.DynamicPropertyDescriptor') instance to compare. |
-
 <a name='T-ICSharpCode-Decompiler-IL-DynamicSetIndexInstruction'></a>
 ## DynamicSetIndexInstruction `type`
 
@@ -14746,342 +14909,6 @@ ICSharpCode.Decompiler.IL
 ##### Summary
 
 ILAst representation of a property set method call inside a dynamic expression (maps to Binder.SetMember).
-
-<a name='T-Bb-TypeDescriptors-DynamicTypeDescriptionProvider'></a>
-## DynamicTypeDescriptionProvider `type`
-
-##### Namespace
-
-Bb.TypeDescriptors
-
-##### Summary
-
-Provides supplemental metadata to the System.ComponentModel.TypeDescriptor.
-
-<a name='M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider-#ctor-System-Object,System-ComponentModel-TypeDescriptionProvider,Bb-TypeDescriptors-ConfigurationDescriptorSelector-'></a>
-### #ctor(defaultTypeProvider,configuration) `constructor`
-
-##### Summary
-
-Initializes a new instance of the [DynamicTypeDescriptionProvider](#T-Bb-TypeDescriptors-DynamicTypeDescriptionProvider 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider') class.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| defaultTypeProvider | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') |  |
-| configuration | [System.ComponentModel.TypeDescriptionProvider](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.TypeDescriptionProvider 'System.ComponentModel.TypeDescriptionProvider') |  |
-
-<a name='M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider-Configure``1-``0,System-Action{Bb-TypeDescriptors-ConfigurationDescriptor{``0}},System-Func{``0,System-Boolean}-'></a>
-### Configure\`\`1(instance,configure,filter) `method`
-
-##### Summary
-
-Configure the TypeDescriptor for specific instance with the configuration.
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| instance | [\`\`0](#T-``0 '``0') | instance to configure |
-| configure | [System.Action{Bb.TypeDescriptors.ConfigurationDescriptor{\`\`0}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.TypeDescriptors.ConfigurationDescriptor{``0}}') | method to configure |
-| filter | [System.Func{\`\`0,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{``0,System.Boolean}') | filter to apply the configuration if result is true |
-
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| T | type of the instance |
-
-##### Example
-
-```csharp
-var provider = DynamicTypeDescriptionProvider.Configure(instance, c =&gt;
-{
-    c.AddProperty("Index", typeof(int), p =&gt;
-    {
-        p.DefaultValue(3);
-    });
-}, f =&gt; true);
-```
-
-<a name='M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider-Configure``1-System-Action{Bb-TypeDescriptors-ConfigurationDescriptor{``0}},System-Func{``0,System-Boolean}-'></a>
-### Configure\`\`1(configure,filter) `method`
-
-##### Summary
-
-Configure the TypeDescriptor for specified type with the configuration.
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| configure | [System.Action{Bb.TypeDescriptors.ConfigurationDescriptor{\`\`0}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.TypeDescriptors.ConfigurationDescriptor{``0}}') | method to configure |
-| filter | [System.Func{\`\`0,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{``0,System.Boolean}') | filter to apply the configuration if result is true |
-
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| T | type of the instance |
-
-##### Example
-
-```csharp
-var provider = DynamicTypeDescriptionProvider.Configure&lt;Column&gt;(c =&gt;
-{
-    c.AddProperty("Index", typeof(int), p =&gt;
-    {
-        p.DefaultValue(3);
-    });
-}, f =&gt; true);
-```
-
-<a name='M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider-Dispose-System-Boolean-'></a>
-### Dispose(disposing) `method`
-
-##### Summary
-
-Dispose the instance of the [DynamicTypeDescriptionProvider](#T-Bb-TypeDescriptors-DynamicTypeDescriptionProvider 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider') class.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| disposing | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') |  |
-
-<a name='M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider-Dispose'></a>
-### Dispose() `method`
-
-##### Summary
-
-Dispose the instance of the [DynamicTypeDescriptionProvider](#T-Bb-TypeDescriptors-DynamicTypeDescriptionProvider 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider') class.
-
-##### Parameters
-
-This method has no parameters.
-
-<a name='M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider-GetTypeDescriptor-System-Type,System-Object-'></a>
-### GetTypeDescriptor(objectType,instance) `method`
-
-##### Summary
-
-An [ICustomTypeDescriptor](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.ICustomTypeDescriptor 'System.ComponentModel.ICustomTypeDescriptor') that can provide metadata for the type.
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| objectType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
-| instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') |  |
-
-<a name='M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider-Merge-Bb-TypeDescriptors-ConfigurationDescriptorSelector-'></a>
-### Merge(configuration) `method`
-
-##### Summary
-
-Merge the configuration descriptor selector with the current instance.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| configuration | [Bb.TypeDescriptors.ConfigurationDescriptorSelector](#T-Bb-TypeDescriptors-ConfigurationDescriptorSelector 'Bb.TypeDescriptors.ConfigurationDescriptorSelector') |  |
-
-<a name='T-Bb-TypeDescriptors-DynamicTypeDescriptionProvider`1'></a>
-## DynamicTypeDescriptionProvider\`1 `type`
-
-##### Namespace
-
-Bb.TypeDescriptors
-
-##### Summary
-
-Provides supplemental metadata to the System.ComponentModel.TypeDescriptor.
-
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| T | type of the model |
-
-##### Example
-
-Manually
-
-```csharp
-DynamicTypeDescriptionProvider&lt;Title&gt;.Instance();
-```
-
-<a name='M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider`1-#ctor-System-ComponentModel-TypeDescriptionProvider,Bb-TypeDescriptors-ConfigurationDescriptorSelector-'></a>
-### #ctor(defaultTypeProvider,configuration) `constructor`
-
-##### Summary
-
-Initializes a new instance of the [DynamicTypeDescriptionProvider](#T-Bb-TypeDescriptors-DynamicTypeDescriptionProvider 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider') class.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| defaultTypeProvider | [System.ComponentModel.TypeDescriptionProvider](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.TypeDescriptionProvider 'System.ComponentModel.TypeDescriptionProvider') |  |
-| configuration | [Bb.TypeDescriptors.ConfigurationDescriptorSelector](#T-Bb-TypeDescriptors-ConfigurationDescriptorSelector 'Bb.TypeDescriptors.ConfigurationDescriptorSelector') |  |
-
-<a name='M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider`1-#ctor-System-ComponentModel-TypeDescriptionProvider-'></a>
-### #ctor() `constructor`
-
-##### Summary
-
-Initializes a new instance of the [DynamicTypeDescriptionProvider](#T-Bb-TypeDescriptors-DynamicTypeDescriptionProvider 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider') class.
-
-##### Parameters
-
-This constructor has no parameters.
-
-<a name='P-Bb-TypeDescriptors-DynamicTypeDescriptionProvider`1-InstanceType'></a>
-### InstanceType `property`
-
-##### Summary
-
-Access to global instance of the [DynamicTypeDescriptionProvider](#T-Bb-TypeDescriptors-DynamicTypeDescriptionProvider 'Bb.TypeDescriptors.DynamicTypeDescriptionProvider') class.
-
-<a name='M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider`1-Configure-`0,System-Action{Bb-TypeDescriptors-ConfigurationDescriptor{`0}},System-Func{`0,System-Boolean}-'></a>
-### Configure(configure,filter) `method`
-
-##### Summary
-
-Add a configuration for a specific type.
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| configure | [\`0](#T-`0 '`0') |  |
-| filter | [System.Action{Bb.TypeDescriptors.ConfigurationDescriptor{\`0}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.TypeDescriptors.ConfigurationDescriptor{`0}}') |  |
-
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| T |  |
-
-<a name='M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider`1-Configure-System-Action{Bb-TypeDescriptors-ConfigurationDescriptor{`0}},System-Func{`0,System-Boolean}-'></a>
-### Configure(configure,filter) `method`
-
-##### Summary
-
-Add a configuration for a specific type.
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| configure | [System.Action{Bb.TypeDescriptors.ConfigurationDescriptor{\`0}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.TypeDescriptors.ConfigurationDescriptor{`0}}') |  |
-| filter | [System.Func{\`0,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{`0,System.Boolean}') |  |
-
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| T |  |
-
-<a name='M-Bb-TypeDescriptors-DynamicTypeDescriptionProvider`1-RemoveType'></a>
-### RemoveType() `method`
-
-##### Summary
-
-Remove the TypeDescriptorProvider for type.
-
-##### Returns
-
-
-
-##### Parameters
-
-This method has no parameters.
-
-<a name='T-Bb-TypeDescriptors-DynamicTypeDescriptor'></a>
-## DynamicTypeDescriptor `type`
-
-##### Namespace
-
-Bb.TypeDescriptors
-
-##### Summary
-
-Dynamic type descriptor
-
-<a name='F-Bb-TypeDescriptors-DynamicTypeDescriptor-_comparer'></a>
-### _comparer `constants`
-
-##### Summary
-
-Comparer to use when sorting a list of dynamic property descriptors.
-
-<a name='M-Bb-TypeDescriptors-DynamicTypeDescriptor-GetProperties'></a>
-### GetProperties() `method`
-
-##### Summary
-
-returns the properties for the instance
-
-##### Returns
-
-
-
-##### Parameters
-
-This method has no parameters.
-
-<a name='M-Bb-TypeDescriptors-DynamicTypeDescriptor-GetProperties-System-Attribute[]-'></a>
-### GetProperties(attributes) `method`
-
-##### Summary
-
-returns the properties for the instance
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| attributes | [System.Attribute[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Attribute[] 'System.Attribute[]') |  |
-
-<a name='M-Bb-TypeDescriptors-DynamicTypeDescriptor-OnPropertyChanged-System-String-'></a>
-### OnPropertyChanged(propertyName) `method`
-
-##### Summary
-
-Raises the [](#E-Bb-TypeDescriptors-DynamicTypeDescriptor-PropertyChanged 'Bb.TypeDescriptors.DynamicTypeDescriptor.PropertyChanged') event.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| propertyName | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The name of the property that changed. |
 
 <a name='T-ICSharpCode-Decompiler-IL-DynamicUnaryOperatorInstruction'></a>
 ## DynamicUnaryOperatorInstruction `type`
@@ -15716,6 +15543,33 @@ Create a call method expression
 | [System.MissingMemberException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.MissingMemberException 'System.MissingMemberException') |  |
 | [Bb.Exceptions.DuplicatedArgumentNameException](#T-Bb-Exceptions-DuplicatedArgumentNameException 'Bb.Exceptions.DuplicatedArgumentNameException') |  |
 
+<a name='M-Bb-Expressions-ExpressionHelper-Call-System-Linq-Expressions-Expression,System-Type,System-String,System-Linq-Expressions-Expression[]-'></a>
+### Call(self,type,methodName,arguments) `method`
+
+##### Summary
+
+Create a call method expression
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | declaring instance expression |
+| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | type that contains the method |
+| methodName | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | method name |
+| arguments | [System.Linq.Expressions.Expression[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression[] 'System.Linq.Expressions.Expression[]') | arguments of the method |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.MissingMemberException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.MissingMemberException 'System.MissingMemberException') |  |
+| [Bb.Exceptions.DuplicatedArgumentNameException](#T-Bb-Exceptions-DuplicatedArgumentNameException 'Bb.Exceptions.DuplicatedArgumentNameException') |  |
+
 <a name='M-Bb-Expressions-ExpressionHelper-Call-System-Linq-Expressions-Expression,System-Reflection-MethodInfo,System-Linq-Expressions-Expression[]-'></a>
 ### Call(self,methodTarget,arguments) `method`
 
@@ -15740,7 +15594,7 @@ Create a call method expression
 
 ##### Summary
 
-Create a call method expression
+Create a call for static method
 
 ##### Returns
 
@@ -15752,6 +15606,78 @@ Create a call method expression
 | ---- | ---- | ----------- |
 | self | [System.Reflection.MethodInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.MethodInfo 'System.Reflection.MethodInfo') | method |
 | arguments | [System.Linq.Expressions.Expression[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression[] 'System.Linq.Expressions.Expression[]') | argument of the method |
+
+<a name='M-Bb-Expressions-ExpressionHelper-CallIsAssignableFrom-System-Type,System-Linq-Expressions-Expression-'></a>
+### CallIsAssignableFrom(left,right) `method`
+
+##### Summary
+
+Evaluate the left expression can be assigned from right expression
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| left | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | left type expression |
+| right | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | right type expression |
+
+<a name='M-Bb-Expressions-ExpressionHelper-CallIsAssignableFrom-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression-'></a>
+### CallIsAssignableFrom(left,right) `method`
+
+##### Summary
+
+Evaluate the left expression can be assigned from right expression
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| left | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | left type expression |
+| right | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | right type expression |
+
+<a name='M-Bb-Expressions-ExpressionHelper-CallIsAssignableTo-System-Type,System-Linq-Expressions-Expression-'></a>
+### CallIsAssignableTo(left,right) `method`
+
+##### Summary
+
+Evaluate the left expression can be assigned to right expression
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| left | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | left type expression |
+| right | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | right type expression |
+
+<a name='M-Bb-Expressions-ExpressionHelper-CallIsAssignableTo-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression-'></a>
+### CallIsAssignableTo(left,right) `method`
+
+##### Summary
+
+Evaluate the left expression can be assigned to right expression
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| left | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | left type expression |
+| right | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | right type expression |
 
 <a name='M-Bb-Expressions-ExpressionHelper-CallStatic-System-Reflection-MethodInfo,System-Linq-Expressions-Expression[]-'></a>
 ### CallStatic(self,arguments) `method`
@@ -15994,6 +15920,138 @@ return ExclusiveOrAssign expression '||='
 | left | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | Left expression |
 | right | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | right expression |
 
+<a name='M-Bb-Expressions-ExpressionHelper-Field-System-Linq-Expressions-Expression,System-String-'></a>
+### Field(self,fieldName) `method`
+
+##### Summary
+
+create a member expression from field
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | declaring type expression |
+| fieldName | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | property name |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.MissingMemberException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.MissingMemberException 'System.MissingMemberException') |  |
+
+<a name='M-Bb-Expressions-ExpressionHelper-Field-System-Linq-Expressions-Expression,System-String,System-Reflection-BindingFlags-'></a>
+### Field(self,fieldName,binding) `method`
+
+##### Summary
+
+create a member expression from property
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | declaring type expression |
+| fieldName | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | property name |
+| binding | [System.Reflection.BindingFlags](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.BindingFlags 'System.Reflection.BindingFlags') | filter for resolve property |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.MissingMemberException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.MissingMemberException 'System.MissingMemberException') |  |
+
+<a name='M-Bb-Expressions-ExpressionHelper-Field-System-Linq-Expressions-Expression,System-Reflection-FieldInfo-'></a>
+### Field(self,field) `method`
+
+##### Summary
+
+create a member expression from property
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') |  |
+| field | [System.Reflection.FieldInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.FieldInfo 'System.Reflection.FieldInfo') | property |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.NullReferenceException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NullReferenceException 'System.NullReferenceException') |  |
+
+<a name='M-Bb-Expressions-ExpressionHelper-GetBestMethod-System-Linq-Expressions-Expression[],System-Collections-Generic-List{System-Reflection-MethodInfo}-'></a>
+### GetBestMethod(arguments,methods) `method`
+
+##### Summary
+
+Return the best method that match withe parameters
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| arguments | [System.Linq.Expressions.Expression[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression[] 'System.Linq.Expressions.Expression[]') | expression to passes |
+| methods | [System.Collections.Generic.List{System.Reflection.MethodInfo}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.List 'System.Collections.Generic.List{System.Reflection.MethodInfo}') | methods to evaluate |
+
+<a name='M-Bb-Expressions-ExpressionHelper-GetBestMethod-System-Type[],System-Collections-Generic-List{System-Reflection-MethodInfo}-'></a>
+### GetBestMethod(types,methods) `method`
+
+##### Summary
+
+Return the best method that match withe parameters
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| types | [System.Type[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type[] 'System.Type[]') | type to match |
+| methods | [System.Collections.Generic.List{System.Reflection.MethodInfo}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.List 'System.Collections.Generic.List{System.Reflection.MethodInfo}') | methods to evaluate |
+
+<a name='M-Bb-Expressions-ExpressionHelper-GetFieldName-System-Linq-Expressions-Expression-'></a>
+### GetFieldName(expression) `method`
+
+##### Summary
+
+Return the field name of the expression
+
+##### Returns
+
+return the property name
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| expression | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | expression that contains the property member |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T |  |
+
 <a name='M-Bb-Expressions-ExpressionHelper-GetPropertyName-System-Linq-Expressions-Expression-'></a>
 ### GetPropertyName(expression) `method`
 
@@ -16103,6 +16161,23 @@ return a unary expression that evaluate if the left expression is true
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | left | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | left expression |
+
+<a name='M-Bb-Expressions-ExpressionHelper-Loop-System-Linq-Expressions-Expression-'></a>
+### Loop(body) `method`
+
+##### Summary
+
+Create a loop with bloc
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| body | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') |  |
 
 <a name='M-Bb-Expressions-ExpressionHelper-Modulo-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression-'></a>
 ### Modulo(left,right) `method`
@@ -16318,6 +16393,24 @@ return OrElse expression '||'
 | left | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | Left expression |
 | right | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | right expression |
 
+<a name='M-Bb-Expressions-ExpressionHelper-OrderMethods-System-Collections-Generic-List{System-Reflection-MethodInfo},System-Type-'></a>
+### OrderMethods(methods,type) `method`
+
+##### Summary
+
+Order methods by declaring type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| methods | [System.Collections.Generic.List{System.Reflection.MethodInfo}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.List 'System.Collections.Generic.List{System.Reflection.MethodInfo}') | method to sort |
+| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | first type |
+
 <a name='M-Bb-Expressions-ExpressionHelper-PostDecrementAssign-System-Linq-Expressions-Expression-'></a>
 ### PostDecrementAssign(left) `method`
 
@@ -16461,15 +16554,15 @@ create a member expression from property
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| self | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | declaring type expression |
-| propertyName | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | property name |
-| binding | [System.Reflection.BindingFlags](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.BindingFlags 'System.Reflection.BindingFlags') | filter for resolve property |
+| self | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') |  |
+| propertyName | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | property |
+| binding | [System.Reflection.BindingFlags](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.BindingFlags 'System.Reflection.BindingFlags') | filter for resolve field |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [System.MissingMemberException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.MissingMemberException 'System.MissingMemberException') |  |
+| [System.NullReferenceException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NullReferenceException 'System.NullReferenceException') |  |
 
 <a name='M-Bb-Expressions-ExpressionHelper-Property-System-Linq-Expressions-Expression,System-Reflection-PropertyInfo-'></a>
 ### Property(self,property) `method`
@@ -16548,6 +16641,42 @@ return RightShiftAssign expression '>>='
 | left | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | Left expression |
 | right | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | right expression |
 
+<a name='M-Bb-Expressions-ExpressionHelper-SortBestMethod-System-Linq-Expressions-Expression[],System-Collections-Generic-List{System-Reflection-MethodInfo}-'></a>
+### SortBestMethod(arguments,methods) `method`
+
+##### Summary
+
+Sort the best method that match withe parameters
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| arguments | [System.Linq.Expressions.Expression[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression[] 'System.Linq.Expressions.Expression[]') | expression to passes |
+| methods | [System.Collections.Generic.List{System.Reflection.MethodInfo}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.List 'System.Collections.Generic.List{System.Reflection.MethodInfo}') | methods to evaluate |
+
+<a name='M-Bb-Expressions-ExpressionHelper-SortBestMethod-System-Type[],System-Collections-Generic-List{System-Reflection-MethodInfo}-'></a>
+### SortBestMethod(types,methods) `method`
+
+##### Summary
+
+Sort the best method that match withe parameters
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| types | [System.Type[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type[] 'System.Type[]') | type to match |
+| methods | [System.Collections.Generic.List{System.Reflection.MethodInfo}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.List 'System.Collections.Generic.List{System.Reflection.MethodInfo}') | methods to evaluate |
+
 <a name='M-Bb-Expressions-ExpressionHelper-Subtract-System-Linq-Expressions-Expression,System-Linq-Expressions-Expression-'></a>
 ### Subtract(left,right) `method`
 
@@ -16625,6 +16754,23 @@ return a unary expression that convert the left expression in the target type
 | ---- | ---- | ----------- |
 | left | [System.Linq.Expressions.Expression](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.Expressions.Expression 'System.Linq.Expressions.Expression') | left expression |
 | type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | type to convert |
+
+<a name='M-Bb-Expressions-ExpressionHelper-TypeAsConstant-System-Type-'></a>
+### TypeAsConstant(self) `method`
+
+##### Summary
+
+Return a constant expression with type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
 
 <a name='M-Bb-Expressions-ExpressionHelper-TypeEqual-System-Linq-Expressions-Expression,System-Type-'></a>
 ### TypeEqual(left,type) `method`
@@ -17205,6 +17351,32 @@ ICSharpCode.Decompiler.TypeSystem.Implementation
 ##### Summary
 
 Base class for fake members.
+
+<a name='T-Bb-ComponentModel-Accessors-FieldAccessor'></a>
+## FieldAccessor `type`
+
+##### Namespace
+
+Bb.ComponentModel.Accessors
+
+##### Summary
+
+Field Accessor 
+Field Accessor
+
+<a name='M-Bb-ComponentModel-Accessors-FieldAccessor-#ctor-System-Type,System-Reflection-FieldInfo,Bb-ComponentModel-Accessors-AccessorStrategyEnum-'></a>
+### #ctor(componentType,field) `constructor`
+
+##### Summary
+
+Initializes a new instance of the [PropertyAccessor](#T-Bb-ComponentModel-Accessors-PropertyAccessor 'Bb.ComponentModel.Accessors.PropertyAccessor') class.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| componentType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | Type of the component. |
+| field | [System.Reflection.FieldInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.FieldInfo 'System.Reflection.FieldInfo') | The property. |
 
 <a name='T-ICSharpCode-Decompiler-IL-Transforms-ILInlining-FindResultType'></a>
 ## FindResultType `type`
@@ -18826,20 +18998,6 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | `entity` is null. |
-
-<a name='T-Bb-TypeDescriptors-IDynamicComparerProperty'></a>
-## IDynamicComparerProperty `type`
-
-##### Namespace
-
-Bb.TypeDescriptors
-
-<a name='P-Bb-TypeDescriptors-IDynamicComparerProperty-PropertyOrder'></a>
-### PropertyOrder `property`
-
-##### Summary
-
-Gets the order in which this property will be retrieved from its type descriptor.
 
 <a name='T-ICSharpCode-Decompiler-TypeSystem-IEntity'></a>
 ## IEntity `type`
@@ -28264,6 +28422,49 @@ Show sequence points if debug information is loaded in Cecil.
 
 Bb.Converters
 
+##### Summary
+
+package data for conversion
+
+<a name='M-Bb-Converters-MethodConverter-#ctor-System-Delegate-'></a>
+### #ctor(delegate) `constructor`
+
+##### Summary
+
+Initializes a new instance of the [MethodConverter](#T-Bb-Converters-MethodConverter 'Bb.Converters.MethodConverter') class.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| delegate | [System.Delegate](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Delegate 'System.Delegate') | method to use for convert |
+
+<a name='M-Bb-Converters-MethodConverter-#ctor-System-Reflection-ConstructorInfo-'></a>
+### #ctor(method) `constructor`
+
+##### Summary
+
+Initializes a new instance of the [MethodConverter](#T-Bb-Converters-MethodConverter 'Bb.Converters.MethodConverter') class.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| method | [System.Reflection.ConstructorInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.ConstructorInfo 'System.Reflection.ConstructorInfo') |  |
+
+<a name='M-Bb-Converters-MethodConverter-#ctor-System-Reflection-MethodInfo-'></a>
+### #ctor(method) `constructor`
+
+##### Summary
+
+Initializes a new instance of the [MethodConverter](#T-Bb-Converters-MethodConverter 'Bb.Converters.MethodConverter') class.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| method | [System.Reflection.MethodInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.MethodInfo 'System.Reflection.MethodInfo') |  |
+
 <a name='P-Bb-Converters-MethodConverter-Case'></a>
 ### Case `property`
 
@@ -28380,6 +28581,45 @@ Returns a string that represents the current object.
 ##### Parameters
 
 This method has no parameters.
+
+<a name='M-Bb-Converters-MethodConverter-op_Implicit-System-Delegate-~Bb-Converters-MethodConverter'></a>
+### op_Implicit(delegate) `method`
+
+##### Summary
+
+implicit conversion from [](#!-delegate 'delegate') to [MethodConverter](#T-Bb-Converters-MethodConverter 'Bb.Converters.MethodConverter')
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| delegate | [System.Delegate)~Bb.Converters.MethodConverter](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Delegate)~Bb.Converters.MethodConverter 'System.Delegate)~Bb.Converters.MethodConverter') |  |
+
+<a name='M-Bb-Converters-MethodConverter-op_Implicit-System-Reflection-MethodInfo-~Bb-Converters-MethodConverter'></a>
+### op_Implicit(method) `method`
+
+##### Summary
+
+Implicit conversion from [MethodInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.MethodInfo 'System.Reflection.MethodInfo') to [MethodConverter](#T-Bb-Converters-MethodConverter 'Bb.Converters.MethodConverter')
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| method | [System.Reflection.MethodInfo)~Bb.Converters.MethodConverter](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.MethodInfo)~Bb.Converters.MethodConverter 'System.Reflection.MethodInfo)~Bb.Converters.MethodConverter') |  |
+
+<a name='M-Bb-Converters-MethodConverter-op_Implicit-System-Reflection-ConstructorInfo-~Bb-Converters-MethodConverter'></a>
+### op_Implicit(method) `method`
+
+##### Summary
+
+Implicit conversion from [ConstructorInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.ConstructorInfo 'System.Reflection.ConstructorInfo') to [MethodConverter](#T-Bb-Converters-MethodConverter 'Bb.Converters.MethodConverter')
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| method | [System.Reflection.ConstructorInfo)~Bb.Converters.MethodConverter](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.ConstructorInfo)~Bb.Converters.MethodConverter 'System.Reflection.ConstructorInfo)~Bb.Converters.MethodConverter') |  |
 
 <a name='T-ICSharpCode-Decompiler-CSharp-Syntax-MethodDeclaration'></a>
 ## MethodDeclaration `type`
@@ -31948,59 +32188,6 @@ ICSharpCode.Decompiler.CSharp.Syntax
 
 For an '#if' directive, specifies whether the condition evaluated to true.
 
-<a name='T-Bb-TypeDescriptors-Preconditions'></a>
-## Preconditions `type`
-
-##### Namespace
-
-Bb.TypeDescriptors
-
-##### Summary
-
-Provides internal precondition helper methods.
-
-<a name='M-Bb-TypeDescriptors-Preconditions-CheckNotNullOrEmpty-System-String,System-String-'></a>
-### CheckNotNullOrEmpty(value,parameterName) `method`
-
-##### Summary
-
-Provides 'is not null or an empty string' parameter validation.
-
-##### Returns
-
-The value of the parameter (if it was not null or empty).
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| value | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The value of the parameter. |
-| parameterName | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The name of the parameter. |
-
-<a name='M-Bb-TypeDescriptors-Preconditions-CheckNotNull``1-``0,System-String-'></a>
-### CheckNotNull\`\`1(value,parameterName) `method`
-
-##### Summary
-
-Provides 'is not null' parameter validation.
-
-##### Returns
-
-The value of the parameter (if it was not null).
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| value | [\`\`0](#T-``0 '``0') | The value of the parameter. |
-| parameterName | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The name of the parameter. |
-
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| T | The type of the parameter to validate. |
-
 <a name='T-ICSharpCode-Decompiler-CSharp-Transforms-PrettifyAssignments'></a>
 ## PrettifyAssignments `type`
 
@@ -32245,7 +32432,7 @@ Bb.ComponentModel.Accessors
 
 Property Accessor
 
-<a name='M-Bb-ComponentModel-Accessors-PropertyAccessor-#ctor-System-Type,System-Reflection-PropertyInfo-'></a>
+<a name='M-Bb-ComponentModel-Accessors-PropertyAccessor-#ctor-System-Type,System-Reflection-PropertyInfo,Bb-ComponentModel-Accessors-AccessorStrategyEnum-'></a>
 ### #ctor(componentType,property) `constructor`
 
 ##### Summary
@@ -32258,42 +32445,6 @@ Initializes a new instance of the [PropertyAccessor](#T-Bb-ComponentModel-Access
 | ---- | ---- | ----------- |
 | componentType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | Type of the component. |
 | property | [System.Reflection.PropertyInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.PropertyInfo 'System.Reflection.PropertyInfo') | The property. |
-
-<a name='M-Bb-ComponentModel-Accessors-PropertyAccessor-GetProperties-System-Type,System-Boolean-'></a>
-### GetProperties(componentType,withSubType) `method`
-
-##### Summary
-
-Gets the specified component type.
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| componentType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | Type of the component. |
-| withSubType | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | if set to `true` [with sub type]. |
-
-<a name='M-Bb-ComponentModel-Accessors-PropertyAccessor-GetProperty-System-Type,System-String-'></a>
-### GetProperty(componentType,name) `method`
-
-##### Summary
-
-Gets the specified component type.
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| componentType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | Type of the component. |
-| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The name. |
 
 <a name='T-Bb-ComponentModel-Binders-PropertyBinder`2'></a>
 ## PropertyBinder\`2 `type`
@@ -33102,6 +33253,48 @@ ICSharpCode.Decompiler.TypeSystem
 ##### Summary
 
 Represents an error while parsing a reflection name.
+
+<a name='T-Bb-Expressions-ReflexionHelper'></a>
+## ReflexionHelper `type`
+
+##### Namespace
+
+Bb.Expressions
+
+<a name='M-Bb-Expressions-ReflexionHelper-GetMethodList-System-Type-'></a>
+### GetMethodList(self) `method`
+
+##### Summary
+
+return methods
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
+
+<a name='M-Bb-Expressions-ReflexionHelper-GetMethods-System-Type,System-Func{System-Reflection-MethodInfo,System-Boolean}-'></a>
+### GetMethods(self,filter) `method`
+
+##### Summary
+
+Return method list
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
+| filter | [System.Func{System.Reflection.MethodInfo,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.Reflection.MethodInfo,System.Boolean}') |  |
 
 <a name='T-ICSharpCode-Decompiler-CSharp-Transforms-RemoveCLSCompliantAttribute'></a>
 ## RemoveCLSCompliantAttribute `type`
@@ -37075,181 +37268,6 @@ ICSharpCode.Decompiler.CSharp.Syntax
 ##### Summary
 
 class Name<TypeParameters> : BaseTypes where Constraints;
-
-<a name='T-Bb-TypeDescriptors-TypeDescriptorExtension'></a>
-## TypeDescriptorExtension `type`
-
-##### Namespace
-
-Bb.TypeDescriptors
-
-##### Summary
-
-Type descriptors extension
-
-<a name='M-Bb-TypeDescriptors-TypeDescriptorExtension-GetAttribute``1-System-ComponentModel-PropertyDescriptor-'></a>
-### GetAttribute\`\`1(property) `method`
-
-##### Summary
-
-Return the first attribute that match with the specified type
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| property | [System.ComponentModel.PropertyDescriptor](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.PropertyDescriptor 'System.ComponentModel.PropertyDescriptor') | property that contains attribute |
-
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| T | Attribute to find |
-
-<a name='M-Bb-TypeDescriptors-TypeDescriptorExtension-GetAttribute``1-System-ComponentModel-EventDescriptor-'></a>
-### GetAttribute\`\`1(event) `method`
-
-##### Summary
-
-Return the first attribute that match with the specified type
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| event | [System.ComponentModel.EventDescriptor](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.EventDescriptor 'System.ComponentModel.EventDescriptor') | event that contains attribute |
-
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| T | attribute to find |
-
-<a name='M-Bb-TypeDescriptors-TypeDescriptorExtension-GetAttributes``1-System-ComponentModel-PropertyDescriptor-'></a>
-### GetAttributes\`\`1(property) `method`
-
-##### Summary
-
-Return the list of attributes that match with the specified type
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| property | [System.ComponentModel.PropertyDescriptor](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.PropertyDescriptor 'System.ComponentModel.PropertyDescriptor') | property that contains attributes |
-
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| T | Attribute to find |
-
-<a name='M-Bb-TypeDescriptors-TypeDescriptorExtension-GetAttributes``1-System-ComponentModel-EventDescriptor-'></a>
-### GetAttributes\`\`1(event) `method`
-
-##### Summary
-
-Return the list of attributes that match with the specified type
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| event | [System.ComponentModel.EventDescriptor](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.EventDescriptor 'System.ComponentModel.EventDescriptor') | event that contains attribute |
-
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| T | attribute to find |
-
-<a name='M-Bb-TypeDescriptors-TypeDescriptorExtension-GetEventDescriptors-System-Type,System-String[]-'></a>
-### GetEventDescriptors(type,names) `method`
-
-##### Summary
-
-Return the list of properties that match with the specified names
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | type that contains events |
-| names | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') |  |
-
-<a name='M-Bb-TypeDescriptors-TypeDescriptorExtension-GetEventDescriptors-System-Type,System-Predicate{System-ComponentModel-EventDescriptor}-'></a>
-### GetEventDescriptors(type,filter) `method`
-
-##### Summary
-
-Return the list of properties that match with the specified names
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | type that contains the events |
-| filter | [System.Predicate{System.ComponentModel.EventDescriptor}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Predicate 'System.Predicate{System.ComponentModel.EventDescriptor}') | filter for select event to return |
-
-<a name='M-Bb-TypeDescriptors-TypeDescriptorExtension-GetPropertyDescriptors-System-Type,System-String[]-'></a>
-### GetPropertyDescriptors(type,names) `method`
-
-##### Summary
-
-Return the list of properties for specified names
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | /// |
-| names | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') |  |
-
-<a name='M-Bb-TypeDescriptors-TypeDescriptorExtension-GetPropertyDescriptors-System-Type,System-Predicate{System-ComponentModel-PropertyDescriptor}-'></a>
-### GetPropertyDescriptors(type,filter) `method`
-
-##### Summary
-
-Return the list of properties
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | type that contains the properties |
-| filter | [System.Predicate{System.ComponentModel.PropertyDescriptor}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Predicate 'System.Predicate{System.ComponentModel.PropertyDescriptor}') | filter for select property to return |
 
 <a name='T-Bb-ComponentModel-TypeDiscovery'></a>
 ## TypeDiscovery `type`
