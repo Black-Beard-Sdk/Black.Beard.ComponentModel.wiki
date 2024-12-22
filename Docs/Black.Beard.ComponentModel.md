@@ -26,14 +26,15 @@
 - [Accessor](#T-ICSharpCode-Decompiler-CSharp-Syntax-Accessor 'ICSharpCode.Decompiler.CSharp.Syntax.Accessor')
   - [Keyword](#P-ICSharpCode-Decompiler-CSharp-Syntax-Accessor-Keyword 'ICSharpCode.Decompiler.CSharp.Syntax.Accessor.Keyword')
 - [AccessorExtensions](#T-Bb-ComponentModel-Accessors-AccessorExtensions 'Bb.ComponentModel.Accessors.AccessorExtensions')
-  - [GetAccessors(type,strategy)](#M-Bb-ComponentModel-Accessors-AccessorExtensions-GetAccessors-System-Type,Bb-ComponentModel-Accessors-AccessorStrategyEnum- 'Bb.ComponentModel.Accessors.AccessorExtensions.GetAccessors(System.Type,Bb.ComponentModel.Accessors.AccessorStrategyEnum)')
+  - [GetAccessors(type,strategy)](#M-Bb-ComponentModel-Accessors-AccessorExtensions-GetAccessors-System-Type,Bb-ComponentModel-Accessors-MemberStrategy- 'Bb.ComponentModel.Accessors.AccessorExtensions.GetAccessors(System.Type,Bb.ComponentModel.Accessors.MemberStrategy)')
 - [AccessorItem](#T-Bb-ComponentModel-Accessors-AccessorItem 'Bb.ComponentModel.Accessors.AccessorItem')
-  - [#ctor(memberTypeEnum)](#M-Bb-ComponentModel-Accessors-AccessorItem-#ctor-Bb-ComponentModel-Accessors-MemberTypeEnum,Bb-ComponentModel-Accessors-AccessorStrategyEnum- 'Bb.ComponentModel.Accessors.AccessorItem.#ctor(Bb.ComponentModel.Accessors.MemberTypeEnum,Bb.ComponentModel.Accessors.AccessorStrategyEnum)')
+  - [#ctor(memberTypeEnum)](#M-Bb-ComponentModel-Accessors-AccessorItem-#ctor-System-Type,Bb-ComponentModel-Accessors-MemberTypeEnum,Bb-ComponentModel-Accessors-MemberStrategy- 'Bb.ComponentModel.Accessors.AccessorItem.#ctor(System.Type,Bb.ComponentModel.Accessors.MemberTypeEnum,Bb.ComponentModel.Accessors.MemberStrategy)')
   - [_lock](#F-Bb-ComponentModel-Accessors-AccessorItem-_lock 'Bb.ComponentModel.Accessors.AccessorItem._lock')
   - [_strategyPropertiesAccessors](#F-Bb-ComponentModel-Accessors-AccessorItem-_strategyPropertiesAccessors 'Bb.ComponentModel.Accessors.AccessorItem._strategyPropertiesAccessors')
   - [CanRead](#P-Bb-ComponentModel-Accessors-AccessorItem-CanRead 'Bb.ComponentModel.Accessors.AccessorItem.CanRead')
   - [CanWrite](#P-Bb-ComponentModel-Accessors-AccessorItem-CanWrite 'Bb.ComponentModel.Accessors.AccessorItem.CanWrite')
   - [Category](#P-Bb-ComponentModel-Accessors-AccessorItem-Category 'Bb.ComponentModel.Accessors.AccessorItem.Category')
+  - [ComponentType](#P-Bb-ComponentModel-Accessors-AccessorItem-ComponentType 'Bb.ComponentModel.Accessors.AccessorItem.ComponentType')
   - [DeclaringType](#P-Bb-ComponentModel-Accessors-AccessorItem-DeclaringType 'Bb.ComponentModel.Accessors.AccessorItem.DeclaringType')
   - [DefaultValue](#P-Bb-ComponentModel-Accessors-AccessorItem-DefaultValue 'Bb.ComponentModel.Accessors.AccessorItem.DefaultValue')
   - [DisplayDescription](#P-Bb-ComponentModel-Accessors-AccessorItem-DisplayDescription 'Bb.ComponentModel.Accessors.AccessorItem.DisplayDescription')
@@ -49,21 +50,27 @@
   - [Tag](#P-Bb-ComponentModel-Accessors-AccessorItem-Tag 'Bb.ComponentModel.Accessors.AccessorItem.Tag')
   - [Type](#P-Bb-ComponentModel-Accessors-AccessorItem-Type 'Bb.ComponentModel.Accessors.AccessorItem.Type')
   - [TypeEnum](#P-Bb-ComponentModel-Accessors-AccessorItem-TypeEnum 'Bb.ComponentModel.Accessors.AccessorItem.TypeEnum')
-  - [ContainsAttribute\`\`1(resolveFromTypeDescriptor)](#M-Bb-ComponentModel-Accessors-AccessorItem-ContainsAttribute``1-System-Boolean- 'Bb.ComponentModel.Accessors.AccessorItem.ContainsAttribute``1(System.Boolean)')
+  - [ContainsAttribute\`\`1()](#M-Bb-ComponentModel-Accessors-AccessorItem-ContainsAttribute``1 'Bb.ComponentModel.Accessors.AccessorItem.ContainsAttribute``1')
+  - [ContainsAttribute\`\`1(instance)](#M-Bb-ComponentModel-Accessors-AccessorItem-ContainsAttribute``1-System-Object- 'Bb.ComponentModel.Accessors.AccessorItem.ContainsAttribute``1(System.Object)')
   - [ConvertBeforeSettingValue(instance,value)](#M-Bb-ComponentModel-Accessors-AccessorItem-ConvertBeforeSettingValue-System-Object,System-Object- 'Bb.ComponentModel.Accessors.AccessorItem.ConvertBeforeSettingValue(System.Object,System.Object)')
-  - [GetAttributes(resolveFromTypeDescriptor)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes-System-Boolean- 'Bb.ComponentModel.Accessors.AccessorItem.GetAttributes(System.Boolean)')
-  - [GetAttributes\`\`1(resolveFromTypeDescriptor)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes``1-System-Boolean- 'Bb.ComponentModel.Accessors.AccessorItem.GetAttributes``1(System.Boolean)')
-  - [GetPropertiesImpl(componentType,strategy)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetPropertiesImpl-System-Type,Bb-ComponentModel-Accessors-AccessorStrategyEnum- 'Bb.ComponentModel.Accessors.AccessorItem.GetPropertiesImpl(System.Type,Bb.ComponentModel.Accessors.AccessorStrategyEnum)')
+  - [GetAttributes()](#M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes 'Bb.ComponentModel.Accessors.AccessorItem.GetAttributes')
+  - [GetAttributes(instance)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes-System-Object- 'Bb.ComponentModel.Accessors.AccessorItem.GetAttributes(System.Object)')
+  - [GetAttributes\`\`1()](#M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes``1 'Bb.ComponentModel.Accessors.AccessorItem.GetAttributes``1')
+  - [GetAttributes\`\`1(instance)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes``1-System-Object- 'Bb.ComponentModel.Accessors.AccessorItem.GetAttributes``1(System.Object)')
+  - [GetPropertiesImpl(componentType,strategy)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetPropertiesImpl-System-Type,Bb-ComponentModel-Accessors-MemberStrategy- 'Bb.ComponentModel.Accessors.AccessorItem.GetPropertiesImpl(System.Type,Bb.ComponentModel.Accessors.MemberStrategy)')
   - [GetTypedValue\`\`1(instance)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetTypedValue``1-System-Object- 'Bb.ComponentModel.Accessors.AccessorItem.GetTypedValue``1(System.Object)')
-  - [GetValidatedValue(instance,attributes,resolveFromTypeDescriptor)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetValidatedValue-System-Object,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}- 'Bb.ComponentModel.Accessors.AccessorItem.GetValidatedValue(System.Object,System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute})')
-  - [GetValidationException(model,_a)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetValidationException-System-Object,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}- 'Bb.ComponentModel.Accessors.AccessorItem.GetValidationException(System.Object,System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute})')
-  - [IfAttribute\`\`1(resolveFromTypeDescriptor)](#M-Bb-ComponentModel-Accessors-AccessorItem-IfAttribute``1-System-Boolean,``0@- 'Bb.ComponentModel.Accessors.AccessorItem.IfAttribute``1(System.Boolean,``0@)')
-  - [IfAttributes\`\`1(resolveFromTypeDescriptor)](#M-Bb-ComponentModel-Accessors-AccessorItem-IfAttributes``1-System-Boolean,System-Collections-Generic-List{``0}@- 'Bb.ComponentModel.Accessors.AccessorItem.IfAttributes``1(System.Boolean,System.Collections.Generic.List{``0}@)')
-  - [ValidateMember(model,throwException,resolveFromTypeDescriptor,attributes)](#M-Bb-ComponentModel-Accessors-AccessorItem-ValidateMember-System-Object,System-Boolean,System-Boolean,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}- 'Bb.ComponentModel.Accessors.AccessorItem.ValidateMember(System.Object,System.Boolean,System.Boolean,System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute})')
+  - [GetValidatedValue(instance,attributes)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetValidatedValue-System-Object,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}- 'Bb.ComponentModel.Accessors.AccessorItem.GetValidatedValue(System.Object,System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute})')
+  - [IfAttribute\`\`1()](#M-Bb-ComponentModel-Accessors-AccessorItem-IfAttribute``1-``0@- 'Bb.ComponentModel.Accessors.AccessorItem.IfAttribute``1(``0@)')
+  - [IfAttribute\`\`1(instance,attribute)](#M-Bb-ComponentModel-Accessors-AccessorItem-IfAttribute``1-System-Object,``0@- 'Bb.ComponentModel.Accessors.AccessorItem.IfAttribute``1(System.Object,``0@)')
+  - [IfAttributes\`\`1(attributes)](#M-Bb-ComponentModel-Accessors-AccessorItem-IfAttributes``1-System-Collections-Generic-List{``0}@- 'Bb.ComponentModel.Accessors.AccessorItem.IfAttributes``1(System.Collections.Generic.List{``0}@)')
+  - [IfAttributes\`\`1(instance,attributes)](#M-Bb-ComponentModel-Accessors-AccessorItem-IfAttributes``1-System-Object,System-Collections-Generic-List{``0}@- 'Bb.ComponentModel.Accessors.AccessorItem.IfAttributes``1(System.Object,System.Collections.Generic.List{``0}@)')
+  - [ResolveName(name)](#M-Bb-ComponentModel-Accessors-AccessorItem-ResolveName-System-String- 'Bb.ComponentModel.Accessors.AccessorItem.ResolveName(System.String)')
+  - [ValidateMember(instance,throwException,attributes)](#M-Bb-ComponentModel-Accessors-AccessorItem-ValidateMember-System-Object,System-Boolean,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}- 'Bb.ComponentModel.Accessors.AccessorItem.ValidateMember(System.Object,System.Boolean,System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute})')
 - [AccessorList](#T-Bb-ComponentModel-Accessors-AccessorList 'Bb.ComponentModel.Accessors.AccessorList')
   - [#ctor()](#M-Bb-ComponentModel-Accessors-AccessorList-#ctor 'Bb.ComponentModel.Accessors.AccessorList.#ctor')
   - [#ctor(list)](#M-Bb-ComponentModel-Accessors-AccessorList-#ctor-System-Collections-Generic-IEnumerable{Bb-ComponentModel-Accessors-AccessorItem}- 'Bb.ComponentModel.Accessors.AccessorList.#ctor(System.Collections.Generic.IEnumerable{Bb.ComponentModel.Accessors.AccessorItem})')
   - [_lock](#F-Bb-ComponentModel-Accessors-AccessorList-_lock 'Bb.ComponentModel.Accessors.AccessorList._lock')
+  - [Count](#P-Bb-ComponentModel-Accessors-AccessorList-Count 'Bb.ComponentModel.Accessors.AccessorList.Count')
   - [Item](#P-Bb-ComponentModel-Accessors-AccessorList-Item-System-String- 'Bb.ComponentModel.Accessors.AccessorList.Item(System.String)')
   - [Item](#P-Bb-ComponentModel-Accessors-AccessorList-Item-System-Reflection-MemberInfo- 'Bb.ComponentModel.Accessors.AccessorList.Item(System.Reflection.MemberInfo)')
   - [Add(propertyAccessor)](#M-Bb-ComponentModel-Accessors-AccessorList-Add-Bb-ComponentModel-Accessors-AccessorItem- 'Bb.ComponentModel.Accessors.AccessorList.Add(Bb.ComponentModel.Accessors.AccessorItem)')
@@ -78,8 +85,6 @@
   - [TryGetValue(name,member)](#M-Bb-ComponentModel-Accessors-AccessorList-TryGetValue-System-String,Bb-ComponentModel-Accessors-AccessorItem@- 'Bb.ComponentModel.Accessors.AccessorList.TryGetValue(System.String,Bb.ComponentModel.Accessors.AccessorItem@)')
   - [Validate(instance)](#M-Bb-ComponentModel-Accessors-AccessorList-Validate-System-Object- 'Bb.ComponentModel.Accessors.AccessorList.Validate(System.Object)')
   - [ValidateMember(value,member,attributes)](#M-Bb-ComponentModel-Accessors-AccessorList-ValidateMember-System-Object,System-Reflection-MemberInfo,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}- 'Bb.ComponentModel.Accessors.AccessorList.ValidateMember(System.Object,System.Reflection.MemberInfo,System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute})')
-- [AccessorStrategyEnum](#T-Bb-ComponentModel-Accessors-AccessorStrategyEnum 'Bb.ComponentModel.Accessors.AccessorStrategyEnum')
-  - [Direct](#F-Bb-ComponentModel-Accessors-AccessorStrategyEnum-Direct 'Bb.ComponentModel.Accessors.AccessorStrategyEnum.Direct')
 - [AddCheckedBlocks](#T-ICSharpCode-Decompiler-CSharp-Transforms-AddCheckedBlocks 'ICSharpCode.Decompiler.CSharp.Transforms.AddCheckedBlocks')
 - [AddXmlDocumentationTransform](#T-ICSharpCode-Decompiler-CSharp-Transforms-AddXmlDocumentationTransform 'ICSharpCode.Decompiler.CSharp.Transforms.AddXmlDocumentationTransform')
 - [AddonsResolver](#T-Bb-ComponentModel-AddonsResolver 'Bb.ComponentModel.AddonsResolver')
@@ -718,7 +723,12 @@
 - [ConversionResolveResult](#T-ICSharpCode-Decompiler-Semantics-ConversionResolveResult 'ICSharpCode.Decompiler.Semantics.ConversionResolveResult')
   - [CheckForOverflow](#F-ICSharpCode-Decompiler-Semantics-ConversionResolveResult-CheckForOverflow 'ICSharpCode.Decompiler.Semantics.ConversionResolveResult.CheckForOverflow')
 - [ConverterContext](#T-Bb-Converters-ConverterContext 'Bb.Converters.ConverterContext')
+  - [#ctor(cultureInfo)](#M-Bb-Converters-ConverterContext-#ctor-System-Globalization-CultureInfo- 'Bb.Converters.ConverterContext.#ctor(System.Globalization.CultureInfo)')
+  - [#ctor()](#M-Bb-Converters-ConverterContext-#ctor 'Bb.Converters.ConverterContext.#ctor')
+  - [#ctor(cultureInfo,encoding)](#M-Bb-Converters-ConverterContext-#ctor-System-Globalization-CultureInfo,System-Text-Encoding- 'Bb.Converters.ConverterContext.#ctor(System.Globalization.CultureInfo,System.Text.Encoding)')
+  - [Culture](#P-Bb-Converters-ConverterContext-Culture 'Bb.Converters.ConverterContext.Culture')
   - [DefaultCultureInfo](#P-Bb-Converters-ConverterContext-DefaultCultureInfo 'Bb.Converters.ConverterContext.DefaultCultureInfo')
+  - [Encoding](#P-Bb-Converters-ConverterContext-Encoding 'Bb.Converters.ConverterContext.Encoding')
 - [ConverterHelper](#T-Bb-Expressions-ConverterHelper 'Bb.Expressions.ConverterHelper')
   - [#cctor()](#M-Bb-Expressions-ConverterHelper-#cctor 'Bb.Expressions.ConverterHelper.#cctor')
   - [AppendConverter(method,replaceExisting)](#M-Bb-Expressions-ConverterHelper-AppendConverter-System-Delegate,System-Boolean- 'Bb.Expressions.ConverterHelper.AppendConverter(System.Delegate,System.Boolean)')
@@ -1140,8 +1150,8 @@
   - [CallInstance(args)](#M-Bb-ComponentModel-Factories-Factory-CallInstance-System-Object[]- 'Bb.ComponentModel.Factories.Factory.CallInstance(System.Object[])')
 - [FactoryByIoc\`1](#T-Bb-ComponentModel-Factories-FactoryByIoc`1 'Bb.ComponentModel.Factories.FactoryByIoc`1')
   - [IsEmpty](#P-Bb-ComponentModel-Factories-FactoryByIoc`1-IsEmpty 'Bb.ComponentModel.Factories.FactoryByIoc`1.IsEmpty')
-  - [Call(args)](#M-Bb-ComponentModel-Factories-FactoryByIoc`1-Call-System-String,System-Object[]- 'Bb.ComponentModel.Factories.FactoryByIoc`1.Call(System.String,System.Object[])')
   - [Call(arg)](#M-Bb-ComponentModel-Factories-FactoryByIoc`1-Call-System-String,System-IServiceProvider- 'Bb.ComponentModel.Factories.FactoryByIoc`1.Call(System.String,System.IServiceProvider)')
+  - [CallByKey(args)](#M-Bb-ComponentModel-Factories-FactoryByIoc`1-CallByKey-System-String,System-Object[]- 'Bb.ComponentModel.Factories.FactoryByIoc`1.CallByKey(System.String,System.Object[])')
   - [CallInstance(args)](#M-Bb-ComponentModel-Factories-FactoryByIoc`1-CallInstance-System-Object[]- 'Bb.ComponentModel.Factories.FactoryByIoc`1.CallInstance(System.Object[])')
   - [ClearAttribute()](#M-Bb-ComponentModel-Factories-FactoryByIoc`1-ClearAttribute 'Bb.ComponentModel.Factories.FactoryByIoc`1.ClearAttribute')
   - [Invoke(args)](#M-Bb-ComponentModel-Factories-FactoryByIoc`1-Invoke-System-IServiceProvider- 'Bb.ComponentModel.Factories.FactoryByIoc`1.Invoke(System.IServiceProvider)')
@@ -1149,12 +1159,12 @@
   - [SetInjectionAttribute\`\`1()](#M-Bb-ComponentModel-Factories-FactoryByIoc`1-SetInjectionAttribute``1 'Bb.ComponentModel.Factories.FactoryByIoc`1.SetInjectionAttribute``1')
 - [Factory\`1](#T-Bb-ComponentModel-Factories-Factory`1 'Bb.ComponentModel.Factories.Factory`1')
   - [IsEmpty](#P-Bb-ComponentModel-Factories-Factory`1-IsEmpty 'Bb.ComponentModel.Factories.Factory`1.IsEmpty')
-  - [Call(key,args)](#M-Bb-ComponentModel-Factories-Factory`1-Call-System-String,System-Object[]- 'Bb.ComponentModel.Factories.Factory`1.Call(System.String,System.Object[])')
+  - [CallByKey(key,args)](#M-Bb-ComponentModel-Factories-Factory`1-CallByKey-System-String,System-Object[]- 'Bb.ComponentModel.Factories.Factory`1.CallByKey(System.String,System.Object[])')
   - [CallInstance(args)](#M-Bb-ComponentModel-Factories-Factory`1-CallInstance-System-Object[]- 'Bb.ComponentModel.Factories.Factory`1.CallInstance(System.Object[])')
   - [Reset(args)](#M-Bb-ComponentModel-Factories-Factory`1-Reset 'Bb.ComponentModel.Factories.Factory`1.Reset')
 - [FakeMember](#T-ICSharpCode-Decompiler-TypeSystem-Implementation-FakeMember 'ICSharpCode.Decompiler.TypeSystem.Implementation.FakeMember')
 - [FieldAccessor](#T-Bb-ComponentModel-Accessors-FieldAccessor 'Bb.ComponentModel.Accessors.FieldAccessor')
-  - [#ctor(componentType,field)](#M-Bb-ComponentModel-Accessors-FieldAccessor-#ctor-System-Type,System-Reflection-FieldInfo,Bb-ComponentModel-Accessors-AccessorStrategyEnum- 'Bb.ComponentModel.Accessors.FieldAccessor.#ctor(System.Type,System.Reflection.FieldInfo,Bb.ComponentModel.Accessors.AccessorStrategyEnum)')
+  - [#ctor(componentType,field)](#M-Bb-ComponentModel-Accessors-FieldAccessor-#ctor-System-Type,System-Reflection-FieldInfo,Bb-ComponentModel-Accessors-MemberStrategy- 'Bb.ComponentModel.Accessors.FieldAccessor.#ctor(System.Type,System.Reflection.FieldInfo,Bb.ComponentModel.Accessors.MemberStrategy)')
 - [FindResultType](#T-ICSharpCode-Decompiler-IL-Transforms-ILInlining-FindResultType 'ICSharpCode.Decompiler.IL.Transforms.ILInlining.FindResultType')
   - [Continue](#F-ICSharpCode-Decompiler-IL-Transforms-ILInlining-FindResultType-Continue 'ICSharpCode.Decompiler.IL.Transforms.ILInlining.FindResultType.Continue')
   - [Deconstruction](#F-ICSharpCode-Decompiler-IL-Transforms-ILInlining-FindResultType-Deconstruction 'ICSharpCode.Decompiler.IL.Transforms.ILInlining.FindResultType.Deconstruction')
@@ -1316,7 +1326,7 @@
   - [CreateWithTypes\`\`1(types)](#M-Bb-ComponentModel-Factories-IFactoryProvider-CreateWithTypes``1-System-Type[]- 'Bb.ComponentModel.Factories.IFactoryProvider.CreateWithTypes``1(System.Type[])')
   - [Create\`\`1(args)](#M-Bb-ComponentModel-Factories-IFactoryProvider-Create``1-System-Object[]- 'Bb.ComponentModel.Factories.IFactoryProvider.Create``1(System.Object[])')
 - [IFactory\`1](#T-Bb-ComponentModel-Factories-IFactory`1 'Bb.ComponentModel.Factories.IFactory`1')
-  - [Call(args)](#M-Bb-ComponentModel-Factories-IFactory`1-Call-System-String,System-Object[]- 'Bb.ComponentModel.Factories.IFactory`1.Call(System.String,System.Object[])')
+  - [CallByKey(args)](#M-Bb-ComponentModel-Factories-IFactory`1-CallByKey-System-String,System-Object[]- 'Bb.ComponentModel.Factories.IFactory`1.CallByKey(System.String,System.Object[])')
 - [IField](#T-ICSharpCode-Decompiler-TypeSystem-IField 'ICSharpCode.Decompiler.TypeSystem.IField')
   - [IsReadOnly](#P-ICSharpCode-Decompiler-TypeSystem-IField-IsReadOnly 'ICSharpCode.Decompiler.TypeSystem.IField.IsReadOnly')
   - [IsVolatile](#P-ICSharpCode-Decompiler-TypeSystem-IField-IsVolatile 'ICSharpCode.Decompiler.TypeSystem.IField.IsVolatile')
@@ -2086,6 +2096,14 @@
 - [MemberResolveResult](#T-ICSharpCode-Decompiler-Semantics-MemberResolveResult 'ICSharpCode.Decompiler.Semantics.MemberResolveResult')
   - [IsVirtualCall](#P-ICSharpCode-Decompiler-Semantics-MemberResolveResult-IsVirtualCall 'ICSharpCode.Decompiler.Semantics.MemberResolveResult.IsVirtualCall')
   - [Member](#P-ICSharpCode-Decompiler-Semantics-MemberResolveResult-Member 'ICSharpCode.Decompiler.Semantics.MemberResolveResult.Member')
+- [MemberStrategy](#T-Bb-ComponentModel-Accessors-MemberStrategy 'Bb.ComponentModel.Accessors.MemberStrategy')
+  - [ConvertIfDifferent](#F-Bb-ComponentModel-Accessors-MemberStrategy-ConvertIfDifferent 'Bb.ComponentModel.Accessors.MemberStrategy.ConvertIfDifferent')
+  - [Direct](#F-Bb-ComponentModel-Accessors-MemberStrategy-Direct 'Bb.ComponentModel.Accessors.MemberStrategy.Direct')
+  - [Fields](#F-Bb-ComponentModel-Accessors-MemberStrategy-Fields 'Bb.ComponentModel.Accessors.MemberStrategy.Fields')
+  - [Instance](#F-Bb-ComponentModel-Accessors-MemberStrategy-Instance 'Bb.ComponentModel.Accessors.MemberStrategy.Instance')
+  - [NotPublicFields](#F-Bb-ComponentModel-Accessors-MemberStrategy-NotPublicFields 'Bb.ComponentModel.Accessors.MemberStrategy.NotPublicFields')
+  - [Properties](#F-Bb-ComponentModel-Accessors-MemberStrategy-Properties 'Bb.ComponentModel.Accessors.MemberStrategy.Properties')
+  - [Static](#F-Bb-ComponentModel-Accessors-MemberStrategy-Static 'Bb.ComponentModel.Accessors.MemberStrategy.Static')
 - [MemberTypeEnum](#T-Bb-ComponentModel-Accessors-MemberTypeEnum 'Bb.ComponentModel.Accessors.MemberTypeEnum')
   - [Field](#F-Bb-ComponentModel-Accessors-MemberTypeEnum-Field 'Bb.ComponentModel.Accessors.MemberTypeEnum.Field')
   - [Property](#F-Bb-ComponentModel-Accessors-MemberTypeEnum-Property 'Bb.ComponentModel.Accessors.MemberTypeEnum.Property')
@@ -2493,7 +2511,7 @@
   - [FilePath](#P-ICSharpCode-Decompiler-Solution-ProjectItem-FilePath 'ICSharpCode.Decompiler.Solution.ProjectItem.FilePath')
   - [ProjectName](#P-ICSharpCode-Decompiler-Solution-ProjectItem-ProjectName 'ICSharpCode.Decompiler.Solution.ProjectItem.ProjectName')
 - [PropertyAccessor](#T-Bb-ComponentModel-Accessors-PropertyAccessor 'Bb.ComponentModel.Accessors.PropertyAccessor')
-  - [#ctor(componentType,property)](#M-Bb-ComponentModel-Accessors-PropertyAccessor-#ctor-System-Type,System-Reflection-PropertyInfo,Bb-ComponentModel-Accessors-AccessorStrategyEnum- 'Bb.ComponentModel.Accessors.PropertyAccessor.#ctor(System.Type,System.Reflection.PropertyInfo,Bb.ComponentModel.Accessors.AccessorStrategyEnum)')
+  - [#ctor(componentType,property)](#M-Bb-ComponentModel-Accessors-PropertyAccessor-#ctor-System-Type,System-Reflection-PropertyInfo,Bb-ComponentModel-Accessors-MemberStrategy- 'Bb.ComponentModel.Accessors.PropertyAccessor.#ctor(System.Type,System.Reflection.PropertyInfo,Bb.ComponentModel.Accessors.MemberStrategy)')
 - [PropertyBinder\`2](#T-Bb-ComponentModel-Binders-PropertyBinder`2 'Bb.ComponentModel.Binders.PropertyBinder`2')
   - [#ctor()](#M-Bb-ComponentModel-Binders-PropertyBinder`2-#ctor 'Bb.ComponentModel.Binders.PropertyBinder`2.#ctor')
   - [Bind\`\`1(expression,action)](#M-Bb-ComponentModel-Binders-PropertyBinder`2-Bind``1-System-Linq-Expressions-Expression{System-Func{`0,``0}},System-Action{`1,``0}- 'Bb.ComponentModel.Binders.PropertyBinder`2.Bind``1(System.Linq.Expressions.Expression{System.Func{`0,``0}},System.Action{`1,``0})')
@@ -3500,7 +3518,7 @@ Gets the 'get'/'set'/'init'/'add'/'remove' keyword
 
 Bb.ComponentModel.Accessors
 
-<a name='M-Bb-ComponentModel-Accessors-AccessorExtensions-GetAccessors-System-Type,Bb-ComponentModel-Accessors-AccessorStrategyEnum-'></a>
+<a name='M-Bb-ComponentModel-Accessors-AccessorExtensions-GetAccessors-System-Type,Bb-ComponentModel-Accessors-MemberStrategy-'></a>
 ### GetAccessors(type,strategy) `method`
 
 ##### Summary
@@ -3516,7 +3534,7 @@ Returns the property accessor list.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
-| strategy | [Bb.ComponentModel.Accessors.AccessorStrategyEnum](#T-Bb-ComponentModel-Accessors-AccessorStrategyEnum 'Bb.ComponentModel.Accessors.AccessorStrategyEnum') |  |
+| strategy | [Bb.ComponentModel.Accessors.MemberStrategy](#T-Bb-ComponentModel-Accessors-MemberStrategy 'Bb.ComponentModel.Accessors.MemberStrategy') |  |
 
 <a name='T-Bb-ComponentModel-Accessors-AccessorItem'></a>
 ## AccessorItem `type`
@@ -3527,9 +3545,9 @@ Bb.ComponentModel.Accessors
 
 ##### Summary
 
-Base accessor
+Accessor base
 
-<a name='M-Bb-ComponentModel-Accessors-AccessorItem-#ctor-Bb-ComponentModel-Accessors-MemberTypeEnum,Bb-ComponentModel-Accessors-AccessorStrategyEnum-'></a>
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-#ctor-System-Type,Bb-ComponentModel-Accessors-MemberTypeEnum,Bb-ComponentModel-Accessors-MemberStrategy-'></a>
 ### #ctor(memberTypeEnum) `constructor`
 
 ##### Summary
@@ -3540,7 +3558,7 @@ Initializes a new instance of the [AccessorItem](#T-Bb-ComponentModel-Accessors-
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| memberTypeEnum | [Bb.ComponentModel.Accessors.MemberTypeEnum](#T-Bb-ComponentModel-Accessors-MemberTypeEnum 'Bb.ComponentModel.Accessors.MemberTypeEnum') | The member type enum. |
+| memberTypeEnum | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | The member type enum. |
 
 <a name='F-Bb-ComponentModel-Accessors-AccessorItem-_lock'></a>
 ### _lock `constants`
@@ -3576,6 +3594,13 @@ Gets a value indicating whether [can write].
 ##### Summary
 
 Gets the category.
+
+<a name='P-Bb-ComponentModel-Accessors-AccessorItem-ComponentType'></a>
+### ComponentType `property`
+
+##### Summary
+
+Original type
 
 <a name='P-Bb-ComponentModel-Accessors-AccessorItem-DeclaringType'></a>
 ### DeclaringType `property`
@@ -3690,8 +3715,8 @@ Gets or sets the type.
 
 Gets or sets the type enum.
 
-<a name='M-Bb-ComponentModel-Accessors-AccessorItem-ContainsAttribute``1-System-Boolean-'></a>
-### ContainsAttribute\`\`1(resolveFromTypeDescriptor) `method`
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-ContainsAttribute``1'></a>
+### ContainsAttribute\`\`1() `method`
 
 ##### Summary
 
@@ -3699,19 +3724,52 @@ Determines whether this instance contains attribute.
 
 ##### Returns
 
-
+true if the object contains one or more of the specified attribute
 
 ##### Parameters
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| resolveFromTypeDescriptor | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | resolve the list of the reflexion or from type descriptor |
+This method has no parameters.
 
 ##### Generic Types
 
 | Name | Description |
 | ---- | ----------- |
-| T |  |
+| T | Attribute to search |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
+
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-ContainsAttribute``1-System-Object-'></a>
+### ContainsAttribute\`\`1(instance) `method`
+
+##### Summary
+
+Determines whether this instance contains attribute.
+
+##### Returns
+
+true if the object contains one or more of the specified attribute
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | instance to evaluate |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | Attribute to search |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
 
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-ConvertBeforeSettingValue-System-Object,System-Object-'></a>
 ### ConvertBeforeSettingValue(instance,value) `method`
@@ -3727,8 +3785,73 @@ Convert value before setting it.
 | instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') |  |
 | value | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') |  |
 
-<a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes-System-Boolean-'></a>
-### GetAttributes(resolveFromTypeDescriptor) `method`
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes'></a>
+### GetAttributes() `method`
+
+##### Summary
+
+Gets the attribute's list.
+
+##### Returns
+
+the list of attribute
+
+##### Parameters
+
+This method has no parameters.
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
+
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes-System-Object-'></a>
+### GetAttributes(instance) `method`
+
+##### Summary
+
+Gets the attribute's list.
+
+##### Returns
+
+the list of attribute
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | resolve the list of the reflexion or from type descriptor |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
+
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes``1'></a>
+### GetAttributes\`\`1() `method`
+
+##### Summary
+
+Gets the attribute's list.
+
+##### Returns
+
+the list of attribute
+
+##### Parameters
+
+This method has no parameters.
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
+
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes``1-System-Object-'></a>
+### GetAttributes\`\`1(instance) `method`
 
 ##### Summary
 
@@ -3742,26 +3865,15 @@ Gets the attribute's list.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| resolveFromTypeDescriptor | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | resolve the list of the reflexion or from type descriptor |
+| instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | instance to evaluate |
 
-<a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes``1-System-Boolean-'></a>
-### GetAttributes\`\`1(resolveFromTypeDescriptor) `method`
+##### Exceptions
 
-##### Summary
+| Name | Description |
+| ---- | ----------- |
+| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
 
-Gets the attribute's list.
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| resolveFromTypeDescriptor | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | resolve the list of the reflexion or from type descriptor |
-
-<a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetPropertiesImpl-System-Type,Bb-ComponentModel-Accessors-AccessorStrategyEnum-'></a>
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetPropertiesImpl-System-Type,Bb-ComponentModel-Accessors-MemberStrategy-'></a>
 ### GetPropertiesImpl(componentType,strategy) `method`
 
 ##### Summary
@@ -3777,7 +3889,7 @@ Gets the specified component type.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | componentType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | Type of the component. |
-| strategy | [Bb.ComponentModel.Accessors.AccessorStrategyEnum](#T-Bb-ComponentModel-Accessors-AccessorStrategyEnum 'Bb.ComponentModel.Accessors.AccessorStrategyEnum') | strategy to use |
+| strategy | [Bb.ComponentModel.Accessors.MemberStrategy](#T-Bb-ComponentModel-Accessors-MemberStrategy 'Bb.ComponentModel.Accessors.MemberStrategy') | strategy to use |
 
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetTypedValue``1-System-Object-'></a>
 ### GetTypedValue\`\`1(instance) `method`
@@ -3803,7 +3915,7 @@ Gets the typed value converted in specified type.
 | T1 | The type of the returned value. |
 
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetValidatedValue-System-Object,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}-'></a>
-### GetValidatedValue(instance,attributes,resolveFromTypeDescriptor) `method`
+### GetValidatedValue(instance,attributes) `method`
 
 ##### Summary
 
@@ -3811,7 +3923,7 @@ Gets the validated value.
 
 ##### Returns
 
-
+the value has been evaluated
 
 ##### Parameters
 
@@ -3820,39 +3932,73 @@ Gets the validated value.
 | instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The instance. |
 | attributes | [System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}') | The attributes. |
 
-<a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetValidationException-System-Object,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}-'></a>
-### GetValidationException(model,_a) `method`
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
+
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-IfAttribute``1-``0@-'></a>
+### IfAttribute\`\`1() `method`
 
 ##### Summary
 
-Gets the validation exception.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| model | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The model. |
-| _a | [System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}') | The validationAttributes. |
-
-<a name='M-Bb-ComponentModel-Accessors-AccessorItem-IfAttribute``1-System-Boolean,``0@-'></a>
-### IfAttribute\`\`1(resolveFromTypeDescriptor) `method`
-
-##### Summary
-
-Gets the attribute
+Resolve the attribute
 
 ##### Returns
 
+Return the list of attribute to search
 
+##### Parameters
+
+This method has no parameters.
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | Attribute to search |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Multiple attributes found |
+| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
+
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-IfAttribute``1-System-Object,``0@-'></a>
+### IfAttribute\`\`1(instance,attribute) `method`
+
+##### Summary
+
+Resolve the attribute
+
+##### Returns
+
+Return the attribute to search
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| resolveFromTypeDescriptor | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | resolve the list of the reflexion or from type descriptor |
+| instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | instance to evaluate |
+| attribute | [\`\`0@](#T-``0@ '``0@') | The attribute to return. |
 
-<a name='M-Bb-ComponentModel-Accessors-AccessorItem-IfAttributes``1-System-Boolean,System-Collections-Generic-List{``0}@-'></a>
-### IfAttributes\`\`1(resolveFromTypeDescriptor) `method`
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | Attribute to search |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Multiple attributes found |
+| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
+
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-IfAttributes``1-System-Collections-Generic-List{``0}@-'></a>
+### IfAttributes\`\`1(attributes) `method`
 
 ##### Summary
 
@@ -3866,14 +4012,26 @@ Gets the attribute's list.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| resolveFromTypeDescriptor | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | resolve the list of the reflexion or from type descriptor |
+| attributes | [System.Collections.Generic.List{\`\`0}@](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.List 'System.Collections.Generic.List{``0}@') | The attribute list to return. |
 
-<a name='M-Bb-ComponentModel-Accessors-AccessorItem-ValidateMember-System-Object,System-Boolean,System-Boolean,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}-'></a>
-### ValidateMember(model,throwException,resolveFromTypeDescriptor,attributes) `method`
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | Attribute to search |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
+
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-IfAttributes``1-System-Object,System-Collections-Generic-List{``0}@-'></a>
+### IfAttributes\`\`1(instance,attributes) `method`
 
 ##### Summary
 
-Validates the member.
+Resolve the attribute's list.
 
 ##### Returns
 
@@ -3883,10 +4041,62 @@ Validates the member.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| model | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The model. |
+| instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | instance to evaluate |
+| attributes | [System.Collections.Generic.List{\`\`0}@](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.List 'System.Collections.Generic.List{``0}@') | The attribute list to return. |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | Attribute to search |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
+
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-ResolveName-System-String-'></a>
+### ResolveName(name) `method`
+
+##### Summary
+
+Resolve the name
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+
+<a name='M-Bb-ComponentModel-Accessors-AccessorItem-ValidateMember-System-Object,System-Boolean,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}-'></a>
+### ValidateMember(instance,throwException,attributes) `method`
+
+##### Summary
+
+Validates the member.
+
+##### Returns
+
+Return the result of the evaluation
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The model. |
 | throwException | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | if set to `true` [throw exception]. |
-| resolveFromTypeDescriptor | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | resolve the list of the reflexion or from type descriptor |
-| attributes | [System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}') | The attributes. |
+| attributes | [System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}') | The validationAttributes list to evaluate. |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
 
 <a name='T-Bb-ComponentModel-Accessors-AccessorList'></a>
 ## AccessorList `type`
@@ -3929,6 +4139,13 @@ Initializes a new instance of the [AccessorList](#T-Bb-ComponentModel-Accessors-
 ##### Summary
 
 The _lock
+
+<a name='P-Bb-ComponentModel-Accessors-AccessorList-Count'></a>
+### Count `property`
+
+##### Summary
+
+Gets the count of accessors.
 
 <a name='P-Bb-ComponentModel-Accessors-AccessorList-Item-System-String-'></a>
 ### Item `property`
@@ -4147,20 +4364,6 @@ Validates the specified dob.
 | value | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The value to validate. |
 | member | [System.Reflection.MemberInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.MemberInfo 'System.Reflection.MemberInfo') | The member. |
 | attributes | [System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}') | The attributes. |
-
-<a name='T-Bb-ComponentModel-Accessors-AccessorStrategyEnum'></a>
-## AccessorStrategyEnum `type`
-
-##### Namespace
-
-Bb.ComponentModel.Accessors
-
-<a name='F-Bb-ComponentModel-Accessors-AccessorStrategyEnum-Direct'></a>
-### Direct `constants`
-
-##### Summary
-
-direct copy of the value in the property
 
 <a name='T-ICSharpCode-Decompiler-CSharp-Transforms-AddCheckedBlocks'></a>
 ## AddCheckedBlocks `type`
@@ -11522,12 +11725,64 @@ For numeric conversions, specifies whether overflow checking is enabled.
 
 Bb.Converters
 
+<a name='M-Bb-Converters-ConverterContext-#ctor-System-Globalization-CultureInfo-'></a>
+### #ctor(cultureInfo) `constructor`
+
+##### Summary
+
+initialize a new instance of [ConverterContext](#T-Bb-Converters-ConverterContext 'Bb.Converters.ConverterContext')
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| cultureInfo | [System.Globalization.CultureInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Globalization.CultureInfo 'System.Globalization.CultureInfo') |  |
+
+<a name='M-Bb-Converters-ConverterContext-#ctor'></a>
+### #ctor() `constructor`
+
+##### Summary
+
+initialize a new instance of [ConverterContext](#T-Bb-Converters-ConverterContext 'Bb.Converters.ConverterContext')
+
+##### Parameters
+
+This constructor has no parameters.
+
+<a name='M-Bb-Converters-ConverterContext-#ctor-System-Globalization-CultureInfo,System-Text-Encoding-'></a>
+### #ctor(cultureInfo,encoding) `constructor`
+
+##### Summary
+
+initialize a new instance of [ConverterContext](#T-Bb-Converters-ConverterContext 'Bb.Converters.ConverterContext')
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| cultureInfo | [System.Globalization.CultureInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Globalization.CultureInfo 'System.Globalization.CultureInfo') |  |
+| encoding | [System.Text.Encoding](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Text.Encoding 'System.Text.Encoding') |  |
+
+<a name='P-Bb-Converters-ConverterContext-Culture'></a>
+### Culture `property`
+
+##### Summary
+
+Culture used by default if the parameter is not specified
+
 <a name='P-Bb-Converters-ConverterContext-DefaultCultureInfo'></a>
 ### DefaultCultureInfo `property`
 
 ##### Summary
 
 Culture used by default if the parameter is not specified
+
+<a name='P-Bb-Converters-ConverterContext-Encoding'></a>
+### Encoding `property`
+
+##### Summary
+
+Encoding used by default if the parameter is not specified
 
 <a name='T-Bb-Expressions-ConverterHelper'></a>
 ## ConverterHelper `type`
@@ -17163,23 +17418,6 @@ Factory of T
 
 return false if the delegate is null
 
-<a name='M-Bb-ComponentModel-Factories-FactoryByIoc`1-Call-System-String,System-Object[]-'></a>
-### Call(args) `method`
-
-##### Summary
-
-Creates a new instance of T with the specified arguments.
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| args | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The arguments. |
-
 <a name='M-Bb-ComponentModel-Factories-FactoryByIoc`1-Call-System-String,System-IServiceProvider-'></a>
 ### Call(arg) `method`
 
@@ -17196,6 +17434,23 @@ Creates a new instance of T with the specified arguments.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | arg | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The arguments. |
+
+<a name='M-Bb-ComponentModel-Factories-FactoryByIoc`1-CallByKey-System-String,System-Object[]-'></a>
+### CallByKey(args) `method`
+
+##### Summary
+
+Creates a new instance of T with the specified arguments.
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| args | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The arguments. |
 
 <a name='M-Bb-ComponentModel-Factories-FactoryByIoc`1-CallInstance-System-Object[]-'></a>
 ### CallInstance(args) `method`
@@ -17300,8 +17555,8 @@ Factory of T
 
 return false if the delegate is null
 
-<a name='M-Bb-ComponentModel-Factories-Factory`1-Call-System-String,System-Object[]-'></a>
-### Call(key,args) `method`
+<a name='M-Bb-ComponentModel-Factories-Factory`1-CallByKey-System-String,System-Object[]-'></a>
+### CallByKey(key,args) `method`
 
 ##### Summary
 
@@ -17372,10 +17627,9 @@ Bb.ComponentModel.Accessors
 
 ##### Summary
 
-Field Accessor 
 Field Accessor
 
-<a name='M-Bb-ComponentModel-Accessors-FieldAccessor-#ctor-System-Type,System-Reflection-FieldInfo,Bb-ComponentModel-Accessors-AccessorStrategyEnum-'></a>
+<a name='M-Bb-ComponentModel-Accessors-FieldAccessor-#ctor-System-Type,System-Reflection-FieldInfo,Bb-ComponentModel-Accessors-MemberStrategy-'></a>
 ### #ctor(componentType,field) `constructor`
 
 ##### Summary
@@ -19283,8 +19537,8 @@ I factory generic
 | ---- | ----------- |
 | T |  |
 
-<a name='M-Bb-ComponentModel-Factories-IFactory`1-Call-System-String,System-Object[]-'></a>
-### Call(args) `method`
+<a name='M-Bb-ComponentModel-Factories-IFactory`1-CallByKey-System-String,System-Object[]-'></a>
+### CallByKey(args) `method`
 
 ##### Summary
 
@@ -28142,6 +28396,62 @@ Gets whether this MemberResolveResult is a virtual call.
 Gets the member.
 This property never returns null.
 
+<a name='T-Bb-ComponentModel-Accessors-MemberStrategy'></a>
+## MemberStrategy `type`
+
+##### Namespace
+
+Bb.ComponentModel.Accessors
+
+<a name='F-Bb-ComponentModel-Accessors-MemberStrategy-ConvertIfDifferent'></a>
+### ConvertIfDifferent `constants`
+
+##### Summary
+
+Convert the argument in the target type property if different.
+
+<a name='F-Bb-ComponentModel-Accessors-MemberStrategy-Direct'></a>
+### Direct `constants`
+
+##### Summary
+
+direct copy of the value in the property
+
+<a name='F-Bb-ComponentModel-Accessors-MemberStrategy-Fields'></a>
+### Fields `constants`
+
+##### Summary
+
+Append the fields in the accessor's list
+
+<a name='F-Bb-ComponentModel-Accessors-MemberStrategy-Instance'></a>
+### Instance `constants`
+
+##### Summary
+
+Include instance members
+
+<a name='F-Bb-ComponentModel-Accessors-MemberStrategy-NotPublicFields'></a>
+### NotPublicFields `constants`
+
+##### Summary
+
+Include not public fields
+
+<a name='F-Bb-ComponentModel-Accessors-MemberStrategy-Properties'></a>
+### Properties `constants`
+
+##### Summary
+
+Append the properties in the accessor's list
+
+<a name='F-Bb-ComponentModel-Accessors-MemberStrategy-Static'></a>
+### Static `constants`
+
+##### Summary
+
+Include static members
+
 <a name='T-Bb-ComponentModel-Accessors-MemberTypeEnum'></a>
 ## MemberTypeEnum `type`
 
@@ -32443,7 +32753,7 @@ Bb.ComponentModel.Accessors
 
 Property Accessor
 
-<a name='M-Bb-ComponentModel-Accessors-PropertyAccessor-#ctor-System-Type,System-Reflection-PropertyInfo,Bb-ComponentModel-Accessors-AccessorStrategyEnum-'></a>
+<a name='M-Bb-ComponentModel-Accessors-PropertyAccessor-#ctor-System-Type,System-Reflection-PropertyInfo,Bb-ComponentModel-Accessors-MemberStrategy-'></a>
 ### #ctor(componentType,property) `constructor`
 
 ##### Summary
