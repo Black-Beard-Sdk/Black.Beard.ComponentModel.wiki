@@ -26,7 +26,8 @@
 - [Accessor](#T-ICSharpCode-Decompiler-CSharp-Syntax-Accessor 'ICSharpCode.Decompiler.CSharp.Syntax.Accessor')
   - [Keyword](#P-ICSharpCode-Decompiler-CSharp-Syntax-Accessor-Keyword 'ICSharpCode.Decompiler.CSharp.Syntax.Accessor.Keyword')
 - [AccessorExtensions](#T-Bb-ComponentModel-Accessors-AccessorExtensions 'Bb.ComponentModel.Accessors.AccessorExtensions')
-  - [GetAccessors(type,strategy)](#M-Bb-ComponentModel-Accessors-AccessorExtensions-GetAccessors-System-Type,Bb-ComponentModel-Accessors-MemberStrategy- 'Bb.ComponentModel.Accessors.AccessorExtensions.GetAccessors(System.Type,Bb.ComponentModel.Accessors.MemberStrategy)')
+  - [GetAccessors(type,strategy,filter,memberFilter)](#M-Bb-ComponentModel-Accessors-AccessorExtensions-GetAccessors-System-Type,Bb-ComponentModel-Accessors-MemberStrategy,System-Func{System-Type,System-Boolean},System-Func{System-Reflection-MemberInfo,System-Boolean}- 'Bb.ComponentModel.Accessors.AccessorExtensions.GetAccessors(System.Type,Bb.ComponentModel.Accessors.MemberStrategy,System.Func{System.Type,System.Boolean},System.Func{System.Reflection.MemberInfo,System.Boolean})')
+  - [GetAccessors(type,filter,memberFilter)](#M-Bb-ComponentModel-Accessors-AccessorExtensions-GetAccessors-System-Type,System-Func{System-Type,System-Boolean},System-Func{System-Reflection-MemberInfo,System-Boolean}- 'Bb.ComponentModel.Accessors.AccessorExtensions.GetAccessors(System.Type,System.Func{System.Type,System.Boolean},System.Func{System.Reflection.MemberInfo,System.Boolean})')
 - [AccessorItem](#T-Bb-ComponentModel-Accessors-AccessorItem 'Bb.ComponentModel.Accessors.AccessorItem')
   - [#ctor(memberTypeEnum)](#M-Bb-ComponentModel-Accessors-AccessorItem-#ctor-System-Type,Bb-ComponentModel-Accessors-MemberTypeEnum,Bb-ComponentModel-Accessors-MemberStrategy- 'Bb.ComponentModel.Accessors.AccessorItem.#ctor(System.Type,Bb.ComponentModel.Accessors.MemberTypeEnum,Bb.ComponentModel.Accessors.MemberStrategy)')
   - [_lock](#F-Bb-ComponentModel-Accessors-AccessorItem-_lock 'Bb.ComponentModel.Accessors.AccessorItem._lock')
@@ -57,7 +58,6 @@
   - [GetAttributes(instance)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes-System-Object- 'Bb.ComponentModel.Accessors.AccessorItem.GetAttributes(System.Object)')
   - [GetAttributes\`\`1()](#M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes``1 'Bb.ComponentModel.Accessors.AccessorItem.GetAttributes``1')
   - [GetAttributes\`\`1(instance)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes``1-System-Object- 'Bb.ComponentModel.Accessors.AccessorItem.GetAttributes``1(System.Object)')
-  - [GetPropertiesImpl(componentType,strategy)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetPropertiesImpl-System-Type,Bb-ComponentModel-Accessors-MemberStrategy- 'Bb.ComponentModel.Accessors.AccessorItem.GetPropertiesImpl(System.Type,Bb.ComponentModel.Accessors.MemberStrategy)')
   - [GetTypedValue\`\`1(instance)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetTypedValue``1-System-Object- 'Bb.ComponentModel.Accessors.AccessorItem.GetTypedValue``1(System.Object)')
   - [GetValidatedValue(instance,attributes)](#M-Bb-ComponentModel-Accessors-AccessorItem-GetValidatedValue-System-Object,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}- 'Bb.ComponentModel.Accessors.AccessorItem.GetValidatedValue(System.Object,System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute})')
   - [IfAttribute\`\`1()](#M-Bb-ComponentModel-Accessors-AccessorItem-IfAttribute``1-``0@- 'Bb.ComponentModel.Accessors.AccessorItem.IfAttribute``1(``0@)')
@@ -77,7 +77,7 @@
   - [ContainsKey(name)](#M-Bb-ComponentModel-Accessors-AccessorList-ContainsKey-System-String- 'Bb.ComponentModel.Accessors.AccessorList.ContainsKey(System.String)')
   - [Get(memberName)](#M-Bb-ComponentModel-Accessors-AccessorList-Get-System-String,System-Boolean- 'Bb.ComponentModel.Accessors.AccessorList.Get(System.String,System.Boolean)')
   - [GetEnumerator()](#M-Bb-ComponentModel-Accessors-AccessorList-GetEnumerator 'Bb.ComponentModel.Accessors.AccessorList.GetEnumerator')
-  - [GetProperties(componentType)](#M-Bb-ComponentModel-Accessors-AccessorList-GetProperties-System-Type- 'Bb.ComponentModel.Accessors.AccessorList.GetProperties(System.Type)')
+  - [GetProperties(componentType)](#M-Bb-ComponentModel-Accessors-AccessorList-GetProperties-System-Type,System-Func{System-Type,System-Boolean}- 'Bb.ComponentModel.Accessors.AccessorList.GetProperties(System.Type,System.Func{System.Type,System.Boolean})')
   - [Map(source,target)](#M-Bb-ComponentModel-Accessors-AccessorList-Map-System-Object,System-Object- 'Bb.ComponentModel.Accessors.AccessorList.Map(System.Object,System.Object)')
   - [Remove(propertyAccessor)](#M-Bb-ComponentModel-Accessors-AccessorList-Remove-Bb-ComponentModel-Accessors-AccessorItem- 'Bb.ComponentModel.Accessors.AccessorList.Remove(Bb.ComponentModel.Accessors.AccessorItem)')
   - [Remove(name)](#M-Bb-ComponentModel-Accessors-AccessorList-Remove-System-String- 'Bb.ComponentModel.Accessors.AccessorList.Remove(System.String)')
@@ -554,6 +554,17 @@
   - [IsComImport()](#M-ICSharpCode-Decompiler-TypeSystem-ComHelper-IsComImport-ICSharpCode-Decompiler-TypeSystem-ITypeDefinition- 'ICSharpCode.Decompiler.TypeSystem.ComHelper.IsComImport(ICSharpCode.Decompiler.TypeSystem.ITypeDefinition)')
 - [CombineQueryExpressions](#T-ICSharpCode-Decompiler-CSharp-Transforms-CombineQueryExpressions 'ICSharpCode.Decompiler.CSharp.Transforms.CombineQueryExpressions')
   - [RemoveTransparentIdentifierReferences()](#M-ICSharpCode-Decompiler-CSharp-Transforms-CombineQueryExpressions-RemoveTransparentIdentifierReferences-ICSharpCode-Decompiler-CSharp-Syntax-AstNode,System-Collections-Generic-Dictionary{System-String,System-Object}- 'ICSharpCode.Decompiler.CSharp.Transforms.CombineQueryExpressions.RemoveTransparentIdentifierReferences(ICSharpCode.Decompiler.CSharp.Syntax.AstNode,System.Collections.Generic.Dictionary{System.String,System.Object})')
+- [CommandLineParser](#T-Bb-ComponentModel-Loaders-CommandLineParser 'Bb.ComponentModel.Loaders.CommandLineParser')
+  - [#ctor(args)](#M-Bb-ComponentModel-Loaders-CommandLineParser-#ctor-System-String[]- 'Bb.ComponentModel.Loaders.CommandLineParser.#ctor(System.String[])')
+  - [Contains(name)](#M-Bb-ComponentModel-Loaders-CommandLineParser-Contains-System-String- 'Bb.ComponentModel.Loaders.CommandLineParser.Contains(System.String)')
+  - [GetValueString(name)](#M-Bb-ComponentModel-Loaders-CommandLineParser-GetValueString-System-String- 'Bb.ComponentModel.Loaders.CommandLineParser.GetValueString(System.String)')
+  - [GetValue\`\`1(name)](#M-Bb-ComponentModel-Loaders-CommandLineParser-GetValue``1-System-String- 'Bb.ComponentModel.Loaders.CommandLineParser.GetValue``1(System.String)')
+  - [GetValue\`\`1(name,culture)](#M-Bb-ComponentModel-Loaders-CommandLineParser-GetValue``1-System-String,System-Globalization-CultureInfo- 'Bb.ComponentModel.Loaders.CommandLineParser.GetValue``1(System.String,System.Globalization.CultureInfo)')
+  - [GetValue\`\`1(name,culture)](#M-Bb-ComponentModel-Loaders-CommandLineParser-GetValue``1-System-String,System-Text-Encoding- 'Bb.ComponentModel.Loaders.CommandLineParser.GetValue``1(System.String,System.Text.Encoding)')
+  - [TryResolveStringValue(name,result)](#M-Bb-ComponentModel-Loaders-CommandLineParser-TryResolveStringValue-System-String,System-String@- 'Bb.ComponentModel.Loaders.CommandLineParser.TryResolveStringValue(System.String,System.String@)')
+  - [TryResolveValue\`\`1(name,result)](#M-Bb-ComponentModel-Loaders-CommandLineParser-TryResolveValue``1-System-String,``0@- 'Bb.ComponentModel.Loaders.CommandLineParser.TryResolveValue``1(System.String,``0@)')
+  - [TryResolveValue\`\`1(name,result,culture)](#M-Bb-ComponentModel-Loaders-CommandLineParser-TryResolveValue``1-System-String,System-Globalization-CultureInfo,``0@- 'Bb.ComponentModel.Loaders.CommandLineParser.TryResolveValue``1(System.String,System.Globalization.CultureInfo,``0@)')
+  - [TryResolveValue\`\`1(name,result,encoding)](#M-Bb-ComponentModel-Loaders-CommandLineParser-TryResolveValue``1-System-String,System-Text-Encoding,``0@- 'Bb.ComponentModel.Loaders.CommandLineParser.TryResolveValue``1(System.String,System.Text.Encoding,``0@)')
 - [Comment](#T-ICSharpCode-Decompiler-CSharp-Syntax-Comment 'ICSharpCode.Decompiler.CSharp.Syntax.Comment')
   - [IsDocumentation](#P-ICSharpCode-Decompiler-CSharp-Syntax-Comment-IsDocumentation 'ICSharpCode.Decompiler.CSharp.Syntax.Comment.IsDocumentation')
 - [CommentType](#T-ICSharpCode-Decompiler-CSharp-Syntax-CommentType 'ICSharpCode.Decompiler.CSharp.Syntax.CommentType')
@@ -735,6 +746,10 @@
   - [AppendConverters(type,replaceExisting,bindings)](#M-Bb-Expressions-ConverterHelper-AppendConverters-System-Type,System-Nullable{System-Boolean},System-Reflection-BindingFlags,System-Func{System-Reflection-MethodInfo,System-Boolean}- 'Bb.Expressions.ConverterHelper.AppendConverters(System.Type,System.Nullable{System.Boolean},System.Reflection.BindingFlags,System.Func{System.Reflection.MethodInfo,System.Boolean})')
   - [AppendConverters(replaceExisting,ms)](#M-Bb-Expressions-ConverterHelper-AppendConverters-System-Nullable{System-Boolean},System-Reflection-MethodInfo[]- 'Bb.Expressions.ConverterHelper.AppendConverters(System.Nullable{System.Boolean},System.Reflection.MethodInfo[])')
   - [AppendConverters(ms)](#M-Bb-Expressions-ConverterHelper-AppendConverters-System-Reflection-ConstructorInfo[]- 'Bb.Expressions.ConverterHelper.AppendConverters(System.Reflection.ConstructorInfo[])')
+  - [ConvertTo(self,targetType,culture)](#M-Bb-Expressions-ConverterHelper-ConvertTo-System-Object,System-Type,System-Globalization-CultureInfo- 'Bb.Expressions.ConverterHelper.ConvertTo(System.Object,System.Type,System.Globalization.CultureInfo)')
+  - [ConvertTo(self,targetType,encoding)](#M-Bb-Expressions-ConverterHelper-ConvertTo-System-Object,System-Type,System-Text-Encoding- 'Bb.Expressions.ConverterHelper.ConvertTo(System.Object,System.Type,System.Text.Encoding)')
+  - [ConvertTo(self,culture,targetType,encoding)](#M-Bb-Expressions-ConverterHelper-ConvertTo-System-Object,System-Type,System-Globalization-CultureInfo,System-Text-Encoding- 'Bb.Expressions.ConverterHelper.ConvertTo(System.Object,System.Type,System.Globalization.CultureInfo,System.Text.Encoding)')
+  - [ConvertToObject(self,targetType)](#M-Bb-Expressions-ConverterHelper-ConvertToObject-System-Object,System-Type- 'Bb.Expressions.ConverterHelper.ConvertToObject(System.Object,System.Type)')
   - [GetFunctionForConvert(sourceType,targetType)](#M-Bb-Expressions-ConverterHelper-GetFunctionForConvert-System-Type,System-Type- 'Bb.Expressions.ConverterHelper.GetFunctionForConvert(System.Type,System.Type)')
   - [GetMethodToConvert(sourceType,targetType,method)](#M-Bb-Expressions-ConverterHelper-GetMethodToConvert-System-Type,System-Type,Bb-Converters-MethodConverter@- 'Bb.Expressions.ConverterHelper.GetMethodToConvert(System.Type,System.Type,Bb.Converters.MethodConverter@)')
   - [GetMethodToConvert(sourceType,targetType)](#M-Bb-Expressions-ConverterHelper-GetMethodToConvert-System-Type,System-Type- 'Bb.Expressions.ConverterHelper.GetMethodToConvert(System.Type,System.Type)')
@@ -790,8 +805,11 @@
   - [ToInt64(value)](#M-Bb-Expressions-ConverterHelper-ToInt64-System-Single- 'Bb.Expressions.ConverterHelper.ToInt64(System.Single)')
   - [ToInt64(value)](#M-Bb-Expressions-ConverterHelper-ToInt64-System-Double- 'Bb.Expressions.ConverterHelper.ToInt64(System.Double)')
   - [ToInt64(value)](#M-Bb-Expressions-ConverterHelper-ToInt64-System-Char- 'Bb.Expressions.ConverterHelper.ToInt64(System.Char)')
-  - [ToObject(self,targetType)](#M-Bb-Expressions-ConverterHelper-ToObject-System-Object,System-Type,Bb-Converters-ConverterContext- 'Bb.Expressions.ConverterHelper.ToObject(System.Object,System.Type,Bb.Converters.ConverterContext)')
+  - [ToObject(self,targetType,context)](#M-Bb-Expressions-ConverterHelper-ToObject-System-Object,System-Type,Bb-Converters-ConverterContext- 'Bb.Expressions.ConverterHelper.ToObject(System.Object,System.Type,Bb.Converters.ConverterContext)')
   - [ToObject\`\`1(self)](#M-Bb-Expressions-ConverterHelper-ToObject``1-System-Object- 'Bb.Expressions.ConverterHelper.ToObject``1(System.Object)')
+  - [ToObject\`\`1(self,culture)](#M-Bb-Expressions-ConverterHelper-ToObject``1-System-Object,System-Globalization-CultureInfo- 'Bb.Expressions.ConverterHelper.ToObject``1(System.Object,System.Globalization.CultureInfo)')
+  - [ToObject\`\`1(self,encoding)](#M-Bb-Expressions-ConverterHelper-ToObject``1-System-Object,System-Text-Encoding- 'Bb.Expressions.ConverterHelper.ToObject``1(System.Object,System.Text.Encoding)')
+  - [ToObject\`\`1(self,culture,encoding)](#M-Bb-Expressions-ConverterHelper-ToObject``1-System-Object,System-Globalization-CultureInfo,System-Text-Encoding- 'Bb.Expressions.ConverterHelper.ToObject``1(System.Object,System.Globalization.CultureInfo,System.Text.Encoding)')
   - [ToSByte(value)](#M-Bb-Expressions-ConverterHelper-ToSByte-System-Char[]- 'Bb.Expressions.ConverterHelper.ToSByte(System.Char[])')
   - [ToSByte(value)](#M-Bb-Expressions-ConverterHelper-ToSByte-System-Byte[]- 'Bb.Expressions.ConverterHelper.ToSByte(System.Byte[])')
   - [ToSByte(value)](#M-Bb-Expressions-ConverterHelper-ToSByte-System-SByte[]- 'Bb.Expressions.ConverterHelper.ToSByte(System.SByte[])')
@@ -1707,12 +1725,17 @@
   - [#ctor(args)](#M-Bb-ComponentModel-Loaders-Initializer-#ctor-System-String[]- 'Bb.ComponentModel.Loaders.Initializer.#ctor(System.String[])')
   - [Context](#P-Bb-ComponentModel-Loaders-Initializer-Context 'Bb.ComponentModel.Loaders.Initializer.Context')
   - [Creator](#P-Bb-ComponentModel-Loaders-Initializer-Creator 'Bb.ComponentModel.Loaders.Initializer.Creator')
+  - [InjectRescue](#P-Bb-ComponentModel-Loaders-Initializer-InjectRescue 'Bb.ComponentModel.Loaders.Initializer.InjectRescue')
   - [Last](#P-Bb-ComponentModel-Loaders-Initializer-Last 'Bb.ComponentModel.Loaders.Initializer.Last')
+  - [Add()](#M-Bb-ComponentModel-Loaders-Initializer-Add-Bb-ComponentModel-Factories-Factory- 'Bb.ComponentModel.Loaders.Initializer.Add(Bb.ComponentModel.Factories.Factory)')
+  - [AddInjectionAttribute(types)](#M-Bb-ComponentModel-Loaders-Initializer-AddInjectionAttribute-System-Type[]- 'Bb.ComponentModel.Loaders.Initializer.AddInjectionAttribute(System.Type[])')
+  - [Add\`\`1()](#M-Bb-ComponentModel-Loaders-Initializer-Add``1 'Bb.ComponentModel.Loaders.Initializer.Add``1')
+  - [Add\`\`1(type)](#M-Bb-ComponentModel-Loaders-Initializer-Add``1-System-Type- 'Bb.ComponentModel.Loaders.Initializer.Add``1(System.Type)')
   - [CanExecuteModule(friendlyName)](#M-Bb-ComponentModel-Loaders-Initializer-CanExecuteModule-System-String- 'Bb.ComponentModel.Loaders.Initializer.CanExecuteModule(System.String)')
   - [GetService(serviceType)](#M-Bb-ComponentModel-Loaders-Initializer-GetService-System-Type- 'Bb.ComponentModel.Loaders.Initializer.GetService(System.Type)')
   - [Initialize(args)](#M-Bb-ComponentModel-Loaders-Initializer-Initialize-System-String[]- 'Bb.ComponentModel.Loaders.Initializer.Initialize(System.String[])')
-  - [Map\`\`1(instance)](#M-Bb-ComponentModel-Loaders-Initializer-Map``1-``0- 'Bb.ComponentModel.Loaders.Initializer.Map``1(``0)')
-  - [ResolveValue(name,result)](#M-Bb-ComponentModel-Loaders-Initializer-ResolveValue-System-String,System-String@- 'Bb.ComponentModel.Loaders.Initializer.ResolveValue(System.String,System.String@)')
+  - [Initialize(args,init)](#M-Bb-ComponentModel-Loaders-Initializer-Initialize-System-Action{Bb-ComponentModel-Loaders-Initializer},System-String[]- 'Bb.ComponentModel.Loaders.Initializer.Initialize(System.Action{Bb.ComponentModel.Loaders.Initializer},System.String[])')
+  - [Map(instance)](#M-Bb-ComponentModel-Loaders-Initializer-Map-Bb-ComponentModel-IInjectBuilder{Bb-ComponentModel-Loaders-Initializer}- 'Bb.ComponentModel.Loaders.Initializer.Map(Bb.ComponentModel.IInjectBuilder{Bb.ComponentModel.Loaders.Initializer})')
 - [InjectionLoader\`1](#T-Bb-ComponentModel-Loaders-InjectionLoader`1 'Bb.ComponentModel.Loaders.InjectionLoader`1')
   - [#ctor()](#M-Bb-ComponentModel-Loaders-InjectionLoader`1-#ctor-System-String,System-IServiceProvider- 'Bb.ComponentModel.Loaders.InjectionLoader`1.#ctor(System.String,System.IServiceProvider)')
   - [Executed](#P-Bb-ComponentModel-Loaders-InjectionLoader`1-Executed 'Bb.ComponentModel.Loaders.InjectionLoader`1.Executed')
@@ -2310,6 +2333,7 @@
   - [GetActivator\`\`1(ctor)](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetActivator``1-System-Reflection-ConstructorInfo,Bb-ComponentModel-Factories-MethodDescription- 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetActivator``1(System.Reflection.ConstructorInfo,Bb.ComponentModel.Factories.MethodDescription)')
   - [GetActivator\`\`1(ctor)](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetActivator``1-System-Reflection-MethodBase- 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetActivator``1(System.Reflection.MethodBase)')
   - [GetCallMethod\`\`1(ctor)](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetCallMethod``1-System-Reflection-MethodBase,Bb-ComponentModel-Factories-MethodDescription- 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetCallMethod``1(System.Reflection.MethodBase,Bb.ComponentModel.Factories.MethodDescription)')
+  - [SetInjectionAttribute()](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-SetInjectionAttribute-System-Type- 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.SetInjectionAttribute(System.Type)')
   - [SetInjectionAttribute\`\`1()](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-SetInjectionAttribute``1 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.SetInjectionAttribute``1')
 - [ObjectCreator\`1](#T-Bb-ComponentModel-Factories-ObjectCreator`1 'Bb.ComponentModel.Factories.ObjectCreator`1')
 - [OpCode](#T-ICSharpCode-Decompiler-IL-OpCode 'ICSharpCode.Decompiler.IL.OpCode')
@@ -3518,23 +3542,44 @@ Gets the 'get'/'set'/'init'/'add'/'remove' keyword
 
 Bb.ComponentModel.Accessors
 
-<a name='M-Bb-ComponentModel-Accessors-AccessorExtensions-GetAccessors-System-Type,Bb-ComponentModel-Accessors-MemberStrategy-'></a>
-### GetAccessors(type,strategy) `method`
+<a name='M-Bb-ComponentModel-Accessors-AccessorExtensions-GetAccessors-System-Type,Bb-ComponentModel-Accessors-MemberStrategy,System-Func{System-Type,System-Boolean},System-Func{System-Reflection-MemberInfo,System-Boolean}-'></a>
+### GetAccessors(type,strategy,filter,memberFilter) `method`
 
 ##### Summary
 
-Returns the property accessor list.
+Returns a [AccessorList](#T-Bb-ComponentModel-Accessors-AccessorList 'Bb.ComponentModel.Accessors.AccessorList') for the specified type.
 
 ##### Returns
 
-
+[AccessorList](#T-Bb-ComponentModel-Accessors-AccessorList 'Bb.ComponentModel.Accessors.AccessorList') with member accessors
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
+| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | type to evaluate |
 | strategy | [Bb.ComponentModel.Accessors.MemberStrategy](#T-Bb-ComponentModel-Accessors-MemberStrategy 'Bb.ComponentModel.Accessors.MemberStrategy') |  |
+| filter | [System.Func{System.Type,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.Type,System.Boolean}') | filter to select declaring types |
+| memberFilter | [System.Func{System.Reflection.MemberInfo,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.Reflection.MemberInfo,System.Boolean}') | filter to select members |
+
+<a name='M-Bb-ComponentModel-Accessors-AccessorExtensions-GetAccessors-System-Type,System-Func{System-Type,System-Boolean},System-Func{System-Reflection-MemberInfo,System-Boolean}-'></a>
+### GetAccessors(type,filter,memberFilter) `method`
+
+##### Summary
+
+Returns a [AccessorList](#T-Bb-ComponentModel-Accessors-AccessorList 'Bb.ComponentModel.Accessors.AccessorList') for the specified type.
+
+##### Returns
+
+[AccessorList](#T-Bb-ComponentModel-Accessors-AccessorList 'Bb.ComponentModel.Accessors.AccessorList') with member accessors
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | type to evaluate |
+| filter | [System.Func{System.Type,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.Type,System.Boolean}') | filter to select declaring types |
+| memberFilter | [System.Func{System.Reflection.MemberInfo,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.Reflection.MemberInfo,System.Boolean}') | filter to select members |
 
 <a name='T-Bb-ComponentModel-Accessors-AccessorItem'></a>
 ## AccessorItem `type`
@@ -3736,12 +3781,6 @@ This method has no parameters.
 | ---- | ----------- |
 | T | Attribute to search |
 
-##### Exceptions
-
-| Name | Description |
-| ---- | ----------- |
-| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
-
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-ContainsAttribute``1-System-Object-'></a>
 ### ContainsAttribute\`\`1(instance) `method`
 
@@ -3764,12 +3803,6 @@ true if the object contains one or more of the specified attribute
 | Name | Description |
 | ---- | ----------- |
 | T | Attribute to search |
-
-##### Exceptions
-
-| Name | Description |
-| ---- | ----------- |
-| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
 
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-ConvertBeforeSettingValue-System-Object,System-Object-'></a>
 ### ConvertBeforeSettingValue(instance,value) `method`
@@ -3800,12 +3833,6 @@ the list of attribute
 
 This method has no parameters.
 
-##### Exceptions
-
-| Name | Description |
-| ---- | ----------- |
-| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
-
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes-System-Object-'></a>
 ### GetAttributes(instance) `method`
 
@@ -3823,12 +3850,6 @@ the list of attribute
 | ---- | ---- | ----------- |
 | instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | resolve the list of the reflexion or from type descriptor |
 
-##### Exceptions
-
-| Name | Description |
-| ---- | ----------- |
-| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
-
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes``1'></a>
 ### GetAttributes\`\`1() `method`
 
@@ -3843,12 +3864,6 @@ the list of attribute
 ##### Parameters
 
 This method has no parameters.
-
-##### Exceptions
-
-| Name | Description |
-| ---- | ----------- |
-| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
 
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetAttributes``1-System-Object-'></a>
 ### GetAttributes\`\`1(instance) `method`
@@ -3866,30 +3881,6 @@ Gets the attribute's list.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | instance to evaluate |
-
-##### Exceptions
-
-| Name | Description |
-| ---- | ----------- |
-| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
-
-<a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetPropertiesImpl-System-Type,Bb-ComponentModel-Accessors-MemberStrategy-'></a>
-### GetPropertiesImpl(componentType,strategy) `method`
-
-##### Summary
-
-Gets the specified component type.
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| componentType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | Type of the component. |
-| strategy | [Bb.ComponentModel.Accessors.MemberStrategy](#T-Bb-ComponentModel-Accessors-MemberStrategy 'Bb.ComponentModel.Accessors.MemberStrategy') | strategy to use |
 
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-GetTypedValue``1-System-Object-'></a>
 ### GetTypedValue\`\`1(instance) `method`
@@ -3932,12 +3923,6 @@ the value has been evaluated
 | instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The instance. |
 | attributes | [System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}') | The attributes. |
 
-##### Exceptions
-
-| Name | Description |
-| ---- | ----------- |
-| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
-
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-IfAttribute``1-``0@-'></a>
 ### IfAttribute\`\`1() `method`
 
@@ -3964,7 +3949,6 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Multiple attributes found |
-| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
 
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-IfAttribute``1-System-Object,``0@-'></a>
 ### IfAttribute\`\`1(instance,attribute) `method`
@@ -3995,7 +3979,6 @@ Return the attribute to search
 | Name | Description |
 | ---- | ----------- |
 | [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Multiple attributes found |
-| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
 
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-IfAttributes``1-System-Collections-Generic-List{``0}@-'></a>
 ### IfAttributes\`\`1(attributes) `method`
@@ -4020,12 +4003,6 @@ Gets the attribute's list.
 | ---- | ----------- |
 | T | Attribute to search |
 
-##### Exceptions
-
-| Name | Description |
-| ---- | ----------- |
-| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
-
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-IfAttributes``1-System-Object,System-Collections-Generic-List{``0}@-'></a>
 ### IfAttributes\`\`1(instance,attributes) `method`
 
@@ -4049,12 +4026,6 @@ Resolve the attribute's list.
 | Name | Description |
 | ---- | ----------- |
 | T | Attribute to search |
-
-##### Exceptions
-
-| Name | Description |
-| ---- | ----------- |
-| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
 
 <a name='M-Bb-ComponentModel-Accessors-AccessorItem-ResolveName-System-String-'></a>
 ### ResolveName(name) `method`
@@ -4091,12 +4062,6 @@ Return the result of the evaluation
 | instance | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The model. |
 | throwException | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | if set to `true` [throw exception]. |
 | attributes | [System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}') | The validationAttributes list to evaluate. |
-
-##### Exceptions
-
-| Name | Description |
-| ---- | ----------- |
-| [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Property {this.Name} not found in {this.ComponentType.FullName}. |
 
 <a name='T-Bb-ComponentModel-Accessors-AccessorList'></a>
 ## AccessorList `type`
@@ -4243,7 +4208,7 @@ A [IEnumerator\`1](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&
 
 This method has no parameters.
 
-<a name='M-Bb-ComponentModel-Accessors-AccessorList-GetProperties-System-Type-'></a>
+<a name='M-Bb-ComponentModel-Accessors-AccessorList-GetProperties-System-Type,System-Func{System-Type,System-Boolean}-'></a>
 ### GetProperties(componentType) `method`
 
 ##### Summary
@@ -9911,6 +9876,205 @@ Removes all occurrences of transparent identifiers
 
 This method has no parameters.
 
+<a name='T-Bb-ComponentModel-Loaders-CommandLineParser'></a>
+## CommandLineParser `type`
+
+##### Namespace
+
+Bb.ComponentModel.Loaders
+
+<a name='M-Bb-ComponentModel-Loaders-CommandLineParser-#ctor-System-String[]-'></a>
+### #ctor(args) `constructor`
+
+##### Summary
+
+Parse the command line arguments
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| args | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') |  |
+
+<a name='M-Bb-ComponentModel-Loaders-CommandLineParser-Contains-System-String-'></a>
+### Contains(name) `method`
+
+##### Summary
+
+return true if the variable name can be resolved.
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+
+<a name='M-Bb-ComponentModel-Loaders-CommandLineParser-GetValueString-System-String-'></a>
+### GetValueString(name) `method`
+
+##### Summary
+
+Resolve a value from the command line args and environment variables
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+
+<a name='M-Bb-ComponentModel-Loaders-CommandLineParser-GetValue``1-System-String-'></a>
+### GetValue\`\`1(name) `method`
+
+##### Summary
+
+Resolve a value from the command line args and environment variables
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T |  |
+
+<a name='M-Bb-ComponentModel-Loaders-CommandLineParser-GetValue``1-System-String,System-Globalization-CultureInfo-'></a>
+### GetValue\`\`1(name,culture) `method`
+
+##### Summary
+
+Resolve a value from the command line args and environment variables
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+| culture | [System.Globalization.CultureInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Globalization.CultureInfo 'System.Globalization.CultureInfo') | culture for help conversion |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T |  |
+
+<a name='M-Bb-ComponentModel-Loaders-CommandLineParser-GetValue``1-System-String,System-Text-Encoding-'></a>
+### GetValue\`\`1(name,culture) `method`
+
+##### Summary
+
+Resolve a value from the command line args and environment variables
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+| culture | [System.Text.Encoding](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Text.Encoding 'System.Text.Encoding') | culture for help conversion |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T |  |
+
+<a name='M-Bb-ComponentModel-Loaders-CommandLineParser-TryResolveStringValue-System-String,System-String@-'></a>
+### TryResolveStringValue(name,result) `method`
+
+##### Summary
+
+Resolve a value from the command line args and environment variables
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+| result | [System.String@](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String@ 'System.String@') |  |
+
+<a name='M-Bb-ComponentModel-Loaders-CommandLineParser-TryResolveValue``1-System-String,``0@-'></a>
+### TryResolveValue\`\`1(name,result) `method`
+
+##### Summary
+
+Resolve a value from the command line args and environment variables
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+| result | [\`\`0@](#T-``0@ '``0@') |  |
+
+<a name='M-Bb-ComponentModel-Loaders-CommandLineParser-TryResolveValue``1-System-String,System-Globalization-CultureInfo,``0@-'></a>
+### TryResolveValue\`\`1(name,result,culture) `method`
+
+##### Summary
+
+Resolve a value from the command line args and environment variables
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+| result | [System.Globalization.CultureInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Globalization.CultureInfo 'System.Globalization.CultureInfo') |  |
+| culture | [\`\`0@](#T-``0@ '``0@') | culture for help conversion |
+
+<a name='M-Bb-ComponentModel-Loaders-CommandLineParser-TryResolveValue``1-System-String,System-Text-Encoding,``0@-'></a>
+### TryResolveValue\`\`1(name,result,encoding) `method`
+
+##### Summary
+
+Resolve a value from the command line args and environment variables
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+| result | [System.Text.Encoding](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Text.Encoding 'System.Text.Encoding') |  |
+| encoding | [\`\`0@](#T-``0@ '``0@') | encoding for help conversion |
+
 <a name='T-ICSharpCode-Decompiler-CSharp-Syntax-Comment'></a>
 ## Comment `type`
 
@@ -11862,6 +12026,82 @@ Add methods to the list of methods to be used for conversion
 | ---- | ---- | ----------- |
 | ms | [System.Reflection.ConstructorInfo[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.ConstructorInfo[] 'System.Reflection.ConstructorInfo[]') |  |
 
+<a name='M-Bb-Expressions-ConverterHelper-ConvertTo-System-Object,System-Type,System-Globalization-CultureInfo-'></a>
+### ConvertTo(self,targetType,culture) `method`
+
+##### Summary
+
+Convert a value to specified target type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | initial value to convert |
+| targetType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | Target type |
+| culture | [System.Globalization.CultureInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Globalization.CultureInfo 'System.Globalization.CultureInfo') | culture for help conversion |
+
+<a name='M-Bb-Expressions-ConverterHelper-ConvertTo-System-Object,System-Type,System-Text-Encoding-'></a>
+### ConvertTo(self,targetType,encoding) `method`
+
+##### Summary
+
+Convert a value to specified target type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | initial value to convert |
+| targetType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | Target type |
+| encoding | [System.Text.Encoding](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Text.Encoding 'System.Text.Encoding') | text encoding for help conversion |
+
+<a name='M-Bb-Expressions-ConverterHelper-ConvertTo-System-Object,System-Type,System-Globalization-CultureInfo,System-Text-Encoding-'></a>
+### ConvertTo(self,culture,targetType,encoding) `method`
+
+##### Summary
+
+Convert a value to specified target type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | initial value to convert |
+| culture | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | culture for help conversion |
+| targetType | [System.Globalization.CultureInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Globalization.CultureInfo 'System.Globalization.CultureInfo') | Target type |
+| encoding | [System.Text.Encoding](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Text.Encoding 'System.Text.Encoding') | text encoding for help conversion |
+
+<a name='M-Bb-Expressions-ConverterHelper-ConvertToObject-System-Object,System-Type-'></a>
+### ConvertToObject(self,targetType) `method`
+
+##### Summary
+
+Convert a value to specified target type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | initial value to convert |
+| targetType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | Target type |
+
 <a name='M-Bb-Expressions-ConverterHelper-GetFunctionForConvert-System-Type,System-Type-'></a>
 ### GetFunctionForConvert(sourceType,targetType) `method`
 
@@ -12805,7 +13045,7 @@ Convert a string to Int64
 | value | [System.Char](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char 'System.Char') |  |
 
 <a name='M-Bb-Expressions-ConverterHelper-ToObject-System-Object,System-Type,Bb-Converters-ConverterContext-'></a>
-### ToObject(self,targetType) `method`
+### ToObject(self,targetType,context) `method`
 
 ##### Summary
 
@@ -12821,9 +13061,33 @@ Convert a value to specified target type
 | ---- | ---- | ----------- |
 | self | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | initial value to convert |
 | targetType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | Target type |
+| context | [Bb.Converters.ConverterContext](#T-Bb-Converters-ConverterContext 'Bb.Converters.ConverterContext') | conversionHelper |
 
 <a name='M-Bb-Expressions-ConverterHelper-ToObject``1-System-Object-'></a>
 ### ToObject\`\`1(self) `method`
+
+##### Summary
+
+Convert a value to specified target type
+
+##### Returns
+
+converted value
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | initial value to convert |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | Target type |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToObject``1-System-Object,System-Globalization-CultureInfo-'></a>
+### ToObject\`\`1(self,culture) `method`
 
 ##### Summary
 
@@ -12838,6 +13102,56 @@ Convert a value to specified target type
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | self | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | initial value to convert |
+| culture | [System.Globalization.CultureInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Globalization.CultureInfo 'System.Globalization.CultureInfo') | culture for help conversion |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | Target type |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToObject``1-System-Object,System-Text-Encoding-'></a>
+### ToObject\`\`1(self,encoding) `method`
+
+##### Summary
+
+Convert a value to specified target type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | initial value to convert |
+| encoding | [System.Text.Encoding](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Text.Encoding 'System.Text.Encoding') | text encoding for help conversion |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | Target type |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToObject``1-System-Object,System-Globalization-CultureInfo,System-Text-Encoding-'></a>
+### ToObject\`\`1(self,culture,encoding) `method`
+
+##### Summary
+
+Convert a value to specified target type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | initial value to convert |
+| culture | [System.Globalization.CultureInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Globalization.CultureInfo 'System.Globalization.CultureInfo') | culture for help conversion |
+| encoding | [System.Text.Encoding](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Text.Encoding 'System.Text.Encoding') | text encoding for help conversion |
 
 ##### Generic Types
 
@@ -23818,6 +24132,37 @@ Used within [InitializerStatements](#F-ICSharpCode-Decompiler-Semantics-Invocati
 
 Bb.ComponentModel.Loaders
 
+##### Summary
+
+Initialize the application
+
+##### Example
+
+Create a class that will be discovered
+
+```Csharp
+[ExposeClass(ConstantsCore.Initialization, ExposedType = typeof(IInjectBuilder&lt;Initializer &gt;), LifeCycle = IocScopeEnum.Transiant)]
+public class NLogInitializer : IInjectBuilder &lt;Initializer &gt;
+{
+    public string FriendlyName =&gt; typeof(NLogInitializer).Name;
+    public Type Type =&gt; typeof(Initializer);
+    public bool CanExecute(Initializer context) =&gt; context.CanExecuteModule(FriendlyName);
+    public bool CanExecute(object context) =&gt; CanExecute((Initializer)context);
+    public object Execute(object context) =&gt; Execute((Initializer)context);
+    public object Execute(Initializer context)
+    {
+        // execute your code here
+        return null;
+    }
+}
+```
+
+Run the initializer
+
+```Csharp
+    Initializer.Initialize(args);
+```
+
 <a name='M-Bb-ComponentModel-Loaders-Initializer-#ctor-System-String[]-'></a>
 ### #ctor(args) `constructor`
 
@@ -23845,12 +24190,91 @@ The context of the initialization
 
 Override the default creator
 
+<a name='P-Bb-ComponentModel-Loaders-Initializer-InjectRescue'></a>
+### InjectRescue `property`
+
+##### Summary
+
+called if the system can't resolve the value
+
 <a name='P-Bb-ComponentModel-Loaders-Initializer-Last'></a>
 ### Last `property`
 
 ##### Summary
 
 return the last initializer instance
+
+<a name='M-Bb-ComponentModel-Loaders-Initializer-Add-Bb-ComponentModel-Factories-Factory-'></a>
+### Add() `method`
+
+##### Summary
+
+Add a factory in the service provider
+
+##### Returns
+
+[LocalServiceProvider](#T-Bb-ComponentModel-Factories-LocalServiceProvider 'Bb.ComponentModel.Factories.LocalServiceProvider')
+
+##### Parameters
+
+This method has no parameters.
+
+<a name='M-Bb-ComponentModel-Loaders-Initializer-AddInjectionAttribute-System-Type[]-'></a>
+### AddInjectionAttribute(types) `method`
+
+##### Summary
+
+Add a type to the list of types that will be resolved by the injection attribute
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| types | [System.Type[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type[] 'System.Type[]') |  |
+
+<a name='M-Bb-ComponentModel-Loaders-Initializer-Add``1'></a>
+### Add\`\`1() `method`
+
+##### Summary
+
+Get asked service
+
+##### Returns
+
+return the service
+
+##### Parameters
+
+This method has no parameters.
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | type to append |
+
+<a name='M-Bb-ComponentModel-Loaders-Initializer-Add``1-System-Type-'></a>
+### Add\`\`1(type) `method`
+
+##### Summary
+
+Add a factory in the service provider
+
+##### Returns
+
+[LocalServiceProvider](#T-Bb-ComponentModel-Factories-LocalServiceProvider 'Bb.ComponentModel.Factories.LocalServiceProvider')
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | implementation of the service |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | type to append for resolve |
 
 <a name='M-Bb-ComponentModel-Loaders-Initializer-CanExecuteModule-System-String-'></a>
 ### CanExecuteModule(friendlyName) `method`
@@ -23884,10 +24308,27 @@ return the service
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| serviceType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
+| serviceType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | type of the value to reach |
 
 <a name='M-Bb-ComponentModel-Loaders-Initializer-Initialize-System-String[]-'></a>
 ### Initialize(args) `method`
+
+##### Summary
+
+Discover all initializer and execute them for initializing the application
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| args | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') | arguments to push in the initialization process |
+
+<a name='M-Bb-ComponentModel-Loaders-Initializer-Initialize-System-Action{Bb-ComponentModel-Loaders-Initializer},System-String[]-'></a>
+### Initialize(args,init) `method`
 
 ##### Summary
 
@@ -23897,10 +24338,11 @@ Discover all initializer and execute them for initializing the application
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| args | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') |  |
+| args | [System.Action{Bb.ComponentModel.Loaders.Initializer}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.ComponentModel.Loaders.Initializer}') | arguments to push in the initialization process |
+| init | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') | method to configure the process of initialization |
 
-<a name='M-Bb-ComponentModel-Loaders-Initializer-Map``1-``0-'></a>
-### Map\`\`1(instance) `method`
+<a name='M-Bb-ComponentModel-Loaders-Initializer-Map-Bb-ComponentModel-IInjectBuilder{Bb-ComponentModel-Loaders-Initializer}-'></a>
+### Map(instance) `method`
 
 ##### Summary
 
@@ -23914,31 +24356,13 @@ Map a class with the command line args and environment variables
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| instance | [\`\`0](#T-``0 '``0') |  |
+| instance | [Bb.ComponentModel.IInjectBuilder{Bb.ComponentModel.Loaders.Initializer}](#T-Bb-ComponentModel-IInjectBuilder{Bb-ComponentModel-Loaders-Initializer} 'Bb.ComponentModel.IInjectBuilder{Bb.ComponentModel.Loaders.Initializer}') |  |
 
 ##### Generic Types
 
 | Name | Description |
 | ---- | ----------- |
 | T |  |
-
-<a name='M-Bb-ComponentModel-Loaders-Initializer-ResolveValue-System-String,System-String@-'></a>
-### ResolveValue(name,result) `method`
-
-##### Summary
-
-Resolve a value from the command line args and environment variables
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
-| result | [System.String@](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String@ 'System.String@') |  |
 
 <a name='T-Bb-ComponentModel-Loaders-InjectionLoader`1'></a>
 ## InjectionLoader\`1 `type`
@@ -30887,6 +31311,23 @@ Note if the generic is different of the declaring type of the ctor do a cast and
 | Name | Description |
 | ---- | ----------- |
 | T | is the type that contains the method |
+
+<a name='M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-SetInjectionAttribute-System-Type-'></a>
+### SetInjectionAttribute() `method`
+
+##### Summary
+
+Set attribute to looking for inject instance
+
+##### Parameters
+
+This method has no parameters.
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T1 | Type of attribute to looking for |
 
 <a name='M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-SetInjectionAttribute``1'></a>
 ### SetInjectionAttribute\`\`1() `method`
