@@ -85,29 +85,39 @@
   - [TryGetValue(name,member)](#M-Bb-ComponentModel-Accessors-AccessorList-TryGetValue-System-String,Bb-ComponentModel-Accessors-AccessorItem@- 'Bb.ComponentModel.Accessors.AccessorList.TryGetValue(System.String,Bb.ComponentModel.Accessors.AccessorItem@)')
   - [Validate(instance)](#M-Bb-ComponentModel-Accessors-AccessorList-Validate-System-Object- 'Bb.ComponentModel.Accessors.AccessorList.Validate(System.Object)')
   - [ValidateMember(value,member,attributes)](#M-Bb-ComponentModel-Accessors-AccessorList-ValidateMember-System-Object,System-Reflection-MemberInfo,System-Collections-Generic-IEnumerable{System-ComponentModel-DataAnnotations-ValidationAttribute}- 'Bb.ComponentModel.Accessors.AccessorList.ValidateMember(System.Object,System.Reflection.MemberInfo,System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute})')
+- [ActivitySourceInstance](#T-Bb-Diagnostics-ActivitySourceInstance 'Bb.Diagnostics.ActivitySourceInstance')
 - [AddCheckedBlocks](#T-ICSharpCode-Decompiler-CSharp-Transforms-AddCheckedBlocks 'ICSharpCode.Decompiler.CSharp.Transforms.AddCheckedBlocks')
 - [AddXmlDocumentationTransform](#T-ICSharpCode-Decompiler-CSharp-Transforms-AddXmlDocumentationTransform 'ICSharpCode.Decompiler.CSharp.Transforms.AddXmlDocumentationTransform')
 - [AddonsResolver](#T-Bb-ComponentModel-AddonsResolver 'Bb.ComponentModel.AddonsResolver')
+  - [#ctor(paths)](#M-Bb-ComponentModel-AddonsResolver-#ctor-System-String[]- 'Bb.ComponentModel.AddonsResolver.#ctor(System.String[])')
+  - [#ctor(paths)](#M-Bb-ComponentModel-AddonsResolver-#ctor-Bb-ComponentModel-AssemblyDirectoryResolver- 'Bb.ComponentModel.AddonsResolver.#ctor(Bb.ComponentModel.AssemblyDirectoryResolver)')
   - [ExcludeAbstracts](#P-Bb-ComponentModel-AddonsResolver-ExcludeAbstracts 'Bb.ComponentModel.AddonsResolver.ExcludeAbstracts')
   - [ExcludeGenerics](#P-Bb-ComponentModel-AddonsResolver-ExcludeGenerics 'Bb.ComponentModel.AddonsResolver.ExcludeGenerics')
   - [ExcludedAssemblies](#P-Bb-ComponentModel-AddonsResolver-ExcludedAssemblies 'Bb.ComponentModel.AddonsResolver.ExcludedAssemblies')
   - [FileFilter](#P-Bb-ComponentModel-AddonsResolver-FileFilter 'Bb.ComponentModel.AddonsResolver.FileFilter')
   - [FilterAssembly](#P-Bb-ComponentModel-AddonsResolver-FilterAssembly 'Bb.ComponentModel.AddonsResolver.FilterAssembly')
+  - [New](#P-Bb-ComponentModel-AddonsResolver-New 'Bb.ComponentModel.AddonsResolver.New')
   - [TypeFilter](#P-Bb-ComponentModel-AddonsResolver-TypeFilter 'Bb.ComponentModel.AddonsResolver.TypeFilter')
+  - [AddAssemblyName(assemblyName)](#M-Bb-ComponentModel-AddonsResolver-AddAssemblyName-System-String- 'Bb.ComponentModel.AddonsResolver.AddAssemblyName(System.String)')
   - [ClearBaseType(baseTypes)](#M-Bb-ComponentModel-AddonsResolver-ClearBaseType-System-Collections-Generic-IEnumerable{System-Type}- 'Bb.ComponentModel.AddonsResolver.ClearBaseType(System.Collections.Generic.IEnumerable{System.Type})')
   - [ClearFileFilters(filenames)](#M-Bb-ComponentModel-AddonsResolver-ClearFileFilters-System-String[]- 'Bb.ComponentModel.AddonsResolver.ClearFileFilters(System.String[])')
   - [ClearFilterType()](#M-Bb-ComponentModel-AddonsResolver-ClearFilterType 'Bb.ComponentModel.AddonsResolver.ClearFilterType')
   - [ClearWithFile()](#M-Bb-ComponentModel-AddonsResolver-ClearWithFile 'Bb.ComponentModel.AddonsResolver.ClearWithFile')
   - [ExcludeAbstractTypes(excludeAbstract)](#M-Bb-ComponentModel-AddonsResolver-ExcludeAbstractTypes-System-Boolean- 'Bb.ComponentModel.AddonsResolver.ExcludeAbstractTypes(System.Boolean)')
   - [ExcludeFile(filenames)](#M-Bb-ComponentModel-AddonsResolver-ExcludeFile-System-String[]- 'Bb.ComponentModel.AddonsResolver.ExcludeFile(System.String[])')
-  - [ExcludeGenericTypes(excludeAbstract)](#M-Bb-ComponentModel-AddonsResolver-ExcludeGenericTypes-System-Boolean- 'Bb.ComponentModel.AddonsResolver.ExcludeGenericTypes(System.Boolean)')
+  - [ExcludeGenericTypes(excludeGenerics)](#M-Bb-ComponentModel-AddonsResolver-ExcludeGenericTypes-System-Boolean- 'Bb.ComponentModel.AddonsResolver.ExcludeGenericTypes(System.Boolean)')
   - [FilterType(filter)](#M-Bb-ComponentModel-AddonsResolver-FilterType-System-Func{Bb-ComponentModel-TypeMatched,System-Boolean}- 'Bb.ComponentModel.AddonsResolver.FilterType(System.Func{Bb.ComponentModel.TypeMatched,System.Boolean})')
   - [GetAssemblies()](#M-Bb-ComponentModel-AddonsResolver-GetAssemblies 'Bb.ComponentModel.AddonsResolver.GetAssemblies')
   - [Implements(interfaces)](#M-Bb-ComponentModel-AddonsResolver-Implements-System-Collections-Generic-IEnumerable{System-Type}- 'Bb.ComponentModel.AddonsResolver.Implements(System.Collections.Generic.IEnumerable{System.Type})')
-  - [Implements(interfaces)](#M-Bb-ComponentModel-AddonsResolver-Implements 'Bb.ComponentModel.AddonsResolver.Implements')
+  - [Implements()](#M-Bb-ComponentModel-AddonsResolver-Implements 'Bb.ComponentModel.AddonsResolver.Implements')
   - [Implements(interfaces)](#M-Bb-ComponentModel-AddonsResolver-Implements-System-Type[]- 'Bb.ComponentModel.AddonsResolver.Implements(System.Type[])')
-  - [Search()](#M-Bb-ComponentModel-AddonsResolver-Search 'Bb.ComponentModel.AddonsResolver.Search')
+  - [SearchAssemblies()](#M-Bb-ComponentModel-AddonsResolver-SearchAssemblies 'Bb.ComponentModel.AddonsResolver.SearchAssemblies')
+  - [SearchTypes()](#M-Bb-ComponentModel-AddonsResolver-SearchTypes 'Bb.ComponentModel.AddonsResolver.SearchTypes')
   - [WhereAssembly(filterAssembly)](#M-Bb-ComponentModel-AddonsResolver-WhereAssembly-System-Func{ICSharpCode-Decompiler-Metadata-PEFile,System-Boolean}- 'Bb.ComponentModel.AddonsResolver.WhereAssembly(System.Func{ICSharpCode.Decompiler.Metadata.PEFile,System.Boolean})')
+  - [WhereAssemblyReference(type)](#M-Bb-ComponentModel-AddonsResolver-WhereAssemblyReference-System-Type- 'Bb.ComponentModel.AddonsResolver.WhereAssemblyReference(System.Type)')
+  - [WhereAssemblyReference(assembly)](#M-Bb-ComponentModel-AddonsResolver-WhereAssemblyReference-System-Reflection-Assembly- 'Bb.ComponentModel.AddonsResolver.WhereAssemblyReference(System.Reflection.Assembly)')
+  - [WhereAssemblyReference(assemblyName)](#M-Bb-ComponentModel-AddonsResolver-WhereAssemblyReference-System-Reflection-AssemblyName- 'Bb.ComponentModel.AddonsResolver.WhereAssemblyReference(System.Reflection.AssemblyName)')
+  - [With(repositories)](#M-Bb-ComponentModel-AddonsResolver-With-Bb-ComponentModel-Loaders-ExposedAssemblyRepositories- 'Bb.ComponentModel.AddonsResolver.With(Bb.ComponentModel.Loaders.ExposedAssemblyRepositories)')
   - [WithBaseType(baseTypes)](#M-Bb-ComponentModel-AddonsResolver-WithBaseType-System-Collections-Generic-IEnumerable{System-Type}- 'Bb.ComponentModel.AddonsResolver.WithBaseType(System.Collections.Generic.IEnumerable{System.Type})')
   - [WithBaseType(baseTypes)](#M-Bb-ComponentModel-AddonsResolver-WithBaseType-System-Type[]- 'Bb.ComponentModel.AddonsResolver.WithBaseType(System.Type[])')
   - [WithFile(fileFilter)](#M-Bb-ComponentModel-AddonsResolver-WithFile-System-Func{System-IO-FileInfo,System-Boolean}- 'Bb.ComponentModel.AddonsResolver.WithFile(System.Func{System.IO.FileInfo,System.Boolean})')
@@ -202,6 +212,16 @@
   - [LoadAssemblyName(item)](#M-Bb-ComponentModel-AssemblyLoader-LoadAssemblyName-System-Reflection-AssemblyName- 'Bb.ComponentModel.AssemblyLoader.LoadAssemblyName(System.Reflection.AssemblyName)')
   - [TryToGet(fullname,assembly)](#M-Bb-ComponentModel-AssemblyLoader-TryToGet-System-String,System-Reflection-Assembly@- 'Bb.ComponentModel.AssemblyLoader.TryToGet(System.String,System.Reflection.Assembly@)')
   - [TryToGet(filename,assembly)](#M-Bb-ComponentModel-AssemblyLoader-TryToGet-System-IO-FileInfo,System-Reflection-Assembly@- 'Bb.ComponentModel.AssemblyLoader.TryToGet(System.IO.FileInfo,System.Reflection.Assembly@)')
+- [AssemblyMatched](#T-Bb-ComponentModel-AssemblyMatched 'Bb.ComponentModel.AssemblyMatched')
+  - [Assembly](#P-Bb-ComponentModel-AssemblyMatched-Assembly 'Bb.ComponentModel.AssemblyMatched.Assembly')
+  - [AssemblyIsLoaded](#P-Bb-ComponentModel-AssemblyMatched-AssemblyIsLoaded 'Bb.ComponentModel.AssemblyMatched.AssemblyIsLoaded')
+  - [AssemblyLocation](#P-Bb-ComponentModel-AssemblyMatched-AssemblyLocation 'Bb.ComponentModel.AssemblyMatched.AssemblyLocation')
+  - [AssemblyName](#P-Bb-ComponentModel-AssemblyMatched-AssemblyName 'Bb.ComponentModel.AssemblyMatched.AssemblyName')
+  - [AssemblyVersion](#P-Bb-ComponentModel-AssemblyMatched-AssemblyVersion 'Bb.ComponentModel.AssemblyMatched.AssemblyVersion')
+  - [FailedToLoad](#P-Bb-ComponentModel-AssemblyMatched-FailedToLoad 'Bb.ComponentModel.AssemblyMatched.FailedToLoad')
+  - [Load(failedOnloadError)](#M-Bb-ComponentModel-AssemblyMatched-Load-System-Boolean- 'Bb.ComponentModel.AssemblyMatched.Load(System.Boolean)')
+- [AssemblyReferenceExtensions](#T-Bb-ComponentModel-AssemblyReferenceExtensions 'Bb.ComponentModel.AssemblyReferenceExtensions')
+  - [EnsureIsLoaded(self,failedOnloadError)](#M-Bb-ComponentModel-AssemblyReferenceExtensions-EnsureIsLoaded-System-Collections-Generic-IEnumerable{Bb-ComponentModel-AssemblyMatched},System-Boolean- 'Bb.ComponentModel.AssemblyReferenceExtensions.EnsureIsLoaded(System.Collections.Generic.IEnumerable{Bb.ComponentModel.AssemblyMatched},System.Boolean)')
 - [AssignVariableNames](#T-ICSharpCode-Decompiler-IL-Transforms-AssignVariableNames 'ICSharpCode.Decompiler.IL.Transforms.AssignVariableNames')
   - [IsSupportedInstruction()](#M-ICSharpCode-Decompiler-IL-Transforms-AssignVariableNames-IsSupportedInstruction-System-Object- 'ICSharpCode.Decompiler.IL.Transforms.AssignVariableNames.IsSupportedInstruction(System.Object)')
 - [AssignmentExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-AssignmentExpression 'ICSharpCode.Decompiler.CSharp.Syntax.AssignmentExpression')
@@ -265,6 +285,150 @@
   - [MemberType()](#M-ICSharpCode-Decompiler-CSharp-Syntax-AstType-MemberType-System-String,System-Collections-Generic-IEnumerable{ICSharpCode-Decompiler-CSharp-Syntax-AstType}- 'ICSharpCode.Decompiler.CSharp.Syntax.AstType.MemberType(System.String,System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.AstType})')
   - [ToTypeReference()](#M-ICSharpCode-Decompiler-CSharp-Syntax-AstType-ToTypeReference-ICSharpCode-Decompiler-TypeSystem-InterningProvider- 'ICSharpCode.Decompiler.CSharp.Syntax.AstType.ToTypeReference(ICSharpCode.Decompiler.TypeSystem.InterningProvider)')
   - [ToTypeReference()](#M-ICSharpCode-Decompiler-CSharp-Syntax-AstType-ToTypeReference-ICSharpCode-Decompiler-CSharp-Resolver-NameLookupMode,ICSharpCode-Decompiler-TypeSystem-InterningProvider- 'ICSharpCode.Decompiler.CSharp.Syntax.AstType.ToTypeReference(ICSharpCode.Decompiler.CSharp.Resolver.NameLookupMode,ICSharpCode.Decompiler.TypeSystem.InterningProvider)')
+- [AstVisitorBase](#T-Bb-Decompilers-AstVisitorBase 'Bb.Decompilers.AstVisitorBase')
+  - [CanBeConfusedWithObjectInitializer(expr)](#M-Bb-Decompilers-AstVisitorBase-CanBeConfusedWithObjectInitializer-ICSharpCode-Decompiler-CSharp-Syntax-Expression- 'Bb.Decompilers.AstVisitorBase.CanBeConfusedWithObjectInitializer(ICSharpCode.Decompiler.CSharp.Syntax.Expression)')
+  - [IsObjectOrCollectionInitializer(node)](#M-Bb-Decompilers-AstVisitorBase-IsObjectOrCollectionInitializer-ICSharpCode-Decompiler-CSharp-Syntax-AstNode- 'Bb.Decompilers.AstVisitorBase.IsObjectOrCollectionInitializer(ICSharpCode.Decompiler.CSharp.Syntax.AstNode)')
+  - [LambdaNeedsParenthesis(lambdaExpression)](#M-Bb-Decompilers-AstVisitorBase-LambdaNeedsParenthesis-ICSharpCode-Decompiler-CSharp-Syntax-LambdaExpression- 'Bb.Decompilers.AstVisitorBase.LambdaNeedsParenthesis(ICSharpCode.Decompiler.CSharp.Syntax.LambdaExpression)')
+  - [PrintInitializerElements(elements)](#M-Bb-Decompilers-AstVisitorBase-PrintInitializerElements-ICSharpCode-Decompiler-CSharp-Syntax-AstNodeCollection{ICSharpCode-Decompiler-CSharp-Syntax-Expression}- 'Bb.Decompilers.AstVisitorBase.PrintInitializerElements(ICSharpCode.Decompiler.CSharp.Syntax.AstNodeCollection{ICSharpCode.Decompiler.CSharp.Syntax.Expression})')
+  - [VisitAccessor(accessor)](#M-Bb-Decompilers-AstVisitorBase-VisitAccessor-ICSharpCode-Decompiler-CSharp-Syntax-Accessor- 'Bb.Decompilers.AstVisitorBase.VisitAccessor(ICSharpCode.Decompiler.CSharp.Syntax.Accessor)')
+  - [VisitAnonymousMethodExpression(anonymousMethodExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitAnonymousMethodExpression-ICSharpCode-Decompiler-CSharp-Syntax-AnonymousMethodExpression- 'Bb.Decompilers.AstVisitorBase.VisitAnonymousMethodExpression(ICSharpCode.Decompiler.CSharp.Syntax.AnonymousMethodExpression)')
+  - [VisitAnonymousTypeCreateExpression(anonymousTypeCreateExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitAnonymousTypeCreateExpression-ICSharpCode-Decompiler-CSharp-Syntax-AnonymousTypeCreateExpression- 'Bb.Decompilers.AstVisitorBase.VisitAnonymousTypeCreateExpression(ICSharpCode.Decompiler.CSharp.Syntax.AnonymousTypeCreateExpression)')
+  - [VisitArrayCreateExpression(arrayCreateExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitArrayCreateExpression-ICSharpCode-Decompiler-CSharp-Syntax-ArrayCreateExpression- 'Bb.Decompilers.AstVisitorBase.VisitArrayCreateExpression(ICSharpCode.Decompiler.CSharp.Syntax.ArrayCreateExpression)')
+  - [VisitArrayInitializerExpression(arrayInitializerExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitArrayInitializerExpression-ICSharpCode-Decompiler-CSharp-Syntax-ArrayInitializerExpression- 'Bb.Decompilers.AstVisitorBase.VisitArrayInitializerExpression(ICSharpCode.Decompiler.CSharp.Syntax.ArrayInitializerExpression)')
+  - [VisitArraySpecifier(arraySpecifier)](#M-Bb-Decompilers-AstVisitorBase-VisitArraySpecifier-ICSharpCode-Decompiler-CSharp-Syntax-ArraySpecifier- 'Bb.Decompilers.AstVisitorBase.VisitArraySpecifier(ICSharpCode.Decompiler.CSharp.Syntax.ArraySpecifier)')
+  - [VisitAsExpression(asExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitAsExpression-ICSharpCode-Decompiler-CSharp-Syntax-AsExpression- 'Bb.Decompilers.AstVisitorBase.VisitAsExpression(ICSharpCode.Decompiler.CSharp.Syntax.AsExpression)')
+  - [VisitAssignmentExpression(assignmentExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitAssignmentExpression-ICSharpCode-Decompiler-CSharp-Syntax-AssignmentExpression- 'Bb.Decompilers.AstVisitorBase.VisitAssignmentExpression(ICSharpCode.Decompiler.CSharp.Syntax.AssignmentExpression)')
+  - [VisitAttribute(attribute)](#M-Bb-Decompilers-AstVisitorBase-VisitAttribute-ICSharpCode-Decompiler-CSharp-Syntax-Attribute- 'Bb.Decompilers.AstVisitorBase.VisitAttribute(ICSharpCode.Decompiler.CSharp.Syntax.Attribute)')
+  - [VisitAttributeSection(attributeSection)](#M-Bb-Decompilers-AstVisitorBase-VisitAttributeSection-ICSharpCode-Decompiler-CSharp-Syntax-AttributeSection- 'Bb.Decompilers.AstVisitorBase.VisitAttributeSection(ICSharpCode.Decompiler.CSharp.Syntax.AttributeSection)')
+  - [VisitBaseReferenceExpression(baseReferenceExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitBaseReferenceExpression-ICSharpCode-Decompiler-CSharp-Syntax-BaseReferenceExpression- 'Bb.Decompilers.AstVisitorBase.VisitBaseReferenceExpression(ICSharpCode.Decompiler.CSharp.Syntax.BaseReferenceExpression)')
+  - [VisitBinaryOperatorExpression(binaryOperatorExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitBinaryOperatorExpression-ICSharpCode-Decompiler-CSharp-Syntax-BinaryOperatorExpression- 'Bb.Decompilers.AstVisitorBase.VisitBinaryOperatorExpression(ICSharpCode.Decompiler.CSharp.Syntax.BinaryOperatorExpression)')
+  - [VisitBlockStatement(blockStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitBlockStatement-ICSharpCode-Decompiler-CSharp-Syntax-BlockStatement- 'Bb.Decompilers.AstVisitorBase.VisitBlockStatement(ICSharpCode.Decompiler.CSharp.Syntax.BlockStatement)')
+  - [VisitBreakStatement(breakStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitBreakStatement-ICSharpCode-Decompiler-CSharp-Syntax-BreakStatement- 'Bb.Decompilers.AstVisitorBase.VisitBreakStatement(ICSharpCode.Decompiler.CSharp.Syntax.BreakStatement)')
+  - [VisitCSharpTokenNode(cSharpTokenNode)](#M-Bb-Decompilers-AstVisitorBase-VisitCSharpTokenNode-ICSharpCode-Decompiler-CSharp-Syntax-CSharpTokenNode- 'Bb.Decompilers.AstVisitorBase.VisitCSharpTokenNode(ICSharpCode.Decompiler.CSharp.Syntax.CSharpTokenNode)')
+  - [VisitCaseLabel(caseLabel)](#M-Bb-Decompilers-AstVisitorBase-VisitCaseLabel-ICSharpCode-Decompiler-CSharp-Syntax-CaseLabel- 'Bb.Decompilers.AstVisitorBase.VisitCaseLabel(ICSharpCode.Decompiler.CSharp.Syntax.CaseLabel)')
+  - [VisitCastExpression(castExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitCastExpression-ICSharpCode-Decompiler-CSharp-Syntax-CastExpression- 'Bb.Decompilers.AstVisitorBase.VisitCastExpression(ICSharpCode.Decompiler.CSharp.Syntax.CastExpression)')
+  - [VisitCatchClause(catchClause)](#M-Bb-Decompilers-AstVisitorBase-VisitCatchClause-ICSharpCode-Decompiler-CSharp-Syntax-CatchClause- 'Bb.Decompilers.AstVisitorBase.VisitCatchClause(ICSharpCode.Decompiler.CSharp.Syntax.CatchClause)')
+  - [VisitCheckedExpression(checkedExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitCheckedExpression-ICSharpCode-Decompiler-CSharp-Syntax-CheckedExpression- 'Bb.Decompilers.AstVisitorBase.VisitCheckedExpression(ICSharpCode.Decompiler.CSharp.Syntax.CheckedExpression)')
+  - [VisitCheckedStatement(checkedStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitCheckedStatement-ICSharpCode-Decompiler-CSharp-Syntax-CheckedStatement- 'Bb.Decompilers.AstVisitorBase.VisitCheckedStatement(ICSharpCode.Decompiler.CSharp.Syntax.CheckedStatement)')
+  - [VisitComment(comment)](#M-Bb-Decompilers-AstVisitorBase-VisitComment-ICSharpCode-Decompiler-CSharp-Syntax-Comment- 'Bb.Decompilers.AstVisitorBase.VisitComment(ICSharpCode.Decompiler.CSharp.Syntax.Comment)')
+  - [VisitComposedType(composedType)](#M-Bb-Decompilers-AstVisitorBase-VisitComposedType-ICSharpCode-Decompiler-CSharp-Syntax-ComposedType- 'Bb.Decompilers.AstVisitorBase.VisitComposedType(ICSharpCode.Decompiler.CSharp.Syntax.ComposedType)')
+  - [VisitConditionalExpression(conditionalExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitConditionalExpression-ICSharpCode-Decompiler-CSharp-Syntax-ConditionalExpression- 'Bb.Decompilers.AstVisitorBase.VisitConditionalExpression(ICSharpCode.Decompiler.CSharp.Syntax.ConditionalExpression)')
+  - [VisitConstraint(constraint)](#M-Bb-Decompilers-AstVisitorBase-VisitConstraint-ICSharpCode-Decompiler-CSharp-Syntax-Constraint- 'Bb.Decompilers.AstVisitorBase.VisitConstraint(ICSharpCode.Decompiler.CSharp.Syntax.Constraint)')
+  - [VisitConstructorDeclaration(constructorDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitConstructorDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-ConstructorDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitConstructorDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.ConstructorDeclaration)')
+  - [VisitConstructorInitializer(constructorInitializer)](#M-Bb-Decompilers-AstVisitorBase-VisitConstructorInitializer-ICSharpCode-Decompiler-CSharp-Syntax-ConstructorInitializer- 'Bb.Decompilers.AstVisitorBase.VisitConstructorInitializer(ICSharpCode.Decompiler.CSharp.Syntax.ConstructorInitializer)')
+  - [VisitContinueStatement(continueStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitContinueStatement-ICSharpCode-Decompiler-CSharp-Syntax-ContinueStatement- 'Bb.Decompilers.AstVisitorBase.VisitContinueStatement(ICSharpCode.Decompiler.CSharp.Syntax.ContinueStatement)')
+  - [VisitCustomEventDeclaration(customEventDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitCustomEventDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-CustomEventDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitCustomEventDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.CustomEventDeclaration)')
+  - [VisitDeclarationExpression(declarationExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitDeclarationExpression-ICSharpCode-Decompiler-CSharp-Syntax-DeclarationExpression- 'Bb.Decompilers.AstVisitorBase.VisitDeclarationExpression(ICSharpCode.Decompiler.CSharp.Syntax.DeclarationExpression)')
+  - [VisitDefaultValueExpression(defaultValueExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitDefaultValueExpression-ICSharpCode-Decompiler-CSharp-Syntax-DefaultValueExpression- 'Bb.Decompilers.AstVisitorBase.VisitDefaultValueExpression(ICSharpCode.Decompiler.CSharp.Syntax.DefaultValueExpression)')
+  - [VisitDelegateDeclaration(delegateDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitDelegateDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-DelegateDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitDelegateDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.DelegateDeclaration)')
+  - [VisitDestructorDeclaration(destructorDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitDestructorDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-DestructorDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitDestructorDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.DestructorDeclaration)')
+  - [VisitDirectionExpression(directionExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitDirectionExpression-ICSharpCode-Decompiler-CSharp-Syntax-DirectionExpression- 'Bb.Decompilers.AstVisitorBase.VisitDirectionExpression(ICSharpCode.Decompiler.CSharp.Syntax.DirectionExpression)')
+  - [VisitDoWhileStatement(doWhileStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitDoWhileStatement-ICSharpCode-Decompiler-CSharp-Syntax-DoWhileStatement- 'Bb.Decompilers.AstVisitorBase.VisitDoWhileStatement(ICSharpCode.Decompiler.CSharp.Syntax.DoWhileStatement)')
+  - [VisitDocumentationReference(documentationReference)](#M-Bb-Decompilers-AstVisitorBase-VisitDocumentationReference-ICSharpCode-Decompiler-CSharp-Syntax-DocumentationReference- 'Bb.Decompilers.AstVisitorBase.VisitDocumentationReference(ICSharpCode.Decompiler.CSharp.Syntax.DocumentationReference)')
+  - [VisitEmptyStatement(emptyStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitEmptyStatement-ICSharpCode-Decompiler-CSharp-Syntax-EmptyStatement- 'Bb.Decompilers.AstVisitorBase.VisitEmptyStatement(ICSharpCode.Decompiler.CSharp.Syntax.EmptyStatement)')
+  - [VisitEnumMemberDeclaration(enumMemberDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitEnumMemberDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-EnumMemberDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitEnumMemberDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.EnumMemberDeclaration)')
+  - [VisitErrorNode(errorNode)](#M-Bb-Decompilers-AstVisitorBase-VisitErrorNode-ICSharpCode-Decompiler-CSharp-Syntax-AstNode- 'Bb.Decompilers.AstVisitorBase.VisitErrorNode(ICSharpCode.Decompiler.CSharp.Syntax.AstNode)')
+  - [VisitEventDeclaration(eventDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitEventDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-EventDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitEventDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.EventDeclaration)')
+  - [VisitExpressionStatement(expressionStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitExpressionStatement-ICSharpCode-Decompiler-CSharp-Syntax-ExpressionStatement- 'Bb.Decompilers.AstVisitorBase.VisitExpressionStatement(ICSharpCode.Decompiler.CSharp.Syntax.ExpressionStatement)')
+  - [VisitExternAliasDeclaration(externAliasDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitExternAliasDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-ExternAliasDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitExternAliasDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.ExternAliasDeclaration)')
+  - [VisitFieldDeclaration(fieldDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitFieldDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-FieldDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitFieldDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.FieldDeclaration)')
+  - [VisitFixedFieldDeclaration(fixedFieldDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitFixedFieldDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-FixedFieldDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitFixedFieldDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.FixedFieldDeclaration)')
+  - [VisitFixedStatement(fixedStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitFixedStatement-ICSharpCode-Decompiler-CSharp-Syntax-FixedStatement- 'Bb.Decompilers.AstVisitorBase.VisitFixedStatement(ICSharpCode.Decompiler.CSharp.Syntax.FixedStatement)')
+  - [VisitFixedVariableInitializer(fixedVariableInitializer)](#M-Bb-Decompilers-AstVisitorBase-VisitFixedVariableInitializer-ICSharpCode-Decompiler-CSharp-Syntax-FixedVariableInitializer- 'Bb.Decompilers.AstVisitorBase.VisitFixedVariableInitializer(ICSharpCode.Decompiler.CSharp.Syntax.FixedVariableInitializer)')
+  - [VisitForStatement(forStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitForStatement-ICSharpCode-Decompiler-CSharp-Syntax-ForStatement- 'Bb.Decompilers.AstVisitorBase.VisitForStatement(ICSharpCode.Decompiler.CSharp.Syntax.ForStatement)')
+  - [VisitForeachStatement(foreachStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitForeachStatement-ICSharpCode-Decompiler-CSharp-Syntax-ForeachStatement- 'Bb.Decompilers.AstVisitorBase.VisitForeachStatement(ICSharpCode.Decompiler.CSharp.Syntax.ForeachStatement)')
+  - [VisitFunctionPointerType(functionPointerType)](#M-Bb-Decompilers-AstVisitorBase-VisitFunctionPointerType-ICSharpCode-Decompiler-CSharp-Syntax-FunctionPointerType- 'Bb.Decompilers.AstVisitorBase.VisitFunctionPointerType(ICSharpCode.Decompiler.CSharp.Syntax.FunctionPointerType)')
+  - [VisitGotoCaseStatement(gotoCaseStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitGotoCaseStatement-ICSharpCode-Decompiler-CSharp-Syntax-GotoCaseStatement- 'Bb.Decompilers.AstVisitorBase.VisitGotoCaseStatement(ICSharpCode.Decompiler.CSharp.Syntax.GotoCaseStatement)')
+  - [VisitGotoDefaultStatement(gotoDefaultStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitGotoDefaultStatement-ICSharpCode-Decompiler-CSharp-Syntax-GotoDefaultStatement- 'Bb.Decompilers.AstVisitorBase.VisitGotoDefaultStatement(ICSharpCode.Decompiler.CSharp.Syntax.GotoDefaultStatement)')
+  - [VisitGotoStatement(gotoStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitGotoStatement-ICSharpCode-Decompiler-CSharp-Syntax-GotoStatement- 'Bb.Decompilers.AstVisitorBase.VisitGotoStatement(ICSharpCode.Decompiler.CSharp.Syntax.GotoStatement)')
+  - [VisitIdentifier(identifier)](#M-Bb-Decompilers-AstVisitorBase-VisitIdentifier-ICSharpCode-Decompiler-CSharp-Syntax-Identifier- 'Bb.Decompilers.AstVisitorBase.VisitIdentifier(ICSharpCode.Decompiler.CSharp.Syntax.Identifier)')
+  - [VisitIdentifierExpression(identifierExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitIdentifierExpression-ICSharpCode-Decompiler-CSharp-Syntax-IdentifierExpression- 'Bb.Decompilers.AstVisitorBase.VisitIdentifierExpression(ICSharpCode.Decompiler.CSharp.Syntax.IdentifierExpression)')
+  - [VisitIfElseStatement(ifElseStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitIfElseStatement-ICSharpCode-Decompiler-CSharp-Syntax-IfElseStatement- 'Bb.Decompilers.AstVisitorBase.VisitIfElseStatement(ICSharpCode.Decompiler.CSharp.Syntax.IfElseStatement)')
+  - [VisitIndexerDeclaration(indexerDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitIndexerDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-IndexerDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitIndexerDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.IndexerDeclaration)')
+  - [VisitIndexerExpression(indexerExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitIndexerExpression-ICSharpCode-Decompiler-CSharp-Syntax-IndexerExpression- 'Bb.Decompilers.AstVisitorBase.VisitIndexerExpression(ICSharpCode.Decompiler.CSharp.Syntax.IndexerExpression)')
+  - [VisitInterpolatedStringExpression(interpolatedStringExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitInterpolatedStringExpression-ICSharpCode-Decompiler-CSharp-Syntax-InterpolatedStringExpression- 'Bb.Decompilers.AstVisitorBase.VisitInterpolatedStringExpression(ICSharpCode.Decompiler.CSharp.Syntax.InterpolatedStringExpression)')
+  - [VisitInterpolatedStringText(interpolatedStringText)](#M-Bb-Decompilers-AstVisitorBase-VisitInterpolatedStringText-ICSharpCode-Decompiler-CSharp-Syntax-InterpolatedStringText- 'Bb.Decompilers.AstVisitorBase.VisitInterpolatedStringText(ICSharpCode.Decompiler.CSharp.Syntax.InterpolatedStringText)')
+  - [VisitInterpolation(interpolation)](#M-Bb-Decompilers-AstVisitorBase-VisitInterpolation-ICSharpCode-Decompiler-CSharp-Syntax-Interpolation- 'Bb.Decompilers.AstVisitorBase.VisitInterpolation(ICSharpCode.Decompiler.CSharp.Syntax.Interpolation)')
+  - [VisitInvocationExpression(invocationExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitInvocationExpression-ICSharpCode-Decompiler-CSharp-Syntax-InvocationExpression- 'Bb.Decompilers.AstVisitorBase.VisitInvocationExpression(ICSharpCode.Decompiler.CSharp.Syntax.InvocationExpression)')
+  - [VisitIsExpression(isExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitIsExpression-ICSharpCode-Decompiler-CSharp-Syntax-IsExpression- 'Bb.Decompilers.AstVisitorBase.VisitIsExpression(ICSharpCode.Decompiler.CSharp.Syntax.IsExpression)')
+  - [VisitLabelStatement(labelStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitLabelStatement-ICSharpCode-Decompiler-CSharp-Syntax-LabelStatement- 'Bb.Decompilers.AstVisitorBase.VisitLabelStatement(ICSharpCode.Decompiler.CSharp.Syntax.LabelStatement)')
+  - [VisitLambdaExpression(lambdaExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitLambdaExpression-ICSharpCode-Decompiler-CSharp-Syntax-LambdaExpression- 'Bb.Decompilers.AstVisitorBase.VisitLambdaExpression(ICSharpCode.Decompiler.CSharp.Syntax.LambdaExpression)')
+  - [VisitLocalFunctionDeclarationStatement(localFunctionDeclarationStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitLocalFunctionDeclarationStatement-ICSharpCode-Decompiler-CSharp-Syntax-LocalFunctionDeclarationStatement- 'Bb.Decompilers.AstVisitorBase.VisitLocalFunctionDeclarationStatement(ICSharpCode.Decompiler.CSharp.Syntax.LocalFunctionDeclarationStatement)')
+  - [VisitLockStatement(lockStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitLockStatement-ICSharpCode-Decompiler-CSharp-Syntax-LockStatement- 'Bb.Decompilers.AstVisitorBase.VisitLockStatement(ICSharpCode.Decompiler.CSharp.Syntax.LockStatement)')
+  - [VisitMemberReferenceExpression(memberReferenceExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitMemberReferenceExpression-ICSharpCode-Decompiler-CSharp-Syntax-MemberReferenceExpression- 'Bb.Decompilers.AstVisitorBase.VisitMemberReferenceExpression(ICSharpCode.Decompiler.CSharp.Syntax.MemberReferenceExpression)')
+  - [VisitMemberType(memberType)](#M-Bb-Decompilers-AstVisitorBase-VisitMemberType-ICSharpCode-Decompiler-CSharp-Syntax-MemberType- 'Bb.Decompilers.AstVisitorBase.VisitMemberType(ICSharpCode.Decompiler.CSharp.Syntax.MemberType)')
+  - [VisitMethodDeclaration(methodDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitMethodDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-MethodDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitMethodDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.MethodDeclaration)')
+  - [VisitNamedArgumentExpression(namedArgumentExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitNamedArgumentExpression-ICSharpCode-Decompiler-CSharp-Syntax-NamedArgumentExpression- 'Bb.Decompilers.AstVisitorBase.VisitNamedArgumentExpression(ICSharpCode.Decompiler.CSharp.Syntax.NamedArgumentExpression)')
+  - [VisitNamedExpression(namedExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitNamedExpression-ICSharpCode-Decompiler-CSharp-Syntax-NamedExpression- 'Bb.Decompilers.AstVisitorBase.VisitNamedExpression(ICSharpCode.Decompiler.CSharp.Syntax.NamedExpression)')
+  - [VisitNamespaceDeclaration(namespaceDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitNamespaceDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-NamespaceDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitNamespaceDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.NamespaceDeclaration)')
+  - [VisitNullNode(nullNode)](#M-Bb-Decompilers-AstVisitorBase-VisitNullNode-ICSharpCode-Decompiler-CSharp-Syntax-AstNode- 'Bb.Decompilers.AstVisitorBase.VisitNullNode(ICSharpCode.Decompiler.CSharp.Syntax.AstNode)')
+  - [VisitNullReferenceExpression(nullReferenceExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitNullReferenceExpression-ICSharpCode-Decompiler-CSharp-Syntax-NullReferenceExpression- 'Bb.Decompilers.AstVisitorBase.VisitNullReferenceExpression(ICSharpCode.Decompiler.CSharp.Syntax.NullReferenceExpression)')
+  - [VisitObjectCreateExpression(objectCreateExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitObjectCreateExpression-ICSharpCode-Decompiler-CSharp-Syntax-ObjectCreateExpression- 'Bb.Decompilers.AstVisitorBase.VisitObjectCreateExpression(ICSharpCode.Decompiler.CSharp.Syntax.ObjectCreateExpression)')
+  - [VisitOperatorDeclaration(operatorDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitOperatorDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-OperatorDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitOperatorDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.OperatorDeclaration)')
+  - [VisitOutVarDeclarationExpression(outVarDeclarationExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitOutVarDeclarationExpression-ICSharpCode-Decompiler-CSharp-Syntax-OutVarDeclarationExpression- 'Bb.Decompilers.AstVisitorBase.VisitOutVarDeclarationExpression(ICSharpCode.Decompiler.CSharp.Syntax.OutVarDeclarationExpression)')
+  - [VisitParameterDeclaration(parameterDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitParameterDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-ParameterDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitParameterDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.ParameterDeclaration)')
+  - [VisitParenthesizedExpression(parenthesizedExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitParenthesizedExpression-ICSharpCode-Decompiler-CSharp-Syntax-ParenthesizedExpression- 'Bb.Decompilers.AstVisitorBase.VisitParenthesizedExpression(ICSharpCode.Decompiler.CSharp.Syntax.ParenthesizedExpression)')
+  - [VisitParenthesizedVariableDesignation(parenthesizedVariableDesignation)](#M-Bb-Decompilers-AstVisitorBase-VisitParenthesizedVariableDesignation-ICSharpCode-Decompiler-CSharp-Syntax-ParenthesizedVariableDesignation- 'Bb.Decompilers.AstVisitorBase.VisitParenthesizedVariableDesignation(ICSharpCode.Decompiler.CSharp.Syntax.ParenthesizedVariableDesignation)')
+  - [VisitPatternPlaceholder(placeholder,pattern)](#M-Bb-Decompilers-AstVisitorBase-VisitPatternPlaceholder-ICSharpCode-Decompiler-CSharp-Syntax-AstNode,ICSharpCode-Decompiler-CSharp-Syntax-PatternMatching-Pattern- 'Bb.Decompilers.AstVisitorBase.VisitPatternPlaceholder(ICSharpCode.Decompiler.CSharp.Syntax.AstNode,ICSharpCode.Decompiler.CSharp.Syntax.PatternMatching.Pattern)')
+  - [VisitPointerReferenceExpression(pointerReferenceExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitPointerReferenceExpression-ICSharpCode-Decompiler-CSharp-Syntax-PointerReferenceExpression- 'Bb.Decompilers.AstVisitorBase.VisitPointerReferenceExpression(ICSharpCode.Decompiler.CSharp.Syntax.PointerReferenceExpression)')
+  - [VisitPreProcessorDirective(preProcessorDirective)](#M-Bb-Decompilers-AstVisitorBase-VisitPreProcessorDirective-ICSharpCode-Decompiler-CSharp-Syntax-PreProcessorDirective- 'Bb.Decompilers.AstVisitorBase.VisitPreProcessorDirective(ICSharpCode.Decompiler.CSharp.Syntax.PreProcessorDirective)')
+  - [VisitPrimitiveExpression(primitiveExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitPrimitiveExpression-ICSharpCode-Decompiler-CSharp-Syntax-PrimitiveExpression- 'Bb.Decompilers.AstVisitorBase.VisitPrimitiveExpression(ICSharpCode.Decompiler.CSharp.Syntax.PrimitiveExpression)')
+  - [VisitPrimitiveType(primitiveType)](#M-Bb-Decompilers-AstVisitorBase-VisitPrimitiveType-ICSharpCode-Decompiler-CSharp-Syntax-PrimitiveType- 'Bb.Decompilers.AstVisitorBase.VisitPrimitiveType(ICSharpCode.Decompiler.CSharp.Syntax.PrimitiveType)')
+  - [VisitPropertyDeclaration(propertyDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitPropertyDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-PropertyDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitPropertyDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.PropertyDeclaration)')
+  - [VisitQueryContinuationClause(queryContinuationClause)](#M-Bb-Decompilers-AstVisitorBase-VisitQueryContinuationClause-ICSharpCode-Decompiler-CSharp-Syntax-QueryContinuationClause- 'Bb.Decompilers.AstVisitorBase.VisitQueryContinuationClause(ICSharpCode.Decompiler.CSharp.Syntax.QueryContinuationClause)')
+  - [VisitQueryExpression(queryExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitQueryExpression-ICSharpCode-Decompiler-CSharp-Syntax-QueryExpression- 'Bb.Decompilers.AstVisitorBase.VisitQueryExpression(ICSharpCode.Decompiler.CSharp.Syntax.QueryExpression)')
+  - [VisitQueryFromClause(queryFromClause)](#M-Bb-Decompilers-AstVisitorBase-VisitQueryFromClause-ICSharpCode-Decompiler-CSharp-Syntax-QueryFromClause- 'Bb.Decompilers.AstVisitorBase.VisitQueryFromClause(ICSharpCode.Decompiler.CSharp.Syntax.QueryFromClause)')
+  - [VisitQueryGroupClause(queryGroupClause)](#M-Bb-Decompilers-AstVisitorBase-VisitQueryGroupClause-ICSharpCode-Decompiler-CSharp-Syntax-QueryGroupClause- 'Bb.Decompilers.AstVisitorBase.VisitQueryGroupClause(ICSharpCode.Decompiler.CSharp.Syntax.QueryGroupClause)')
+  - [VisitQueryJoinClause(queryJoinClause)](#M-Bb-Decompilers-AstVisitorBase-VisitQueryJoinClause-ICSharpCode-Decompiler-CSharp-Syntax-QueryJoinClause- 'Bb.Decompilers.AstVisitorBase.VisitQueryJoinClause(ICSharpCode.Decompiler.CSharp.Syntax.QueryJoinClause)')
+  - [VisitQueryLetClause(queryLetClause)](#M-Bb-Decompilers-AstVisitorBase-VisitQueryLetClause-ICSharpCode-Decompiler-CSharp-Syntax-QueryLetClause- 'Bb.Decompilers.AstVisitorBase.VisitQueryLetClause(ICSharpCode.Decompiler.CSharp.Syntax.QueryLetClause)')
+  - [VisitQueryOrderClause(queryOrderClause)](#M-Bb-Decompilers-AstVisitorBase-VisitQueryOrderClause-ICSharpCode-Decompiler-CSharp-Syntax-QueryOrderClause- 'Bb.Decompilers.AstVisitorBase.VisitQueryOrderClause(ICSharpCode.Decompiler.CSharp.Syntax.QueryOrderClause)')
+  - [VisitQueryOrdering(queryOrdering)](#M-Bb-Decompilers-AstVisitorBase-VisitQueryOrdering-ICSharpCode-Decompiler-CSharp-Syntax-QueryOrdering- 'Bb.Decompilers.AstVisitorBase.VisitQueryOrdering(ICSharpCode.Decompiler.CSharp.Syntax.QueryOrdering)')
+  - [VisitQuerySelectClause(querySelectClause)](#M-Bb-Decompilers-AstVisitorBase-VisitQuerySelectClause-ICSharpCode-Decompiler-CSharp-Syntax-QuerySelectClause- 'Bb.Decompilers.AstVisitorBase.VisitQuerySelectClause(ICSharpCode.Decompiler.CSharp.Syntax.QuerySelectClause)')
+  - [VisitQueryWhereClause(queryWhereClause)](#M-Bb-Decompilers-AstVisitorBase-VisitQueryWhereClause-ICSharpCode-Decompiler-CSharp-Syntax-QueryWhereClause- 'Bb.Decompilers.AstVisitorBase.VisitQueryWhereClause(ICSharpCode.Decompiler.CSharp.Syntax.QueryWhereClause)')
+  - [VisitReturnStatement(returnStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitReturnStatement-ICSharpCode-Decompiler-CSharp-Syntax-ReturnStatement- 'Bb.Decompilers.AstVisitorBase.VisitReturnStatement(ICSharpCode.Decompiler.CSharp.Syntax.ReturnStatement)')
+  - [VisitSimpleType(simpleType)](#M-Bb-Decompilers-AstVisitorBase-VisitSimpleType-ICSharpCode-Decompiler-CSharp-Syntax-SimpleType- 'Bb.Decompilers.AstVisitorBase.VisitSimpleType(ICSharpCode.Decompiler.CSharp.Syntax.SimpleType)')
+  - [VisitSingleVariableDesignation(singleVariableDesignation)](#M-Bb-Decompilers-AstVisitorBase-VisitSingleVariableDesignation-ICSharpCode-Decompiler-CSharp-Syntax-SingleVariableDesignation- 'Bb.Decompilers.AstVisitorBase.VisitSingleVariableDesignation(ICSharpCode.Decompiler.CSharp.Syntax.SingleVariableDesignation)')
+  - [VisitSizeOfExpression(sizeOfExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitSizeOfExpression-ICSharpCode-Decompiler-CSharp-Syntax-SizeOfExpression- 'Bb.Decompilers.AstVisitorBase.VisitSizeOfExpression(ICSharpCode.Decompiler.CSharp.Syntax.SizeOfExpression)')
+  - [VisitStackAllocExpression(stackAllocExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitStackAllocExpression-ICSharpCode-Decompiler-CSharp-Syntax-StackAllocExpression- 'Bb.Decompilers.AstVisitorBase.VisitStackAllocExpression(ICSharpCode.Decompiler.CSharp.Syntax.StackAllocExpression)')
+  - [VisitSwitchExpression(switchExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitSwitchExpression-ICSharpCode-Decompiler-CSharp-Syntax-SwitchExpression- 'Bb.Decompilers.AstVisitorBase.VisitSwitchExpression(ICSharpCode.Decompiler.CSharp.Syntax.SwitchExpression)')
+  - [VisitSwitchExpressionSection(switchExpressionSection)](#M-Bb-Decompilers-AstVisitorBase-VisitSwitchExpressionSection-ICSharpCode-Decompiler-CSharp-Syntax-SwitchExpressionSection- 'Bb.Decompilers.AstVisitorBase.VisitSwitchExpressionSection(ICSharpCode.Decompiler.CSharp.Syntax.SwitchExpressionSection)')
+  - [VisitSwitchSection(switchSection)](#M-Bb-Decompilers-AstVisitorBase-VisitSwitchSection-ICSharpCode-Decompiler-CSharp-Syntax-SwitchSection- 'Bb.Decompilers.AstVisitorBase.VisitSwitchSection(ICSharpCode.Decompiler.CSharp.Syntax.SwitchSection)')
+  - [VisitSwitchStatement(switchStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitSwitchStatement-ICSharpCode-Decompiler-CSharp-Syntax-SwitchStatement- 'Bb.Decompilers.AstVisitorBase.VisitSwitchStatement(ICSharpCode.Decompiler.CSharp.Syntax.SwitchStatement)')
+  - [VisitSyntaxTree(syntaxTree)](#M-Bb-Decompilers-AstVisitorBase-VisitSyntaxTree-ICSharpCode-Decompiler-CSharp-Syntax-SyntaxTree- 'Bb.Decompilers.AstVisitorBase.VisitSyntaxTree(ICSharpCode.Decompiler.CSharp.Syntax.SyntaxTree)')
+  - [VisitThisReferenceExpression(thisReferenceExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitThisReferenceExpression-ICSharpCode-Decompiler-CSharp-Syntax-ThisReferenceExpression- 'Bb.Decompilers.AstVisitorBase.VisitThisReferenceExpression(ICSharpCode.Decompiler.CSharp.Syntax.ThisReferenceExpression)')
+  - [VisitThrowExpression(throwExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitThrowExpression-ICSharpCode-Decompiler-CSharp-Syntax-ThrowExpression- 'Bb.Decompilers.AstVisitorBase.VisitThrowExpression(ICSharpCode.Decompiler.CSharp.Syntax.ThrowExpression)')
+  - [VisitThrowStatement(throwStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitThrowStatement-ICSharpCode-Decompiler-CSharp-Syntax-ThrowStatement- 'Bb.Decompilers.AstVisitorBase.VisitThrowStatement(ICSharpCode.Decompiler.CSharp.Syntax.ThrowStatement)')
+  - [VisitTryCatchStatement(tryCatchStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitTryCatchStatement-ICSharpCode-Decompiler-CSharp-Syntax-TryCatchStatement- 'Bb.Decompilers.AstVisitorBase.VisitTryCatchStatement(ICSharpCode.Decompiler.CSharp.Syntax.TryCatchStatement)')
+  - [VisitTupleExpression(tupleExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitTupleExpression-ICSharpCode-Decompiler-CSharp-Syntax-TupleExpression- 'Bb.Decompilers.AstVisitorBase.VisitTupleExpression(ICSharpCode.Decompiler.CSharp.Syntax.TupleExpression)')
+  - [VisitTupleType(tupleType)](#M-Bb-Decompilers-AstVisitorBase-VisitTupleType-ICSharpCode-Decompiler-CSharp-Syntax-TupleAstType- 'Bb.Decompilers.AstVisitorBase.VisitTupleType(ICSharpCode.Decompiler.CSharp.Syntax.TupleAstType)')
+  - [VisitTupleTypeElement(tupleTypeElement)](#M-Bb-Decompilers-AstVisitorBase-VisitTupleTypeElement-ICSharpCode-Decompiler-CSharp-Syntax-TupleTypeElement- 'Bb.Decompilers.AstVisitorBase.VisitTupleTypeElement(ICSharpCode.Decompiler.CSharp.Syntax.TupleTypeElement)')
+  - [VisitTypeDeclaration(typeDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitTypeDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-TypeDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitTypeDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.TypeDeclaration)')
+  - [VisitTypeOfExpression(typeOfExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitTypeOfExpression-ICSharpCode-Decompiler-CSharp-Syntax-TypeOfExpression- 'Bb.Decompilers.AstVisitorBase.VisitTypeOfExpression(ICSharpCode.Decompiler.CSharp.Syntax.TypeOfExpression)')
+  - [VisitTypeParameterDeclaration(typeParameterDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitTypeParameterDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-TypeParameterDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitTypeParameterDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.TypeParameterDeclaration)')
+  - [VisitTypeReferenceExpression(typeReferenceExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitTypeReferenceExpression-ICSharpCode-Decompiler-CSharp-Syntax-TypeReferenceExpression- 'Bb.Decompilers.AstVisitorBase.VisitTypeReferenceExpression(ICSharpCode.Decompiler.CSharp.Syntax.TypeReferenceExpression)')
+  - [VisitUnaryOperatorExpression(unaryOperatorExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitUnaryOperatorExpression-ICSharpCode-Decompiler-CSharp-Syntax-UnaryOperatorExpression- 'Bb.Decompilers.AstVisitorBase.VisitUnaryOperatorExpression(ICSharpCode.Decompiler.CSharp.Syntax.UnaryOperatorExpression)')
+  - [VisitUncheckedExpression(uncheckedExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitUncheckedExpression-ICSharpCode-Decompiler-CSharp-Syntax-UncheckedExpression- 'Bb.Decompilers.AstVisitorBase.VisitUncheckedExpression(ICSharpCode.Decompiler.CSharp.Syntax.UncheckedExpression)')
+  - [VisitUncheckedStatement(uncheckedStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitUncheckedStatement-ICSharpCode-Decompiler-CSharp-Syntax-UncheckedStatement- 'Bb.Decompilers.AstVisitorBase.VisitUncheckedStatement(ICSharpCode.Decompiler.CSharp.Syntax.UncheckedStatement)')
+  - [VisitUndocumentedExpression(undocumentedExpression)](#M-Bb-Decompilers-AstVisitorBase-VisitUndocumentedExpression-ICSharpCode-Decompiler-CSharp-Syntax-UndocumentedExpression- 'Bb.Decompilers.AstVisitorBase.VisitUndocumentedExpression(ICSharpCode.Decompiler.CSharp.Syntax.UndocumentedExpression)')
+  - [VisitUnsafeStatement(unsafeStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitUnsafeStatement-ICSharpCode-Decompiler-CSharp-Syntax-UnsafeStatement- 'Bb.Decompilers.AstVisitorBase.VisitUnsafeStatement(ICSharpCode.Decompiler.CSharp.Syntax.UnsafeStatement)')
+  - [VisitUsingAliasDeclaration(usingAliasDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitUsingAliasDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-UsingAliasDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitUsingAliasDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.UsingAliasDeclaration)')
+  - [VisitUsingDeclaration(usingDeclaration)](#M-Bb-Decompilers-AstVisitorBase-VisitUsingDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-UsingDeclaration- 'Bb.Decompilers.AstVisitorBase.VisitUsingDeclaration(ICSharpCode.Decompiler.CSharp.Syntax.UsingDeclaration)')
+  - [VisitUsingStatement(usingStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitUsingStatement-ICSharpCode-Decompiler-CSharp-Syntax-UsingStatement- 'Bb.Decompilers.AstVisitorBase.VisitUsingStatement(ICSharpCode.Decompiler.CSharp.Syntax.UsingStatement)')
+  - [VisitVariableDeclarationStatement(variableDeclarationStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitVariableDeclarationStatement-ICSharpCode-Decompiler-CSharp-Syntax-VariableDeclarationStatement- 'Bb.Decompilers.AstVisitorBase.VisitVariableDeclarationStatement(ICSharpCode.Decompiler.CSharp.Syntax.VariableDeclarationStatement)')
+  - [VisitVariableInitializer(variableInitializer)](#M-Bb-Decompilers-AstVisitorBase-VisitVariableInitializer-ICSharpCode-Decompiler-CSharp-Syntax-VariableInitializer- 'Bb.Decompilers.AstVisitorBase.VisitVariableInitializer(ICSharpCode.Decompiler.CSharp.Syntax.VariableInitializer)')
+  - [VisitWhileStatement(whileStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitWhileStatement-ICSharpCode-Decompiler-CSharp-Syntax-WhileStatement- 'Bb.Decompilers.AstVisitorBase.VisitWhileStatement(ICSharpCode.Decompiler.CSharp.Syntax.WhileStatement)')
+  - [VisitYieldBreakStatement(yieldBreakStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitYieldBreakStatement-ICSharpCode-Decompiler-CSharp-Syntax-YieldBreakStatement- 'Bb.Decompilers.AstVisitorBase.VisitYieldBreakStatement(ICSharpCode.Decompiler.CSharp.Syntax.YieldBreakStatement)')
+  - [VisitYieldReturnStatement(yieldReturnStatement)](#M-Bb-Decompilers-AstVisitorBase-VisitYieldReturnStatement-ICSharpCode-Decompiler-CSharp-Syntax-YieldReturnStatement- 'Bb.Decompilers.AstVisitorBase.VisitYieldReturnStatement(ICSharpCode.Decompiler.CSharp.Syntax.YieldReturnStatement)')
+  - [WriteAttributes(attributes)](#M-Bb-Decompilers-AstVisitorBase-WriteAttributes-System-Collections-Generic-IEnumerable{ICSharpCode-Decompiler-CSharp-Syntax-AttributeSection}- 'Bb.Decompilers.AstVisitorBase.WriteAttributes(System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.AttributeSection})')
+  - [WriteBlock(blockStatement)](#M-Bb-Decompilers-AstVisitorBase-WriteBlock-ICSharpCode-Decompiler-CSharp-Syntax-BlockStatement- 'Bb.Decompilers.AstVisitorBase.WriteBlock(ICSharpCode.Decompiler.CSharp.Syntax.BlockStatement)')
+  - [WriteCommaSeparatedList(list)](#M-Bb-Decompilers-AstVisitorBase-WriteCommaSeparatedList-System-Collections-Generic-IEnumerable{ICSharpCode-Decompiler-CSharp-Syntax-AstNode}- 'Bb.Decompilers.AstVisitorBase.WriteCommaSeparatedList(System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.AstNode})')
+  - [WriteEmbeddedStatement(embeddedStatement,nlp)](#M-Bb-Decompilers-AstVisitorBase-WriteEmbeddedStatement-ICSharpCode-Decompiler-CSharp-Syntax-Statement,ICSharpCode-Decompiler-CSharp-OutputVisitor-NewLinePlacement- 'Bb.Decompilers.AstVisitorBase.WriteEmbeddedStatement(ICSharpCode.Decompiler.CSharp.Syntax.Statement,ICSharpCode.Decompiler.CSharp.OutputVisitor.NewLinePlacement)')
+  - [WriteIdentifier(identifier)](#M-Bb-Decompilers-AstVisitorBase-WriteIdentifier-System-String- 'Bb.Decompilers.AstVisitorBase.WriteIdentifier(System.String)')
+  - [WriteMethodBody(body)](#M-Bb-Decompilers-AstVisitorBase-WriteMethodBody-ICSharpCode-Decompiler-CSharp-Syntax-BlockStatement- 'Bb.Decompilers.AstVisitorBase.WriteMethodBody(ICSharpCode.Decompiler.CSharp.Syntax.BlockStatement)')
+  - [WriteModifiers(modifierTokens)](#M-Bb-Decompilers-AstVisitorBase-WriteModifiers-System-Collections-Generic-IEnumerable{ICSharpCode-Decompiler-CSharp-Syntax-CSharpModifierToken}- 'Bb.Decompilers.AstVisitorBase.WriteModifiers(System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.CSharpModifierToken})')
+  - [WritePrivateImplementationType(privateImplementationType)](#M-Bb-Decompilers-AstVisitorBase-WritePrivateImplementationType-ICSharpCode-Decompiler-CSharp-Syntax-AstType- 'Bb.Decompilers.AstVisitorBase.WritePrivateImplementationType(ICSharpCode.Decompiler.CSharp.Syntax.AstType)')
+  - [WriteTypeArguments(typeArguments)](#M-Bb-Decompilers-AstVisitorBase-WriteTypeArguments-System-Collections-Generic-IEnumerable{ICSharpCode-Decompiler-CSharp-Syntax-AstType}- 'Bb.Decompilers.AstVisitorBase.WriteTypeArguments(System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.AstType})')
+  - [WriteTypeParameters(typeParameters)](#M-Bb-Decompilers-AstVisitorBase-WriteTypeParameters-System-Collections-Generic-IEnumerable{ICSharpCode-Decompiler-CSharp-Syntax-TypeParameterDeclaration}- 'Bb.Decompilers.AstVisitorBase.WriteTypeParameters(System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.TypeParameterDeclaration})')
 - [AsyncAwaitDecompiler](#T-ICSharpCode-Decompiler-IL-ControlFlow-AsyncAwaitDecompiler 'ICSharpCode.Decompiler.IL.ControlFlow.AsyncAwaitDecompiler')
   - [AnalyzeDisposeAsync()](#M-ICSharpCode-Decompiler-IL-ControlFlow-AsyncAwaitDecompiler-AnalyzeDisposeAsync 'ICSharpCode.Decompiler.IL.ControlFlow.AsyncAwaitDecompiler.AnalyzeDisposeAsync')
   - [AnalyzeMoveNext()](#M-ICSharpCode-Decompiler-IL-ControlFlow-AsyncAwaitDecompiler-AnalyzeMoveNext 'ICSharpCode.Decompiler.IL.ControlFlow.AsyncAwaitDecompiler.AnalyzeMoveNext')
@@ -629,6 +793,15 @@
   - [TryGetExit()](#M-ICSharpCode-Decompiler-IL-ControlFlow-ConditionDetection-TryGetExit-ICSharpCode-Decompiler-IL-ILInstruction,ICSharpCode-Decompiler-IL-ILInstruction@- 'ICSharpCode.Decompiler.IL.ControlFlow.ConditionDetection.TryGetExit(ICSharpCode.Decompiler.IL.ILInstruction,ICSharpCode.Decompiler.IL.ILInstruction@)')
   - [WillShortCircuit()](#M-ICSharpCode-Decompiler-IL-ControlFlow-ConditionDetection-WillShortCircuit-ICSharpCode-Decompiler-IL-Block,ICSharpCode-Decompiler-IL-IfInstruction,ICSharpCode-Decompiler-IL-ILInstruction- 'ICSharpCode.Decompiler.IL.ControlFlow.ConditionDetection.WillShortCircuit(ICSharpCode.Decompiler.IL.Block,ICSharpCode.Decompiler.IL.IfInstruction,ICSharpCode.Decompiler.IL.ILInstruction)')
 - [ConditionalExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-ConditionalExpression 'ICSharpCode.Decompiler.CSharp.Syntax.ConditionalExpression')
+- [ConfigurationFolder](#T-Bb-ConfigurationFolder 'Bb.ConfigurationFolder')
+  - [Instance](#P-Bb-ConfigurationFolder-Instance 'Bb.ConfigurationFolder.Instance')
+  - [AddDirectory(folder)](#M-Bb-ConfigurationFolder-AddDirectory-System-String- 'Bb.ConfigurationFolder.AddDirectory(System.String)')
+  - [AddDirectory(folder)](#M-Bb-ConfigurationFolder-AddDirectory-System-IO-DirectoryInfo- 'Bb.ConfigurationFolder.AddDirectory(System.IO.DirectoryInfo)')
+  - [AddDirectoryIfExists(folder)](#M-Bb-ConfigurationFolder-AddDirectoryIfExists-System-String- 'Bb.ConfigurationFolder.AddDirectoryIfExists(System.String)')
+  - [AddDirectoryIfExists(folder)](#M-Bb-ConfigurationFolder-AddDirectoryIfExists-System-IO-DirectoryInfo- 'Bb.ConfigurationFolder.AddDirectoryIfExists(System.IO.DirectoryInfo)')
+  - [GetPaths()](#M-Bb-ConfigurationFolder-GetPaths 'Bb.ConfigurationFolder.GetPaths')
+- [ConnexionReaderExtension](#T-Bb-ComponentModel-Converters-ConnexionReaderExtension 'Bb.ComponentModel.Converters.ConnexionReaderExtension')
+  - [GetKeyValues(payload)](#M-Bb-ComponentModel-Converters-ConnexionReaderExtension-GetKeyValues-System-String- 'Bb.ComponentModel.Converters.ConnexionReaderExtension.GetKeyValues(System.String)')
 - [ConstantResolveResult](#T-ICSharpCode-Decompiler-Semantics-ConstantResolveResult 'ICSharpCode.Decompiler.Semantics.ConstantResolveResult')
 - [Constraint](#T-ICSharpCode-Decompiler-CSharp-Syntax-Constraint 'ICSharpCode.Decompiler.CSharp.Syntax.Constraint')
 - [ContainerKind](#T-ICSharpCode-Decompiler-IL-ContainerKind 'ICSharpCode.Decompiler.IL.ContainerKind')
@@ -794,6 +967,8 @@
   - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Double- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.Double)')
   - [ToDateTimeOffset(value)](#M-Bb-Expressions-ConverterHelper-ToDateTimeOffset-System-Decimal- 'Bb.Expressions.ConverterHelper.ToDateTimeOffset(System.Decimal)')
   - [ToDecimal(value)](#M-Bb-Expressions-ConverterHelper-ToDecimal-System-Char- 'Bb.Expressions.ConverterHelper.ToDecimal(System.Char)')
+  - [ToDictionaryObject(self)](#M-Bb-Expressions-ConverterHelper-ToDictionaryObject-System-String- 'Bb.Expressions.ConverterHelper.ToDictionaryObject(System.String)')
+  - [ToDictionaryString(self)](#M-Bb-Expressions-ConverterHelper-ToDictionaryString-System-String- 'Bb.Expressions.ConverterHelper.ToDictionaryString(System.String)')
   - [ToDouble(value)](#M-Bb-Expressions-ConverterHelper-ToDouble-System-Char- 'Bb.Expressions.ConverterHelper.ToDouble(System.Char)')
   - [ToGuid(value)](#M-Bb-Expressions-ConverterHelper-ToGuid-System-Char[]- 'Bb.Expressions.ConverterHelper.ToGuid(System.Char[])')
   - [ToInt16(value)](#M-Bb-Expressions-ConverterHelper-ToInt16-System-Single- 'Bb.Expressions.ConverterHelper.ToInt16(System.Single)')
@@ -976,10 +1151,7 @@
   - [SplitBlocksAtWritesToPinnedLocals()](#M-ICSharpCode-Decompiler-IL-ControlFlow-DetectPinnedRegions-SplitBlocksAtWritesToPinnedLocals-ICSharpCode-Decompiler-IL-BlockContainer- 'ICSharpCode.Decompiler.IL.ControlFlow.DetectPinnedRegions.SplitBlocksAtWritesToPinnedLocals(ICSharpCode.Decompiler.IL.BlockContainer)')
   - [UseExistingVariableForPinnedRegion()](#M-ICSharpCode-Decompiler-IL-ControlFlow-DetectPinnedRegions-UseExistingVariableForPinnedRegion-ICSharpCode-Decompiler-IL-PinnedRegion- 'ICSharpCode.Decompiler.IL.ControlFlow.DetectPinnedRegions.UseExistingVariableForPinnedRegion(ICSharpCode.Decompiler.IL.PinnedRegion)')
 - [DiagnosticProviderExtensions](#T-Bb-Diagnostics-DiagnosticProviderExtensions 'Bb.Diagnostics.DiagnosticProviderExtensions')
-  - [GetActivityNames(name)](#M-Bb-Diagnostics-DiagnosticProviderExtensions-GetActivityNames-System-String- 'Bb.Diagnostics.DiagnosticProviderExtensions.GetActivityNames(System.String)')
-  - [GetMeterName(type)](#M-Bb-Diagnostics-DiagnosticProviderExtensions-GetMeterName-System-Type- 'Bb.Diagnostics.DiagnosticProviderExtensions.GetMeterName(System.Type)')
-  - [GetMeterNames(name)](#M-Bb-Diagnostics-DiagnosticProviderExtensions-GetMeterNames-System-String- 'Bb.Diagnostics.DiagnosticProviderExtensions.GetMeterNames(System.String)')
-  - [GetTypes(name,type)](#M-Bb-Diagnostics-DiagnosticProviderExtensions-GetTypes-System-String,System-Type- 'Bb.Diagnostics.DiagnosticProviderExtensions.GetTypes(System.String,System.Type)')
+  - [GetTagCollection(tags)](#M-Bb-Diagnostics-DiagnosticProviderExtensions-GetTagCollection-System-ValueTuple{System-String,System-String}[]- 'Bb.Diagnostics.DiagnosticProviderExtensions.GetTagCollection(System.ValueTuple{System.String,System.String}[])')
 - [DirectionExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-DirectionExpression 'ICSharpCode.Decompiler.CSharp.Syntax.DirectionExpression')
 - [DoWhileStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-DoWhileStatement 'ICSharpCode.Decompiler.CSharp.Syntax.DoWhileStatement')
 - [DocumentationReference](#T-ICSharpCode-Decompiler-CSharp-Syntax-DocumentationReference 'ICSharpCode.Decompiler.CSharp.Syntax.DocumentationReference')
@@ -1040,9 +1212,7 @@
 - [EscapeInvalidIdentifiers](#T-ICSharpCode-Decompiler-CSharp-Transforms-EscapeInvalidIdentifiers 'ICSharpCode.Decompiler.CSharp.Transforms.EscapeInvalidIdentifiers')
 - [ExposedAssemblyRepository](#T-Bb-ComponentModel-Loaders-ExposedAssemblyRepository 'Bb.ComponentModel.Loaders.ExposedAssemblyRepository')
 - [ExposedAssemblyRepositoryByFolder](#T-Bb-ComponentModel-Loaders-ExposedAssemblyRepositoryByFolder 'Bb.ComponentModel.Loaders.ExposedAssemblyRepositoryByFolder')
-  - [FileFilter](#P-Bb-ComponentModel-Loaders-ExposedAssemblyRepositoryByFolder-FileFilter 'Bb.ComponentModel.Loaders.ExposedAssemblyRepositoryByFolder.FileFilter')
   - [Path](#P-Bb-ComponentModel-Loaders-ExposedAssemblyRepositoryByFolder-Path 'Bb.ComponentModel.Loaders.ExposedAssemblyRepositoryByFolder.Path')
-  - [Recursively](#P-Bb-ComponentModel-Loaders-ExposedAssemblyRepositoryByFolder-Recursively 'Bb.ComponentModel.Loaders.ExposedAssemblyRepositoryByFolder.Recursively')
 - [ExposedAssemblyRepositoryByName](#T-Bb-ComponentModel-Loaders-ExposedAssemblyRepositoryByName 'Bb.ComponentModel.Loaders.ExposedAssemblyRepositoryByName')
   - [AssemblyName](#P-Bb-ComponentModel-Loaders-ExposedAssemblyRepositoryByName-AssemblyName 'Bb.ComponentModel.Loaders.ExposedAssemblyRepositoryByName.AssemblyName')
 - [ExposedTypes](#T-Bb-ComponentModel-ExposedTypes 'Bb.ComponentModel.ExposedTypes')
@@ -1724,23 +1894,38 @@
 - [Initializer](#T-Bb-ComponentModel-Loaders-Initializer 'Bb.ComponentModel.Loaders.Initializer')
   - [#ctor(args)](#M-Bb-ComponentModel-Loaders-Initializer-#ctor-System-String[]- 'Bb.ComponentModel.Loaders.Initializer.#ctor(System.String[])')
   - [Context](#P-Bb-ComponentModel-Loaders-Initializer-Context 'Bb.ComponentModel.Loaders.Initializer.Context')
-  - [Creator](#P-Bb-ComponentModel-Loaders-Initializer-Creator 'Bb.ComponentModel.Loaders.Initializer.Creator')
-  - [InjectRescue](#P-Bb-ComponentModel-Loaders-Initializer-InjectRescue 'Bb.ComponentModel.Loaders.Initializer.InjectRescue')
-  - [Last](#P-Bb-ComponentModel-Loaders-Initializer-Last 'Bb.ComponentModel.Loaders.Initializer.Last')
-  - [Add()](#M-Bb-ComponentModel-Loaders-Initializer-Add-Bb-ComponentModel-Factories-Factory- 'Bb.ComponentModel.Loaders.Initializer.Add(Bb.ComponentModel.Factories.Factory)')
-  - [AddInjectionAttribute(types)](#M-Bb-ComponentModel-Loaders-Initializer-AddInjectionAttribute-System-Type[]- 'Bb.ComponentModel.Loaders.Initializer.AddInjectionAttribute(System.Type[])')
-  - [Add\`\`1()](#M-Bb-ComponentModel-Loaders-Initializer-Add``1 'Bb.ComponentModel.Loaders.Initializer.Add``1')
-  - [Add\`\`1(type)](#M-Bb-ComponentModel-Loaders-Initializer-Add``1-System-Type- 'Bb.ComponentModel.Loaders.Initializer.Add``1(System.Type)')
-  - [CanExecuteModule(friendlyName)](#M-Bb-ComponentModel-Loaders-Initializer-CanExecuteModule-System-String- 'Bb.ComponentModel.Loaders.Initializer.CanExecuteModule(System.String)')
+  - [GetFolderKeys](#P-Bb-ComponentModel-Loaders-Initializer-GetFolderKeys 'Bb.ComponentModel.Loaders.Initializer.GetFolderKeys')
+  - [GetKeys](#P-Bb-ComponentModel-Loaders-Initializer-GetKeys 'Bb.ComponentModel.Loaders.Initializer.GetKeys')
+  - [AddFolder(folderKey,folder)](#M-Bb-ComponentModel-Loaders-Initializer-AddFolder-System-String,System-String- 'Bb.ComponentModel.Loaders.Initializer.AddFolder(System.String,System.String)')
+  - [AddOrReplace(key,value)](#M-Bb-ComponentModel-Loaders-Initializer-AddOrReplace-System-String,System-Object- 'Bb.ComponentModel.Loaders.Initializer.AddOrReplace(System.String,System.Object)')
+  - [ContainsFolder(folderKey,folder)](#M-Bb-ComponentModel-Loaders-Initializer-ContainsFolder-System-String,System-String- 'Bb.ComponentModel.Loaders.Initializer.ContainsFolder(System.String,System.String)')
+  - [ContainsFolder(folder)](#M-Bb-ComponentModel-Loaders-Initializer-ContainsFolder-System-String- 'Bb.ComponentModel.Loaders.Initializer.ContainsFolder(System.String)')
+  - [ContainsKey(key)](#M-Bb-ComponentModel-Loaders-Initializer-ContainsKey-System-String- 'Bb.ComponentModel.Loaders.Initializer.ContainsKey(System.String)')
+  - [DelFolder(folderKey,folder)](#M-Bb-ComponentModel-Loaders-Initializer-DelFolder-System-String,System-String- 'Bb.ComponentModel.Loaders.Initializer.DelFolder(System.String,System.String)')
+  - [DelFolder(folder)](#M-Bb-ComponentModel-Loaders-Initializer-DelFolder-System-String- 'Bb.ComponentModel.Loaders.Initializer.DelFolder(System.String)')
   - [GetService(serviceType)](#M-Bb-ComponentModel-Loaders-Initializer-GetService-System-Type- 'Bb.ComponentModel.Loaders.Initializer.GetService(System.Type)')
   - [Initialize(args)](#M-Bb-ComponentModel-Loaders-Initializer-Initialize-System-String[]- 'Bb.ComponentModel.Loaders.Initializer.Initialize(System.String[])')
-  - [Initialize(args,init)](#M-Bb-ComponentModel-Loaders-Initializer-Initialize-System-Action{Bb-ComponentModel-Loaders-Initializer},System-String[]- 'Bb.ComponentModel.Loaders.Initializer.Initialize(System.Action{Bb.ComponentModel.Loaders.Initializer},System.String[])')
-  - [Map(instance)](#M-Bb-ComponentModel-Loaders-Initializer-Map-Bb-ComponentModel-IInjectBuilder{Bb-ComponentModel-Loaders-Initializer}- 'Bb.ComponentModel.Loaders.Initializer.Map(Bb.ComponentModel.IInjectBuilder{Bb.ComponentModel.Loaders.Initializer})')
+  - [Initialize(init,args)](#M-Bb-ComponentModel-Loaders-Initializer-Initialize-System-Action{Bb-ComponentModel-Loaders-Initializer},System-String[]- 'Bb.ComponentModel.Loaders.Initializer.Initialize(System.Action{Bb.ComponentModel.Loaders.Initializer},System.String[])')
+  - [Initialize(args,init,initializer,onInitialization)](#M-Bb-ComponentModel-Loaders-Initializer-Initialize-System-Action{Bb-ComponentModel-Loaders-Initializer},System-Action{Bb-ComponentModel-Loaders-InjectionLoader{Bb-ComponentModel-Loaders-Initializer}},System-Action{Bb-ComponentModel-IInjectBuilder{Bb-ComponentModel-Loaders-Initializer}},System-String[]- 'Bb.ComponentModel.Loaders.Initializer.Initialize(System.Action{Bb.ComponentModel.Loaders.Initializer},System.Action{Bb.ComponentModel.Loaders.InjectionLoader{Bb.ComponentModel.Loaders.Initializer}},System.Action{Bb.ComponentModel.IInjectBuilder{Bb.ComponentModel.Loaders.Initializer}},System.String[])')
+  - [RemoveKey(key)](#M-Bb-ComponentModel-Loaders-Initializer-RemoveKey-System-String- 'Bb.ComponentModel.Loaders.Initializer.RemoveKey(System.String)')
+  - [TryGetFolders(key,value)](#M-Bb-ComponentModel-Loaders-Initializer-TryGetFolders-System-String,System-Collections-Generic-IEnumerable{System-String}@- 'Bb.ComponentModel.Loaders.Initializer.TryGetFolders(System.String,System.Collections.Generic.IEnumerable{System.String}@)')
+  - [TryGetValue(key,value)](#M-Bb-ComponentModel-Loaders-Initializer-TryGetValue-System-String,System-Object@- 'Bb.ComponentModel.Loaders.Initializer.TryGetValue(System.String,System.Object@)')
+  - [WithService(service)](#M-Bb-ComponentModel-Loaders-Initializer-WithService-System-IServiceProvider- 'Bb.ComponentModel.Loaders.Initializer.WithService(System.IServiceProvider)')
+- [InjectValueAttributeExtensions](#T-Bb-Injections-InjectValueAttributeExtensions 'Bb.Injections.InjectValueAttributeExtensions')
+  - [GetKeys\`\`1(type)](#M-Bb-Injections-InjectValueAttributeExtensions-GetKeys``1-System-Type- 'Bb.Injections.InjectValueAttributeExtensions.GetKeys``1(System.Type)')
+  - [InjectValue\`\`1(self,valueResolver)](#M-Bb-Injections-InjectValueAttributeExtensions-InjectValue``1-``0,System-Func{System-String,System-String}- 'Bb.Injections.InjectValueAttributeExtensions.InjectValue``1(``0,System.Func{System.String,System.String})')
+- [InjectionLoader](#T-Bb-ComponentModel-Loaders-InjectionLoader 'Bb.ComponentModel.Loaders.InjectionLoader')
+  - [#ctor(context,serviceProvider)](#M-Bb-ComponentModel-Loaders-InjectionLoader-#ctor-System-String,System-IServiceProvider- 'Bb.ComponentModel.Loaders.InjectionLoader.#ctor(System.String,System.IServiceProvider)')
+  - [Context](#P-Bb-ComponentModel-Loaders-InjectionLoader-Context 'Bb.ComponentModel.Loaders.InjectionLoader.Context')
+  - [Executed](#P-Bb-ComponentModel-Loaders-InjectionLoader-Executed 'Bb.ComponentModel.Loaders.InjectionLoader.Executed')
+  - [InjectValue](#P-Bb-ComponentModel-Loaders-InjectionLoader-InjectValue 'Bb.ComponentModel.Loaders.InjectionLoader.InjectValue')
+  - [ServiceProvider](#P-Bb-ComponentModel-Loaders-InjectionLoader-ServiceProvider 'Bb.ComponentModel.Loaders.InjectionLoader.ServiceProvider')
+  - [Types](#P-Bb-ComponentModel-Loaders-InjectionLoader-Types 'Bb.ComponentModel.Loaders.InjectionLoader.Types')
+  - [AddInjectionAttribute(types)](#M-Bb-ComponentModel-Loaders-InjectionLoader-AddInjectionAttribute-System-Type[]- 'Bb.ComponentModel.Loaders.InjectionLoader.AddInjectionAttribute(System.Type[])')
+  - [CanExecuteModule(friendlyName)](#M-Bb-ComponentModel-Loaders-InjectionLoader-CanExecuteModule-System-String- 'Bb.ComponentModel.Loaders.InjectionLoader.CanExecuteModule(System.String)')
 - [InjectionLoader\`1](#T-Bb-ComponentModel-Loaders-InjectionLoader`1 'Bb.ComponentModel.Loaders.InjectionLoader`1')
-  - [#ctor()](#M-Bb-ComponentModel-Loaders-InjectionLoader`1-#ctor-System-String,System-IServiceProvider- 'Bb.ComponentModel.Loaders.InjectionLoader`1.#ctor(System.String,System.IServiceProvider)')
-  - [Executed](#P-Bb-ComponentModel-Loaders-InjectionLoader`1-Executed 'Bb.ComponentModel.Loaders.InjectionLoader`1.Executed')
+  - [#ctor(context,serviceProvider)](#M-Bb-ComponentModel-Loaders-InjectionLoader`1-#ctor-System-String,System-IServiceProvider,System-Action{Bb-ComponentModel-Loaders-InjectionLoader{`0}}- 'Bb.ComponentModel.Loaders.InjectionLoader`1.#ctor(System.String,System.IServiceProvider,System.Action{Bb.ComponentModel.Loaders.InjectionLoader{`0}})')
   - [Instances](#P-Bb-ComponentModel-Loaders-InjectionLoader`1-Instances 'Bb.ComponentModel.Loaders.InjectionLoader`1.Instances')
-  - [Types](#P-Bb-ComponentModel-Loaders-InjectionLoader`1-Types 'Bb.ComponentModel.Loaders.InjectionLoader`1.Types')
 - [InlineReturnTransform](#T-ICSharpCode-Decompiler-IL-Transforms-InlineReturnTransform 'ICSharpCode.Decompiler.IL.Transforms.InlineReturnTransform')
   - [CanModifyInstructions()](#M-ICSharpCode-Decompiler-IL-Transforms-InlineReturnTransform-CanModifyInstructions-ICSharpCode-Decompiler-IL-ILVariable,ICSharpCode-Decompiler-IL-Block,System-Collections-Generic-List{System-ValueTuple{ICSharpCode-Decompiler-IL-BlockContainer,ICSharpCode-Decompiler-IL-Block,ICSharpCode-Decompiler-IL-Branch}}@- 'ICSharpCode.Decompiler.IL.Transforms.InlineReturnTransform.CanModifyInstructions(ICSharpCode.Decompiler.IL.ILVariable,ICSharpCode.Decompiler.IL.Block,System.Collections.Generic.List{System.ValueTuple{ICSharpCode.Decompiler.IL.BlockContainer,ICSharpCode.Decompiler.IL.Block,ICSharpCode.Decompiler.IL.Branch}}@)')
 - [InsertParenthesesVisitor](#T-ICSharpCode-Decompiler-CSharp-OutputVisitor-InsertParenthesesVisitor 'ICSharpCode.Decompiler.CSharp.OutputVisitor.InsertParenthesesVisitor')
@@ -1776,6 +1961,25 @@
   - [MayUnwrapNull](#F-ICSharpCode-Decompiler-IL-InstructionFlags-MayUnwrapNull 'ICSharpCode.Decompiler.IL.InstructionFlags.MayUnwrapNull')
   - [MayWriteLocals](#F-ICSharpCode-Decompiler-IL-InstructionFlags-MayWriteLocals 'ICSharpCode.Decompiler.IL.InstructionFlags.MayWriteLocals')
   - [SideEffect](#F-ICSharpCode-Decompiler-IL-InstructionFlags-SideEffect 'ICSharpCode.Decompiler.IL.InstructionFlags.SideEffect')
+- [InterceptorAstVisitorExtension](#T-Bb-Decompilers-InterceptorAstVisitorExtension 'Bb.Decompilers.InterceptorAstVisitorExtension')
+  - [AsIdentifier(self)](#M-Bb-Decompilers-InterceptorAstVisitorExtension-AsIdentifier-ICSharpCode-Decompiler-CSharp-Syntax-Expression- 'Bb.Decompilers.InterceptorAstVisitorExtension.AsIdentifier(ICSharpCode.Decompiler.CSharp.Syntax.Expression)')
+  - [Match(self,type)](#M-Bb-Decompilers-InterceptorAstVisitorExtension-Match-ICSharpCode-Decompiler-CSharp-Syntax-ObjectCreateExpression,System-Type- 'Bb.Decompilers.InterceptorAstVisitorExtension.Match(ICSharpCode.Decompiler.CSharp.Syntax.ObjectCreateExpression,System.Type)')
+  - [Match(self,type)](#M-Bb-Decompilers-InterceptorAstVisitorExtension-Match-ICSharpCode-Decompiler-TypeSystem-ITypeDefinition,System-Type- 'Bb.Decompilers.InterceptorAstVisitorExtension.Match(ICSharpCode.Decompiler.TypeSystem.ITypeDefinition,System.Type)')
+  - [Match(self,method)](#M-Bb-Decompilers-InterceptorAstVisitorExtension-Match-ICSharpCode-Decompiler-TypeSystem-IMethod,System-Reflection-MethodBase- 'Bb.Decompilers.InterceptorAstVisitorExtension.Match(ICSharpCode.Decompiler.TypeSystem.IMethod,System.Reflection.MethodBase)')
+  - [Match(self,type)](#M-Bb-Decompilers-InterceptorAstVisitorExtension-Match-ICSharpCode-Decompiler-TypeSystem-IType,System-Type- 'Bb.Decompilers.InterceptorAstVisitorExtension.Match(ICSharpCode.Decompiler.TypeSystem.IType,System.Type)')
+  - [OnAccessor(self,action)](#M-Bb-Decompilers-InterceptorAstVisitorExtension-OnAccessor-Bb-Decompilers-InterceptorAstVisitor,System-Action{ICSharpCode-Decompiler-CSharp-Syntax-Accessor}- 'Bb.Decompilers.InterceptorAstVisitorExtension.OnAccessor(Bb.Decompilers.InterceptorAstVisitor,System.Action{ICSharpCode.Decompiler.CSharp.Syntax.Accessor})')
+  - [OnAnonymousMethodExpression(self,action)](#M-Bb-Decompilers-InterceptorAstVisitorExtension-OnAnonymousMethodExpression-Bb-Decompilers-InterceptorAstVisitor,System-Action{ICSharpCode-Decompiler-CSharp-Syntax-AnonymousMethodExpression}- 'Bb.Decompilers.InterceptorAstVisitorExtension.OnAnonymousMethodExpression(Bb.Decompilers.InterceptorAstVisitor,System.Action{ICSharpCode.Decompiler.CSharp.Syntax.AnonymousMethodExpression})')
+  - [OnAnonymousTypeCreateExpression(self,action)](#M-Bb-Decompilers-InterceptorAstVisitorExtension-OnAnonymousTypeCreateExpression-Bb-Decompilers-InterceptorAstVisitor,System-Action{ICSharpCode-Decompiler-CSharp-Syntax-AnonymousTypeCreateExpression}- 'Bb.Decompilers.InterceptorAstVisitorExtension.OnAnonymousTypeCreateExpression(Bb.Decompilers.InterceptorAstVisitor,System.Action{ICSharpCode.Decompiler.CSharp.Syntax.AnonymousTypeCreateExpression})')
+  - [OnArrayCreateExpression(self,action)](#M-Bb-Decompilers-InterceptorAstVisitorExtension-OnArrayCreateExpression-Bb-Decompilers-InterceptorAstVisitor,System-Action{ICSharpCode-Decompiler-CSharp-Syntax-ArrayCreateExpression}- 'Bb.Decompilers.InterceptorAstVisitorExtension.OnArrayCreateExpression(Bb.Decompilers.InterceptorAstVisitor,System.Action{ICSharpCode.Decompiler.CSharp.Syntax.ArrayCreateExpression})')
+  - [OnArrayInitializerExpression(self,action)](#M-Bb-Decompilers-InterceptorAstVisitorExtension-OnArrayInitializerExpression-Bb-Decompilers-InterceptorAstVisitor,System-Action{ICSharpCode-Decompiler-CSharp-Syntax-ArrayInitializerExpression}- 'Bb.Decompilers.InterceptorAstVisitorExtension.OnArrayInitializerExpression(Bb.Decompilers.InterceptorAstVisitor,System.Action{ICSharpCode.Decompiler.CSharp.Syntax.ArrayInitializerExpression})')
+  - [Reference(self,type)](#M-Bb-Decompilers-InterceptorAstVisitorExtension-Reference-ICSharpCode-Decompiler-Metadata-PEFile,System-Type- 'Bb.Decompilers.InterceptorAstVisitorExtension.Reference(ICSharpCode.Decompiler.Metadata.PEFile,System.Type)')
+  - [ResolveSemantic(self)](#M-Bb-Decompilers-InterceptorAstVisitorExtension-ResolveSemantic-ICSharpCode-Decompiler-CSharp-Syntax-IAnnotatable- 'Bb.Decompilers.InterceptorAstVisitorExtension.ResolveSemantic(ICSharpCode.Decompiler.CSharp.Syntax.IAnnotatable)')
+  - [ResolveSemantic\`\`1(self)](#M-Bb-Decompilers-InterceptorAstVisitorExtension-ResolveSemantic``1-ICSharpCode-Decompiler-CSharp-Syntax-IAnnotatable- 'Bb.Decompilers.InterceptorAstVisitorExtension.ResolveSemantic``1(ICSharpCode.Decompiler.CSharp.Syntax.IAnnotatable)')
+  - [Search(self,action)](#M-Bb-Decompilers-InterceptorAstVisitorExtension-Search-ICSharpCode-Decompiler-CSharp-Syntax-SyntaxTree,System-Action{Bb-Decompilers-InterceptorAstVisitor}- 'Bb.Decompilers.InterceptorAstVisitorExtension.Search(ICSharpCode.Decompiler.CSharp.Syntax.SyntaxTree,System.Action{Bb.Decompilers.InterceptorAstVisitor})')
+- [InternetConnectivityChecker](#T-Bb-InternetConnectivityChecker 'Bb.InternetConnectivityChecker')
+  - [IsConnectedToInternet()](#M-Bb-InternetConnectivityChecker-IsConnectedToInternet 'Bb.InternetConnectivityChecker.IsConnectedToInternet')
+  - [IsNetworkInterfaceConnected()](#M-Bb-InternetConnectivityChecker-IsNetworkInterfaceConnected 'Bb.InternetConnectivityChecker.IsNetworkInterfaceConnected')
+  - [SetMock(method)](#M-Bb-InternetConnectivityChecker-SetMock-System-Func{System-Threading-Tasks-Task{System-Boolean}}- 'Bb.InternetConnectivityChecker.SetMock(System.Func{System.Threading.Tasks.Task{System.Boolean}})')
 - [InterningProvider](#T-ICSharpCode-Decompiler-TypeSystem-InterningProvider 'ICSharpCode.Decompiler.TypeSystem.InterningProvider')
   - [Intern()](#M-ICSharpCode-Decompiler-TypeSystem-InterningProvider-Intern-ICSharpCode-Decompiler-TypeSystem-ISupportsInterning- 'ICSharpCode.Decompiler.TypeSystem.InterningProvider.Intern(ICSharpCode.Decompiler.TypeSystem.ISupportsInterning)')
   - [Intern()](#M-ICSharpCode-Decompiler-TypeSystem-InterningProvider-Intern-System-String- 'ICSharpCode.Decompiler.TypeSystem.InterningProvider.Intern(System.String)')
@@ -2025,11 +2229,16 @@
   - [RestoreSavePoint()](#M-ICSharpCode-Decompiler-IL-Patterns-ListMatch-RestoreSavePoint-ICSharpCode-Decompiler-IL-Patterns-Match@- 'ICSharpCode.Decompiler.IL.Patterns.ListMatch.RestoreSavePoint(ICSharpCode.Decompiler.IL.Patterns.Match@)')
 - [LiteralFormat](#T-ICSharpCode-Decompiler-CSharp-Syntax-LiteralFormat 'ICSharpCode.Decompiler.CSharp.Syntax.LiteralFormat')
 - [LoaderInjectionExtensions](#T-Bb-ComponentModel-Loaders-LoaderInjectionExtensions 'Bb.ComponentModel.Loaders.LoaderInjectionExtensions')
+  - [Configure\`\`1(self,serviceProvider,context,initializer,onInitializationAction)](#M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-Configure``1-``0,System-IServiceProvider,System-String,System-Action{Bb-ComponentModel-Loaders-InjectionLoader{``0}},System-Action{Bb-ComponentModel-IInjectBuilder{``0}}- 'Bb.ComponentModel.Loaders.LoaderInjectionExtensions.Configure``1(``0,System.IServiceProvider,System.String,System.Action{Bb.ComponentModel.Loaders.InjectionLoader{``0}},System.Action{Bb.ComponentModel.IInjectBuilder{``0}})')
   - [Execute\`\`1(self,builder)](#M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-Execute``1-Bb-ComponentModel-Loaders-InjectionLoader{``0},``0- 'Bb.ComponentModel.Loaders.LoaderInjectionExtensions.Execute``1(Bb.ComponentModel.Loaders.InjectionLoader{``0},``0)')
-  - [GetInitializedService(serviceProvider,context,initializer)](#M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-GetInitializedService-System-IServiceProvider,System-Type,System-String,System-Action{Bb-ComponentModel-IInjectBuilder}- 'Bb.ComponentModel.Loaders.LoaderInjectionExtensions.GetInitializedService(System.IServiceProvider,System.Type,System.String,System.Action{Bb.ComponentModel.IInjectBuilder})')
-  - [GetInitializedService\`\`1(serviceProvider,context,initializer)](#M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-GetInitializedService``1-System-IServiceProvider,System-String,System-Action{Bb-ComponentModel-IInjectBuilder{``0}}- 'Bb.ComponentModel.Loaders.LoaderInjectionExtensions.GetInitializedService``1(System.IServiceProvider,System.String,System.Action{Bb.ComponentModel.IInjectBuilder{``0}})')
-  - [Initialize\`\`1(self,serviceProvider,context,action)](#M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-Initialize``1-``0,System-IServiceProvider,System-String,System-Action{Bb-ComponentModel-IInjectBuilder{``0}}- 'Bb.ComponentModel.Loaders.LoaderInjectionExtensions.Initialize``1(``0,System.IServiceProvider,System.String,System.Action{Bb.ComponentModel.IInjectBuilder{``0}})')
+  - [GetConfiguredService\`\`1(serviceProvider,context,initializer,action)](#M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-GetConfiguredService``1-System-IServiceProvider,System-String,System-Action{Bb-ComponentModel-Loaders-InjectionLoader{``0}},System-Action{Bb-ComponentModel-IInjectBuilder{``0}}- 'Bb.ComponentModel.Loaders.LoaderInjectionExtensions.GetConfiguredService``1(System.IServiceProvider,System.String,System.Action{Bb.ComponentModel.Loaders.InjectionLoader{``0}},System.Action{Bb.ComponentModel.IInjectBuilder{``0}})')
   - [LoadModules\`\`1(self)](#M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-LoadModules``1-Bb-ComponentModel-Loaders-InjectionLoader{``0},System-Action{Bb-ComponentModel-IInjectBuilder{``0}}- 'Bb.ComponentModel.Loaders.LoaderInjectionExtensions.LoadModules``1(Bb.ComponentModel.Loaders.InjectionLoader{``0},System.Action{Bb.ComponentModel.IInjectBuilder{``0}})')
+  - [Map\`\`1(instance)](#M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-Map``1-Bb-ComponentModel-IInjectBuilder{``0},System-Func{System-String,System-Object},System-Func{System-ComponentModel-PropertyDescriptor,System-String,Bb-ComponentModel-IInjectBuilder{``0},System-Object},Bb-ComponentModel-Loaders-CommandLineParser- 'Bb.ComponentModel.Loaders.LoaderInjectionExtensions.Map``1(Bb.ComponentModel.IInjectBuilder{``0},System.Func{System.String,System.Object},System.Func{System.ComponentModel.PropertyDescriptor,System.String,Bb.ComponentModel.IInjectBuilder{``0},System.Object},Bb.ComponentModel.Loaders.CommandLineParser)')
+  - [WithArguments\`\`1(self,args)](#M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-WithArguments``1-Bb-ComponentModel-Loaders-InjectionLoader{``0},System-String[]- 'Bb.ComponentModel.Loaders.LoaderInjectionExtensions.WithArguments``1(Bb.ComponentModel.Loaders.InjectionLoader{``0},System.String[])')
+  - [WithInjectRescue\`\`1(self,injectRescue)](#M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-WithInjectRescue``1-Bb-ComponentModel-Loaders-InjectionLoader{``0},System-Func{System-ComponentModel-PropertyDescriptor,System-String,Bb-ComponentModel-IInjectBuilder{``0},System-Object}- 'Bb.ComponentModel.Loaders.LoaderInjectionExtensions.WithInjectRescue``1(Bb.ComponentModel.Loaders.InjectionLoader{``0},System.Func{System.ComponentModel.PropertyDescriptor,System.String,Bb.ComponentModel.IInjectBuilder{``0},System.Object})')
+  - [WithInjectValue\`\`1(self,injectValue)](#M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-WithInjectValue``1-Bb-ComponentModel-Loaders-InjectionLoader{``0},System-Func{System-String,System-Object}- 'Bb.ComponentModel.Loaders.LoaderInjectionExtensions.WithInjectValue``1(Bb.ComponentModel.Loaders.InjectionLoader{``0},System.Func{System.String,System.Object})')
+  - [WithServices\`\`1(self,serviceProvider)](#M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-WithServices``1-Bb-ComponentModel-Loaders-InjectionLoader{``0},System-IServiceProvider- 'Bb.ComponentModel.Loaders.LoaderInjectionExtensions.WithServices``1(Bb.ComponentModel.Loaders.InjectionLoader{``0},System.IServiceProvider)')
+  - [WithServices\`\`1(self,serviceProvider,initializer)](#M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-WithServices``1-Bb-ComponentModel-Loaders-InjectionLoader{``0},System-IServiceProvider,System-Action{Bb-ComponentModel-Factories-LocalServiceProvider}- 'Bb.ComponentModel.Loaders.LoaderInjectionExtensions.WithServices``1(Bb.ComponentModel.Loaders.InjectionLoader{``0},System.IServiceProvider,System.Action{Bb.ComponentModel.Factories.LocalServiceProvider})')
 - [LocAlloc](#T-ICSharpCode-Decompiler-IL-LocAlloc 'ICSharpCode.Decompiler.IL.LocAlloc')
 - [LocAllocSpan](#T-ICSharpCode-Decompiler-IL-LocAllocSpan 'ICSharpCode.Decompiler.IL.LocAllocSpan')
   - [Type](#P-ICSharpCode-Decompiler-IL-LocAllocSpan-Type 'ICSharpCode.Decompiler.IL.LocAllocSpan.Type')
@@ -2044,6 +2253,10 @@
 - [LocalServiceProvider](#T-Bb-ComponentModel-Factories-LocalServiceProvider 'Bb.ComponentModel.Factories.LocalServiceProvider')
   - [Add\`\`1()](#M-Bb-ComponentModel-Factories-LocalServiceProvider-Add``1 'Bb.ComponentModel.Factories.LocalServiceProvider.Add``1')
   - [GetService(serviceType)](#M-Bb-ComponentModel-Factories-LocalServiceProvider-GetService-System-Type- 'Bb.ComponentModel.Factories.LocalServiceProvider.GetService(System.Type)')
+- [LockExtensions](#T-Bb-LockExtensions 'Bb.LockExtensions')
+  - [LockForRead(locker,finallyBlock)](#M-Bb-LockExtensions-LockForRead-System-Threading-ReaderWriterLockSlim,System-Action- 'Bb.LockExtensions.LockForRead(System.Threading.ReaderWriterLockSlim,System.Action)')
+  - [LockForUpgradeableRead(locker,finallyBlock)](#M-Bb-LockExtensions-LockForUpgradeableRead-System-Threading-ReaderWriterLockSlim,System-Action- 'Bb.LockExtensions.LockForUpgradeableRead(System.Threading.ReaderWriterLockSlim,System.Action)')
+  - [LockForWrite(locker,finallyBlock)](#M-Bb-LockExtensions-LockForWrite-System-Threading-ReaderWriterLockSlim,System-Action- 'Bb.LockExtensions.LockForWrite(System.Threading.ReaderWriterLockSlim,System.Action)')
 - [LockInstruction](#T-ICSharpCode-Decompiler-IL-LockInstruction 'ICSharpCode.Decompiler.IL.LockInstruction')
 - [LockStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-LockStatement 'ICSharpCode.Decompiler.CSharp.Syntax.LockStatement')
 - [LockTransform](#T-ICSharpCode-Decompiler-IL-Transforms-LockTransform 'ICSharpCode.Decompiler.IL.Transforms.LockTransform')
@@ -2195,10 +2408,13 @@
 - [MethodSemanticsLookup](#T-ICSharpCode-Decompiler-Metadata-MethodSemanticsLookup 'ICSharpCode.Decompiler.Metadata.MethodSemanticsLookup')
 - [MethodTypeConverter](#T-Bb-Converters-MethodTypeConverter 'Bb.Converters.MethodTypeConverter')
   - [#ctor(type)](#M-Bb-Converters-MethodTypeConverter-#ctor-System-Type- 'Bb.Converters.MethodTypeConverter.#ctor(System.Type)')
+  - [Item](#P-Bb-Converters-MethodTypeConverter-Item-System-Type- 'Bb.Converters.MethodTypeConverter.Item(System.Type)')
   - [SourceType](#P-Bb-Converters-MethodTypeConverter-SourceType 'Bb.Converters.MethodTypeConverter.SourceType')
+  - [Add(newMethod)](#M-Bb-Converters-MethodTypeConverter-Add-Bb-Converters-MethodConverter- 'Bb.Converters.MethodTypeConverter.Add(Bb.Converters.MethodConverter)')
   - [AddFunction(targetType,func)](#M-Bb-Converters-MethodTypeConverter-AddFunction-System-Type,System-Func{System-Object,Bb-Converters-ConverterContext,System-Object}- 'Bb.Converters.MethodTypeConverter.AddFunction(System.Type,System.Func{System.Object,Bb.Converters.ConverterContext,System.Object})')
   - [Functions()](#M-Bb-Converters-MethodTypeConverter-Functions 'Bb.Converters.MethodTypeConverter.Functions')
   - [TryGetFunction(targetType,result)](#M-Bb-Converters-MethodTypeConverter-TryGetFunction-System-Type,System-Func{System-Object,Bb-Converters-ConverterContext,System-Object}@- 'Bb.Converters.MethodTypeConverter.TryGetFunction(System.Type,System.Func{System.Object,Bb.Converters.ConverterContext,System.Object}@)')
+  - [TryGetValue(key,value)](#M-Bb-Converters-MethodTypeConverter-TryGetValue-System-Type,System-Collections-Generic-List{Bb-Converters-MethodConverter}@- 'Bb.Converters.MethodTypeConverter.TryGetValue(System.Type,System.Collections.Generic.List{Bb.Converters.MethodConverter}@)')
 - [MinimalCorlib](#T-ICSharpCode-Decompiler-TypeSystem-Implementation-MinimalCorlib 'ICSharpCode.Decompiler.TypeSystem.Implementation.MinimalCorlib')
   - [Instance](#F-ICSharpCode-Decompiler-TypeSystem-Implementation-MinimalCorlib-Instance 'ICSharpCode.Decompiler.TypeSystem.Implementation.MinimalCorlib.Instance')
 - [Mode](#T-ICSharpCode-Decompiler-IL-Transforms-NullPropagationTransform-Mode 'ICSharpCode.Decompiler.IL.Transforms.NullPropagationTransform.Mode')
@@ -2328,14 +2544,18 @@
   - [ClearSetInjectionAttribute()](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-ClearSetInjectionAttribute 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.ClearSetInjectionAttribute')
   - [GetActivatorByArguments\`\`1(types)](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetActivatorByArguments``1-System-Type[]- 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetActivatorByArguments``1(System.Type[])')
   - [GetActivatorByTypeAndArguments\`\`1(type,types)](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetActivatorByTypeAndArguments``1-System-Type,System-Type[]- 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetActivatorByTypeAndArguments``1(System.Type,System.Type[])')
-  - [GetActivator\`\`1(type,types)](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetActivator``1 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetActivator``1')
-  - [GetActivator\`\`1(type,types)](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetActivator``1-System-Type- 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetActivator``1(System.Type)')
-  - [GetActivator\`\`1(ctor)](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetActivator``1-System-Reflection-ConstructorInfo,Bb-ComponentModel-Factories-MethodDescription- 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetActivator``1(System.Reflection.ConstructorInfo,Bb.ComponentModel.Factories.MethodDescription)')
+  - [GetActivator\`\`1()](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetActivator``1 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetActivator``1')
+  - [GetActivator\`\`1(type)](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetActivator``1-System-Type- 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetActivator``1(System.Type)')
+  - [GetActivator\`\`1(methodBase,description)](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetActivator``1-System-Reflection-ConstructorInfo,Bb-ComponentModel-Factories-MethodDescription- 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetActivator``1(System.Reflection.ConstructorInfo,Bb.ComponentModel.Factories.MethodDescription)')
   - [GetActivator\`\`1(ctor)](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetActivator``1-System-Reflection-MethodBase- 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetActivator``1(System.Reflection.MethodBase)')
-  - [GetCallMethod\`\`1(ctor)](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetCallMethod``1-System-Reflection-MethodBase,Bb-ComponentModel-Factories-MethodDescription- 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetCallMethod``1(System.Reflection.MethodBase,Bb.ComponentModel.Factories.MethodDescription)')
-  - [SetInjectionAttribute()](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-SetInjectionAttribute-System-Type- 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.SetInjectionAttribute(System.Type)')
+  - [GetCallMethod\`\`1(methodBase,description)](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetCallMethod``1-System-Reflection-MethodBase,Bb-ComponentModel-Factories-MethodDescription- 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetCallMethod``1(System.Reflection.MethodBase,Bb.ComponentModel.Factories.MethodDescription)')
+  - [SetInjectionAttribute(type)](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-SetInjectionAttribute-System-Type- 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.SetInjectionAttribute(System.Type)')
   - [SetInjectionAttribute\`\`1()](#M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-SetInjectionAttribute``1 'Bb.ComponentModel.Factories.ObjectCreatorByIoc.SetInjectionAttribute``1')
 - [ObjectCreator\`1](#T-Bb-ComponentModel-Factories-ObjectCreator`1 'Bb.ComponentModel.Factories.ObjectCreator`1')
+- [ObjectMapperExtension](#T-Bb-ComponentModel-Factories-ObjectMapperExtension 'Bb.ComponentModel.Factories.ObjectMapperExtension')
+  - [GetPropertiesToMap(source)](#M-Bb-ComponentModel-Factories-ObjectMapperExtension-GetPropertiesToMap-System-Object- 'Bb.ComponentModel.Factories.ObjectMapperExtension.GetPropertiesToMap(System.Object)')
+  - [MapInjectProperties\`\`1(source,serviceProvider,lastChanceFunction)](#M-Bb-ComponentModel-Factories-ObjectMapperExtension-MapInjectProperties``1-``0,System-IServiceProvider,System-Func{``0,System-ComponentModel-PropertyDescriptor,System-Object}- 'Bb.ComponentModel.Factories.ObjectMapperExtension.MapInjectProperties``1(``0,System.IServiceProvider,System.Func{``0,System.ComponentModel.PropertyDescriptor,System.Object})')
+  - [MapProperty\`\`1(source,serviceProvider,lastChanceFunction)](#M-Bb-ComponentModel-Factories-ObjectMapperExtension-MapProperty``1-``0,System-IServiceProvider,System-ComponentModel-PropertyDescriptor,System-Func{``0,System-ComponentModel-PropertyDescriptor,System-Object}- 'Bb.ComponentModel.Factories.ObjectMapperExtension.MapProperty``1(``0,System.IServiceProvider,System.ComponentModel.PropertyDescriptor,System.Func{``0,System.ComponentModel.PropertyDescriptor,System.Object})')
 - [OpCode](#T-ICSharpCode-Decompiler-IL-OpCode 'ICSharpCode.Decompiler.IL.OpCode')
   - [AddressOf](#F-ICSharpCode-Decompiler-IL-OpCode-AddressOf 'ICSharpCode.Decompiler.IL.OpCode.AddressOf')
   - [AnyNode](#F-ICSharpCode-Decompiler-IL-OpCode-AnyNode 'ICSharpCode.Decompiler.IL.OpCode.AnyNode')
@@ -2966,7 +3186,7 @@
   - [AddAssemblyname(assemblyName)](#M-Bb-ComponentModel-TypeDiscovery-AddAssemblyname-System-Reflection-AssemblyName,System-Boolean- 'Bb.ComponentModel.TypeDiscovery.AddAssemblyname(System.Reflection.AssemblyName,System.Boolean)')
   - [AddAssemblyname(assemblyName)](#M-Bb-ComponentModel-TypeDiscovery-AddAssemblyname-System-String,System-Boolean- 'Bb.ComponentModel.TypeDiscovery.AddAssemblyname(System.String,System.Boolean)')
   - [AddDirectories(configuration)](#M-Bb-ComponentModel-TypeDiscovery-AddDirectories-System-IO-DirectoryInfo[]- 'Bb.ComponentModel.TypeDiscovery.AddDirectories(System.IO.DirectoryInfo[])')
-  - [Collect(assemblies)](#M-Bb-ComponentModel-TypeDiscovery-Collect-System-Func{System-Type,System-Boolean},System-Reflection-Assembly[]- 'Bb.ComponentModel.TypeDiscovery.Collect(System.Func{System.Type,System.Boolean},System.Reflection.Assembly[])')
+  - [Collect(typeFilter,assemblies)](#M-Bb-ComponentModel-TypeDiscovery-Collect-System-Func{System-Type,System-Boolean},System-Reflection-Assembly[]- 'Bb.ComponentModel.TypeDiscovery.Collect(System.Func{System.Type,System.Boolean},System.Reflection.Assembly[])')
   - [CreateFromWithTypes\`\`1(type,types)](#M-Bb-ComponentModel-TypeDiscovery-CreateFromWithTypes``1-System-Type,System-Type[]- 'Bb.ComponentModel.TypeDiscovery.CreateFromWithTypes``1(System.Type,System.Type[])')
   - [CreateFrom\`\`1(type,args)](#M-Bb-ComponentModel-TypeDiscovery-CreateFrom``1-System-Type,System-Object[]- 'Bb.ComponentModel.TypeDiscovery.CreateFrom``1(System.Type,System.Object[])')
   - [CreateWithTypes\`\`1(args)](#M-Bb-ComponentModel-TypeDiscovery-CreateWithTypes``1-System-Type[]- 'Bb.ComponentModel.TypeDiscovery.CreateWithTypes``1(System.Type[])')
@@ -2974,7 +3194,8 @@
   - [EnsureAllAssembliesAreLoaded(acceptAllVersion)](#M-Bb-ComponentModel-TypeDiscovery-EnsureAllAssembliesAreLoaded-System-Boolean- 'Bb.ComponentModel.TypeDiscovery.EnsureAllAssembliesAreLoaded(System.Boolean)')
   - [GetAllAssemblies()](#M-Bb-ComponentModel-TypeDiscovery-GetAllAssemblies 'Bb.ComponentModel.TypeDiscovery.GetAllAssemblies')
   - [GetAssemblies(namespaces)](#M-Bb-ComponentModel-TypeDiscovery-GetAssemblies-System-Collections-Generic-IEnumerable{System-String}- 'Bb.ComponentModel.TypeDiscovery.GetAssemblies(System.Collections.Generic.IEnumerable{System.String})')
-  - [GetAssembly(name,AcceptAllVersion)](#M-Bb-ComponentModel-TypeDiscovery-GetAssembly-System-Reflection-AssemblyName,System-Boolean- 'Bb.ComponentModel.TypeDiscovery.GetAssembly(System.Reflection.AssemblyName,System.Boolean)')
+  - [GetAssembly(name,acceptAllVersion)](#M-Bb-ComponentModel-TypeDiscovery-GetAssembly-System-String,System-Boolean- 'Bb.ComponentModel.TypeDiscovery.GetAssembly(System.String,System.Boolean)')
+  - [GetAssembly(name,acceptAllVersion)](#M-Bb-ComponentModel-TypeDiscovery-GetAssembly-System-Reflection-AssemblyName,System-Boolean- 'Bb.ComponentModel.TypeDiscovery.GetAssembly(System.Reflection.AssemblyName,System.Boolean)')
   - [GetDirectoryPathFromAssemblies()](#M-Bb-ComponentModel-TypeDiscovery-GetDirectoryPathFromAssemblies 'Bb.ComponentModel.TypeDiscovery.GetDirectoryPathFromAssemblies')
   - [GetExposedTypes(context)](#M-Bb-ComponentModel-TypeDiscovery-GetExposedTypes-System-String- 'Bb.ComponentModel.TypeDiscovery.GetExposedTypes(System.String)')
   - [GetExposedTypes(context,typeExposedFilter)](#M-Bb-ComponentModel-TypeDiscovery-GetExposedTypes-System-String,System-Func{System-Type,System-Boolean}- 'Bb.ComponentModel.TypeDiscovery.GetExposedTypes(System.String,System.Func{System.Type,System.Boolean})')
@@ -2985,7 +3206,7 @@
   - [GetStaticTypes(typeFilter)](#M-Bb-ComponentModel-TypeDiscovery-GetStaticTypes-System-Func{System-Type,System-Boolean}- 'Bb.ComponentModel.TypeDiscovery.GetStaticTypes(System.Func{System.Type,System.Boolean})')
   - [GetTypes(typeFilter)](#M-Bb-ComponentModel-TypeDiscovery-GetTypes-System-Func{System-Type,System-Boolean}- 'Bb.ComponentModel.TypeDiscovery.GetTypes(System.Func{System.Type,System.Boolean})')
   - [GetTypes(assemblyFilter,typeFilter)](#M-Bb-ComponentModel-TypeDiscovery-GetTypes-System-Func{System-Reflection-Assembly,System-Boolean},System-Func{System-Type,System-Boolean}- 'Bb.ComponentModel.TypeDiscovery.GetTypes(System.Func{System.Reflection.Assembly,System.Boolean},System.Func{System.Type,System.Boolean})')
-  - [GetTypes(ass)](#M-Bb-ComponentModel-TypeDiscovery-GetTypes-System-Reflection-Assembly,System-Func{System-Type,System-Boolean}- 'Bb.ComponentModel.TypeDiscovery.GetTypes(System.Reflection.Assembly,System.Func{System.Type,System.Boolean})')
+  - [GetTypes(ass,typeFilter)](#M-Bb-ComponentModel-TypeDiscovery-GetTypes-System-Reflection-Assembly,System-Func{System-Type,System-Boolean}- 'Bb.ComponentModel.TypeDiscovery.GetTypes(System.Reflection.Assembly,System.Func{System.Type,System.Boolean})')
   - [GetTypesAssignableFrom(typeFilter)](#M-Bb-ComponentModel-TypeDiscovery-GetTypesAssignableFrom-System-Type- 'Bb.ComponentModel.TypeDiscovery.GetTypesAssignableFrom(System.Type)')
   - [GetTypesWithAttributes(typeFilter)](#M-Bb-ComponentModel-TypeDiscovery-GetTypesWithAttributes-System-Type,System-Type- 'Bb.ComponentModel.TypeDiscovery.GetTypesWithAttributes(System.Type,System.Type)')
   - [GetTypesWithAttributes(attributeTypeFilter)](#M-Bb-ComponentModel-TypeDiscovery-GetTypesWithAttributes-System-Type- 'Bb.ComponentModel.TypeDiscovery.GetTypesWithAttributes(System.Type)')
@@ -3054,11 +3275,6 @@
   - [Unknown](#F-ICSharpCode-Decompiler-TypeSystem-TypeKind-Unknown 'ICSharpCode.Decompiler.TypeSystem.TypeKind.Unknown')
   - [Void](#F-ICSharpCode-Decompiler-TypeSystem-TypeKind-Void 'ICSharpCode.Decompiler.TypeSystem.TypeKind.Void')
 - [TypeMatched](#T-Bb-ComponentModel-TypeMatched 'Bb.ComponentModel.TypeMatched')
-  - [Assembly](#P-Bb-ComponentModel-TypeMatched-Assembly 'Bb.ComponentModel.TypeMatched.Assembly')
-  - [AssemblyIsLoaded](#P-Bb-ComponentModel-TypeMatched-AssemblyIsLoaded 'Bb.ComponentModel.TypeMatched.AssemblyIsLoaded')
-  - [AssemblyLocation](#P-Bb-ComponentModel-TypeMatched-AssemblyLocation 'Bb.ComponentModel.TypeMatched.AssemblyLocation')
-  - [AssemblyName](#P-Bb-ComponentModel-TypeMatched-AssemblyName 'Bb.ComponentModel.TypeMatched.AssemblyName')
-  - [AssemblyVersion](#P-Bb-ComponentModel-TypeMatched-AssemblyVersion 'Bb.ComponentModel.TypeMatched.AssemblyVersion')
   - [DeclaringTypeFullName](#P-Bb-ComponentModel-TypeMatched-DeclaringTypeFullName 'Bb.ComponentModel.TypeMatched.DeclaringTypeFullName')
   - [FullName](#P-Bb-ComponentModel-TypeMatched-FullName 'Bb.ComponentModel.TypeMatched.FullName')
   - [GenericParameters](#P-Bb-ComponentModel-TypeMatched-GenericParameters 'Bb.ComponentModel.TypeMatched.GenericParameters')
@@ -4330,6 +4546,17 @@ Validates the specified dob.
 | member | [System.Reflection.MemberInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.MemberInfo 'System.Reflection.MemberInfo') | The member. |
 | attributes | [System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.ComponentModel.DataAnnotations.ValidationAttribute}') | The attributes. |
 
+<a name='T-Bb-Diagnostics-ActivitySourceInstance'></a>
+## ActivitySourceInstance `type`
+
+##### Namespace
+
+Bb.Diagnostics
+
+##### Summary
+
+Temporary structure to store the activity source.
+
 <a name='T-ICSharpCode-Decompiler-CSharp-Transforms-AddCheckedBlocks'></a>
 ## AddCheckedBlocks `type`
 
@@ -4358,6 +4585,32 @@ Adds XML documentation for member definitions.
 ##### Namespace
 
 Bb.ComponentModel
+
+<a name='M-Bb-ComponentModel-AddonsResolver-#ctor-System-String[]-'></a>
+### #ctor(paths) `constructor`
+
+##### Summary
+
+Initialize a new instance of [AddonsResolver](#T-Bb-ComponentModel-AddonsResolver 'Bb.ComponentModel.AddonsResolver')
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| paths | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') | path to add for analyses |
+
+<a name='M-Bb-ComponentModel-AddonsResolver-#ctor-Bb-ComponentModel-AssemblyDirectoryResolver-'></a>
+### #ctor(paths) `constructor`
+
+##### Summary
+
+Create a new instance of [AddonsResolver](#T-Bb-ComponentModel-AddonsResolver 'Bb.ComponentModel.AddonsResolver')
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| paths | [Bb.ComponentModel.AssemblyDirectoryResolver](#T-Bb-ComponentModel-AssemblyDirectoryResolver 'Bb.ComponentModel.AssemblyDirectoryResolver') | path to add for analyses |
 
 <a name='P-Bb-ComponentModel-AddonsResolver-ExcludeAbstracts'></a>
 ### ExcludeAbstracts `property`
@@ -4394,12 +4647,36 @@ Filter on [FileInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF
 
 Define a filter for assemblies to use in the register
 
+<a name='P-Bb-ComponentModel-AddonsResolver-New'></a>
+### New `property`
+
+##### Summary
+
+Helper for creating a new instance of [AddonsResolver](#T-Bb-ComponentModel-AddonsResolver 'Bb.ComponentModel.AddonsResolver')
+
 <a name='P-Bb-ComponentModel-AddonsResolver-TypeFilter'></a>
 ### TypeFilter `property`
 
 ##### Summary
 
 filter on the finals types selected
+
+<a name='M-Bb-ComponentModel-AddonsResolver-AddAssemblyName-System-String-'></a>
+### AddAssemblyName(assemblyName) `method`
+
+##### Summary
+
+
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| assemblyName | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
 
 <a name='M-Bb-ComponentModel-AddonsResolver-ClearBaseType-System-Collections-Generic-IEnumerable{System-Type}-'></a>
 ### ClearBaseType(baseTypes) `method`
@@ -4500,7 +4777,7 @@ Add filter for exclude filenames
 | filenames | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') |  |
 
 <a name='M-Bb-ComponentModel-AddonsResolver-ExcludeGenericTypes-System-Boolean-'></a>
-### ExcludeGenericTypes(excludeAbstract) `method`
+### ExcludeGenericTypes(excludeGenerics) `method`
 
 ##### Summary
 
@@ -4514,7 +4791,7 @@ set excluding abstract types filter
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| excludeAbstract | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') |  |
+| excludeGenerics | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | if true, don"t append generic types |
 
 <a name='M-Bb-ComponentModel-AddonsResolver-FilterType-System-Func{Bb-ComponentModel-TypeMatched,System-Boolean}-'></a>
 ### FilterType(filter) `method`
@@ -4566,7 +4843,7 @@ Add a filter on all interfaces must be implemented
 | interfaces | [System.Collections.Generic.IEnumerable{System.Type}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.Type}') |  |
 
 <a name='M-Bb-ComponentModel-AddonsResolver-Implements'></a>
-### Implements(interfaces) `method`
+### Implements() `method`
 
 ##### Summary
 
@@ -4578,9 +4855,7 @@ Add a filter on all interfaces must be implemented
 
 ##### Parameters
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| interfaces | [M:Bb.ComponentModel.AddonsResolver.Implements](#T-M-Bb-ComponentModel-AddonsResolver-Implements 'M:Bb.ComponentModel.AddonsResolver.Implements') |  |
+This method has no parameters.
 
 <a name='M-Bb-ComponentModel-AddonsResolver-Implements-System-Type[]-'></a>
 ### Implements(interfaces) `method`
@@ -4599,8 +4874,23 @@ Add a filter on all interfaces must be implemented
 | ---- | ---- | ----------- |
 | interfaces | [System.Type[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type[] 'System.Type[]') |  |
 
-<a name='M-Bb-ComponentModel-AddonsResolver-Search'></a>
-### Search() `method`
+<a name='M-Bb-ComponentModel-AddonsResolver-SearchAssemblies'></a>
+### SearchAssemblies() `method`
+
+##### Summary
+
+Apply filters and return the list of assemblies
+
+##### Returns
+
+
+
+##### Parameters
+
+This method has no parameters.
+
+<a name='M-Bb-ComponentModel-AddonsResolver-SearchTypes'></a>
+### SearchTypes() `method`
 
 ##### Summary
 
@@ -4619,7 +4909,75 @@ This method has no parameters.
 
 ##### Summary
 
+evaluate if the assembly must be used
 
+##### Returns
+
+[AddonsResolver](#T-Bb-ComponentModel-AddonsResolver 'Bb.ComponentModel.AddonsResolver')fluent syntax
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| filterAssembly | [System.Func{ICSharpCode.Decompiler.Metadata.PEFile,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{ICSharpCode.Decompiler.Metadata.PEFile,System.Boolean}') |  |
+
+<a name='M-Bb-ComponentModel-AddonsResolver-WhereAssemblyReference-System-Type-'></a>
+### WhereAssemblyReference(type) `method`
+
+##### Summary
+
+filter on assembly name
+
+##### Returns
+
+[AddonsResolver](#T-Bb-ComponentModel-AddonsResolver 'Bb.ComponentModel.AddonsResolver')fluent syntax
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | assembly of type |
+
+<a name='M-Bb-ComponentModel-AddonsResolver-WhereAssemblyReference-System-Reflection-Assembly-'></a>
+### WhereAssemblyReference(assembly) `method`
+
+##### Summary
+
+filter on assembly name
+
+##### Returns
+
+[AddonsResolver](#T-Bb-ComponentModel-AddonsResolver 'Bb.ComponentModel.AddonsResolver')fluent syntax
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| assembly | [System.Reflection.Assembly](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.Assembly 'System.Reflection.Assembly') |  |
+
+<a name='M-Bb-ComponentModel-AddonsResolver-WhereAssemblyReference-System-Reflection-AssemblyName-'></a>
+### WhereAssemblyReference(assemblyName) `method`
+
+##### Summary
+
+filter on assembly name
+
+##### Returns
+
+[AddonsResolver](#T-Bb-ComponentModel-AddonsResolver 'Bb.ComponentModel.AddonsResolver')fluent syntax
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| assemblyName | [System.Reflection.AssemblyName](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.AssemblyName 'System.Reflection.AssemblyName') |  |
+
+<a name='M-Bb-ComponentModel-AddonsResolver-With-Bb-ComponentModel-Loaders-ExposedAssemblyRepositories-'></a>
+### With(repositories) `method`
+
+##### Summary
+
+Add a list of repositories
 
 ##### Returns
 
@@ -4629,7 +4987,7 @@ This method has no parameters.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filterAssembly | [System.Func{ICSharpCode.Decompiler.Metadata.PEFile,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{ICSharpCode.Decompiler.Metadata.PEFile,System.Boolean}') |  |
+| repositories | [Bb.ComponentModel.Loaders.ExposedAssemblyRepositories](#T-Bb-ComponentModel-Loaders-ExposedAssemblyRepositories 'Bb.ComponentModel.Loaders.ExposedAssemblyRepositories') |  |
 
 <a name='M-Bb-ComponentModel-AddonsResolver-WithBaseType-System-Collections-Generic-IEnumerable{System-Type}-'></a>
 ### WithBaseType(baseTypes) `method`
@@ -5917,6 +6275,107 @@ Try to get assembly in the list of loaded assemblies
 | filename | [System.IO.FileInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.FileInfo 'System.IO.FileInfo') |  |
 | assembly | [System.Reflection.Assembly@](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.Assembly@ 'System.Reflection.Assembly@') |  |
 
+<a name='T-Bb-ComponentModel-AssemblyMatched'></a>
+## AssemblyMatched `type`
+
+##### Namespace
+
+Bb.ComponentModel
+
+<a name='P-Bb-ComponentModel-AssemblyMatched-Assembly'></a>
+### Assembly `property`
+
+##### Summary
+
+Gets the assembly of the type. Call the method Load for load the assembly.
+
+<a name='P-Bb-ComponentModel-AssemblyMatched-AssemblyIsLoaded'></a>
+### AssemblyIsLoaded `property`
+
+##### Summary
+
+Gets a value indicating whether [assembly is loaded].
+
+<a name='P-Bb-ComponentModel-AssemblyMatched-AssemblyLocation'></a>
+### AssemblyLocation `property`
+
+##### Summary
+
+Gets the assembly location.
+
+<a name='P-Bb-ComponentModel-AssemblyMatched-AssemblyName'></a>
+### AssemblyName `property`
+
+##### Summary
+
+Gets the name of the assembly.
+
+<a name='P-Bb-ComponentModel-AssemblyMatched-AssemblyVersion'></a>
+### AssemblyVersion `property`
+
+##### Summary
+
+Gets the assembly version.
+
+<a name='P-Bb-ComponentModel-AssemblyMatched-FailedToLoad'></a>
+### FailedToLoad `property`
+
+##### Summary
+
+Gets a value indicating whether [failed to load].
+
+<a name='M-Bb-ComponentModel-AssemblyMatched-Load-System-Boolean-'></a>
+### Load(failedOnloadError) `method`
+
+##### Summary
+
+Try to load the assembly.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| failedOnloadError | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | if set to `true` [failed onload error]. |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | name is invalid. -or- The length of name exceeds 1024 characters |
+| [System.TypeLoadException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.TypeLoadException 'System.TypeLoadException') | throwOnError is true, and the type cannot be found |
+| [System.IO.FileNotFoundException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.FileNotFoundException 'System.IO.FileNotFoundException') | name requires a dependent assembly that could not be found. |
+| [System.IO.FileLoadException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.FileLoadException 'System.IO.FileLoadException') | name requires a dependent assembly that was found but could not be loaded. -or-
+     The current assembly was loaded into the reflection-only context, and name requires
+     a dependent assembly that was not preloaded. |
+| [System.BadImageFormatException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.BadImageFormatException 'System.BadImageFormatException') | name requires a dependent assembly, but the file is not a valid assembly. -or-
+     name requires a dependent assembly which was compiled for a version of the runtime
+     later than the currently loaded version. |
+
+<a name='T-Bb-ComponentModel-AssemblyReferenceExtensions'></a>
+## AssemblyReferenceExtensions `type`
+
+##### Namespace
+
+Bb.ComponentModel
+
+<a name='M-Bb-ComponentModel-AssemblyReferenceExtensions-EnsureIsLoaded-System-Collections-Generic-IEnumerable{Bb-ComponentModel-AssemblyMatched},System-Boolean-'></a>
+### EnsureIsLoaded(self,failedOnloadError) `method`
+
+##### Summary
+
+Return true if the assembly reference contains the assembly name
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.Collections.Generic.IEnumerable{Bb.ComponentModel.AssemblyMatched}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{Bb.ComponentModel.AssemblyMatched}') |  |
+| failedOnloadError | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') |  |
+
 <a name='T-ICSharpCode-Decompiler-IL-Transforms-AssignVariableNames'></a>
 ## AssignVariableNames `type`
 
@@ -6621,6 +7080,1886 @@ The resulting type reference will read the context information from the
 For resolving type parameters, the CurrentTypeDefinition/CurrentMember is used.
 For resolving simple names, the current namespace and usings from the CurrentUsingScope
 (on CSharpTypeResolveContext only) is used.
+
+<a name='T-Bb-Decompilers-AstVisitorBase'></a>
+## AstVisitorBase `type`
+
+##### Namespace
+
+Bb.Decompilers
+
+##### Summary
+
+Base visitor for parsing C# syntax trees.
+
+<a name='M-Bb-Decompilers-AstVisitorBase-CanBeConfusedWithObjectInitializer-ICSharpCode-Decompiler-CSharp-Syntax-Expression-'></a>
+### CanBeConfusedWithObjectInitializer(expr) `method`
+
+##### Summary
+
+return true if the expression can be confused with an object initializer.
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| expr | [ICSharpCode.Decompiler.CSharp.Syntax.Expression](#T-ICSharpCode-Decompiler-CSharp-Syntax-Expression 'ICSharpCode.Decompiler.CSharp.Syntax.Expression') |  |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-IsObjectOrCollectionInitializer-ICSharpCode-Decompiler-CSharp-Syntax-AstNode-'></a>
+### IsObjectOrCollectionInitializer(node) `method`
+
+##### Summary
+
+return true if the node is an object or collection initializer.
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| node | [ICSharpCode.Decompiler.CSharp.Syntax.AstNode](#T-ICSharpCode-Decompiler-CSharp-Syntax-AstNode 'ICSharpCode.Decompiler.CSharp.Syntax.AstNode') |  |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-LambdaNeedsParenthesis-ICSharpCode-Decompiler-CSharp-Syntax-LambdaExpression-'></a>
+### LambdaNeedsParenthesis(lambdaExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| lambdaExpression | [ICSharpCode.Decompiler.CSharp.Syntax.LambdaExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-LambdaExpression 'ICSharpCode.Decompiler.CSharp.Syntax.LambdaExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-PrintInitializerElements-ICSharpCode-Decompiler-CSharp-Syntax-AstNodeCollection{ICSharpCode-Decompiler-CSharp-Syntax-Expression}-'></a>
+### PrintInitializerElements(elements) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| elements | [ICSharpCode.Decompiler.CSharp.Syntax.AstNodeCollection{ICSharpCode.Decompiler.CSharp.Syntax.Expression}](#T-ICSharpCode-Decompiler-CSharp-Syntax-AstNodeCollection{ICSharpCode-Decompiler-CSharp-Syntax-Expression} 'ICSharpCode.Decompiler.CSharp.Syntax.AstNodeCollection{ICSharpCode.Decompiler.CSharp.Syntax.Expression}') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitAccessor-ICSharpCode-Decompiler-CSharp-Syntax-Accessor-'></a>
+### VisitAccessor(accessor) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| accessor | [ICSharpCode.Decompiler.CSharp.Syntax.Accessor](#T-ICSharpCode-Decompiler-CSharp-Syntax-Accessor 'ICSharpCode.Decompiler.CSharp.Syntax.Accessor') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitAnonymousMethodExpression-ICSharpCode-Decompiler-CSharp-Syntax-AnonymousMethodExpression-'></a>
+### VisitAnonymousMethodExpression(anonymousMethodExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| anonymousMethodExpression | [ICSharpCode.Decompiler.CSharp.Syntax.AnonymousMethodExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-AnonymousMethodExpression 'ICSharpCode.Decompiler.CSharp.Syntax.AnonymousMethodExpression') |  |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitAnonymousTypeCreateExpression-ICSharpCode-Decompiler-CSharp-Syntax-AnonymousTypeCreateExpression-'></a>
+### VisitAnonymousTypeCreateExpression(anonymousTypeCreateExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| anonymousTypeCreateExpression | [ICSharpCode.Decompiler.CSharp.Syntax.AnonymousTypeCreateExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-AnonymousTypeCreateExpression 'ICSharpCode.Decompiler.CSharp.Syntax.AnonymousTypeCreateExpression') |  |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitArrayCreateExpression-ICSharpCode-Decompiler-CSharp-Syntax-ArrayCreateExpression-'></a>
+### VisitArrayCreateExpression(arrayCreateExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| arrayCreateExpression | [ICSharpCode.Decompiler.CSharp.Syntax.ArrayCreateExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-ArrayCreateExpression 'ICSharpCode.Decompiler.CSharp.Syntax.ArrayCreateExpression') |  |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitArrayInitializerExpression-ICSharpCode-Decompiler-CSharp-Syntax-ArrayInitializerExpression-'></a>
+### VisitArrayInitializerExpression(arrayInitializerExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| arrayInitializerExpression | [ICSharpCode.Decompiler.CSharp.Syntax.ArrayInitializerExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-ArrayInitializerExpression 'ICSharpCode.Decompiler.CSharp.Syntax.ArrayInitializerExpression') |  |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitArraySpecifier-ICSharpCode-Decompiler-CSharp-Syntax-ArraySpecifier-'></a>
+### VisitArraySpecifier(arraySpecifier) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| arraySpecifier | [ICSharpCode.Decompiler.CSharp.Syntax.ArraySpecifier](#T-ICSharpCode-Decompiler-CSharp-Syntax-ArraySpecifier 'ICSharpCode.Decompiler.CSharp.Syntax.ArraySpecifier') |  |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitAsExpression-ICSharpCode-Decompiler-CSharp-Syntax-AsExpression-'></a>
+### VisitAsExpression(asExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| asExpression | [ICSharpCode.Decompiler.CSharp.Syntax.AsExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-AsExpression 'ICSharpCode.Decompiler.CSharp.Syntax.AsExpression') |  |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitAssignmentExpression-ICSharpCode-Decompiler-CSharp-Syntax-AssignmentExpression-'></a>
+### VisitAssignmentExpression(assignmentExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| assignmentExpression | [ICSharpCode.Decompiler.CSharp.Syntax.AssignmentExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-AssignmentExpression 'ICSharpCode.Decompiler.CSharp.Syntax.AssignmentExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitAttribute-ICSharpCode-Decompiler-CSharp-Syntax-Attribute-'></a>
+### VisitAttribute(attribute) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| attribute | [ICSharpCode.Decompiler.CSharp.Syntax.Attribute](#T-ICSharpCode-Decompiler-CSharp-Syntax-Attribute 'ICSharpCode.Decompiler.CSharp.Syntax.Attribute') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitAttributeSection-ICSharpCode-Decompiler-CSharp-Syntax-AttributeSection-'></a>
+### VisitAttributeSection(attributeSection) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| attributeSection | [ICSharpCode.Decompiler.CSharp.Syntax.AttributeSection](#T-ICSharpCode-Decompiler-CSharp-Syntax-AttributeSection 'ICSharpCode.Decompiler.CSharp.Syntax.AttributeSection') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitBaseReferenceExpression-ICSharpCode-Decompiler-CSharp-Syntax-BaseReferenceExpression-'></a>
+### VisitBaseReferenceExpression(baseReferenceExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| baseReferenceExpression | [ICSharpCode.Decompiler.CSharp.Syntax.BaseReferenceExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-BaseReferenceExpression 'ICSharpCode.Decompiler.CSharp.Syntax.BaseReferenceExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitBinaryOperatorExpression-ICSharpCode-Decompiler-CSharp-Syntax-BinaryOperatorExpression-'></a>
+### VisitBinaryOperatorExpression(binaryOperatorExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| binaryOperatorExpression | [ICSharpCode.Decompiler.CSharp.Syntax.BinaryOperatorExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-BinaryOperatorExpression 'ICSharpCode.Decompiler.CSharp.Syntax.BinaryOperatorExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitBlockStatement-ICSharpCode-Decompiler-CSharp-Syntax-BlockStatement-'></a>
+### VisitBlockStatement(blockStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| blockStatement | [ICSharpCode.Decompiler.CSharp.Syntax.BlockStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-BlockStatement 'ICSharpCode.Decompiler.CSharp.Syntax.BlockStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitBreakStatement-ICSharpCode-Decompiler-CSharp-Syntax-BreakStatement-'></a>
+### VisitBreakStatement(breakStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| breakStatement | [ICSharpCode.Decompiler.CSharp.Syntax.BreakStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-BreakStatement 'ICSharpCode.Decompiler.CSharp.Syntax.BreakStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitCSharpTokenNode-ICSharpCode-Decompiler-CSharp-Syntax-CSharpTokenNode-'></a>
+### VisitCSharpTokenNode(cSharpTokenNode) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| cSharpTokenNode | [ICSharpCode.Decompiler.CSharp.Syntax.CSharpTokenNode](#T-ICSharpCode-Decompiler-CSharp-Syntax-CSharpTokenNode 'ICSharpCode.Decompiler.CSharp.Syntax.CSharpTokenNode') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitCaseLabel-ICSharpCode-Decompiler-CSharp-Syntax-CaseLabel-'></a>
+### VisitCaseLabel(caseLabel) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| caseLabel | [ICSharpCode.Decompiler.CSharp.Syntax.CaseLabel](#T-ICSharpCode-Decompiler-CSharp-Syntax-CaseLabel 'ICSharpCode.Decompiler.CSharp.Syntax.CaseLabel') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitCastExpression-ICSharpCode-Decompiler-CSharp-Syntax-CastExpression-'></a>
+### VisitCastExpression(castExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| castExpression | [ICSharpCode.Decompiler.CSharp.Syntax.CastExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-CastExpression 'ICSharpCode.Decompiler.CSharp.Syntax.CastExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitCatchClause-ICSharpCode-Decompiler-CSharp-Syntax-CatchClause-'></a>
+### VisitCatchClause(catchClause) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| catchClause | [ICSharpCode.Decompiler.CSharp.Syntax.CatchClause](#T-ICSharpCode-Decompiler-CSharp-Syntax-CatchClause 'ICSharpCode.Decompiler.CSharp.Syntax.CatchClause') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitCheckedExpression-ICSharpCode-Decompiler-CSharp-Syntax-CheckedExpression-'></a>
+### VisitCheckedExpression(checkedExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| checkedExpression | [ICSharpCode.Decompiler.CSharp.Syntax.CheckedExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-CheckedExpression 'ICSharpCode.Decompiler.CSharp.Syntax.CheckedExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitCheckedStatement-ICSharpCode-Decompiler-CSharp-Syntax-CheckedStatement-'></a>
+### VisitCheckedStatement(checkedStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| checkedStatement | [ICSharpCode.Decompiler.CSharp.Syntax.CheckedStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-CheckedStatement 'ICSharpCode.Decompiler.CSharp.Syntax.CheckedStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitComment-ICSharpCode-Decompiler-CSharp-Syntax-Comment-'></a>
+### VisitComment(comment) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| comment | [ICSharpCode.Decompiler.CSharp.Syntax.Comment](#T-ICSharpCode-Decompiler-CSharp-Syntax-Comment 'ICSharpCode.Decompiler.CSharp.Syntax.Comment') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitComposedType-ICSharpCode-Decompiler-CSharp-Syntax-ComposedType-'></a>
+### VisitComposedType(composedType) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| composedType | [ICSharpCode.Decompiler.CSharp.Syntax.ComposedType](#T-ICSharpCode-Decompiler-CSharp-Syntax-ComposedType 'ICSharpCode.Decompiler.CSharp.Syntax.ComposedType') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitConditionalExpression-ICSharpCode-Decompiler-CSharp-Syntax-ConditionalExpression-'></a>
+### VisitConditionalExpression(conditionalExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| conditionalExpression | [ICSharpCode.Decompiler.CSharp.Syntax.ConditionalExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-ConditionalExpression 'ICSharpCode.Decompiler.CSharp.Syntax.ConditionalExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitConstraint-ICSharpCode-Decompiler-CSharp-Syntax-Constraint-'></a>
+### VisitConstraint(constraint) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| constraint | [ICSharpCode.Decompiler.CSharp.Syntax.Constraint](#T-ICSharpCode-Decompiler-CSharp-Syntax-Constraint 'ICSharpCode.Decompiler.CSharp.Syntax.Constraint') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitConstructorDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-ConstructorDeclaration-'></a>
+### VisitConstructorDeclaration(constructorDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| constructorDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.ConstructorDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-ConstructorDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.ConstructorDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitConstructorInitializer-ICSharpCode-Decompiler-CSharp-Syntax-ConstructorInitializer-'></a>
+### VisitConstructorInitializer(constructorInitializer) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| constructorInitializer | [ICSharpCode.Decompiler.CSharp.Syntax.ConstructorInitializer](#T-ICSharpCode-Decompiler-CSharp-Syntax-ConstructorInitializer 'ICSharpCode.Decompiler.CSharp.Syntax.ConstructorInitializer') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitContinueStatement-ICSharpCode-Decompiler-CSharp-Syntax-ContinueStatement-'></a>
+### VisitContinueStatement(continueStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| continueStatement | [ICSharpCode.Decompiler.CSharp.Syntax.ContinueStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-ContinueStatement 'ICSharpCode.Decompiler.CSharp.Syntax.ContinueStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitCustomEventDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-CustomEventDeclaration-'></a>
+### VisitCustomEventDeclaration(customEventDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| customEventDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.CustomEventDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-CustomEventDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.CustomEventDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitDeclarationExpression-ICSharpCode-Decompiler-CSharp-Syntax-DeclarationExpression-'></a>
+### VisitDeclarationExpression(declarationExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| declarationExpression | [ICSharpCode.Decompiler.CSharp.Syntax.DeclarationExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-DeclarationExpression 'ICSharpCode.Decompiler.CSharp.Syntax.DeclarationExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitDefaultValueExpression-ICSharpCode-Decompiler-CSharp-Syntax-DefaultValueExpression-'></a>
+### VisitDefaultValueExpression(defaultValueExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| defaultValueExpression | [ICSharpCode.Decompiler.CSharp.Syntax.DefaultValueExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-DefaultValueExpression 'ICSharpCode.Decompiler.CSharp.Syntax.DefaultValueExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitDelegateDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-DelegateDeclaration-'></a>
+### VisitDelegateDeclaration(delegateDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| delegateDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.DelegateDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-DelegateDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.DelegateDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitDestructorDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-DestructorDeclaration-'></a>
+### VisitDestructorDeclaration(destructorDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| destructorDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.DestructorDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-DestructorDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.DestructorDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitDirectionExpression-ICSharpCode-Decompiler-CSharp-Syntax-DirectionExpression-'></a>
+### VisitDirectionExpression(directionExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| directionExpression | [ICSharpCode.Decompiler.CSharp.Syntax.DirectionExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-DirectionExpression 'ICSharpCode.Decompiler.CSharp.Syntax.DirectionExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitDoWhileStatement-ICSharpCode-Decompiler-CSharp-Syntax-DoWhileStatement-'></a>
+### VisitDoWhileStatement(doWhileStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| doWhileStatement | [ICSharpCode.Decompiler.CSharp.Syntax.DoWhileStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-DoWhileStatement 'ICSharpCode.Decompiler.CSharp.Syntax.DoWhileStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitDocumentationReference-ICSharpCode-Decompiler-CSharp-Syntax-DocumentationReference-'></a>
+### VisitDocumentationReference(documentationReference) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| documentationReference | [ICSharpCode.Decompiler.CSharp.Syntax.DocumentationReference](#T-ICSharpCode-Decompiler-CSharp-Syntax-DocumentationReference 'ICSharpCode.Decompiler.CSharp.Syntax.DocumentationReference') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitEmptyStatement-ICSharpCode-Decompiler-CSharp-Syntax-EmptyStatement-'></a>
+### VisitEmptyStatement(emptyStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| emptyStatement | [ICSharpCode.Decompiler.CSharp.Syntax.EmptyStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-EmptyStatement 'ICSharpCode.Decompiler.CSharp.Syntax.EmptyStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitEnumMemberDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-EnumMemberDeclaration-'></a>
+### VisitEnumMemberDeclaration(enumMemberDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| enumMemberDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.EnumMemberDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-EnumMemberDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.EnumMemberDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitErrorNode-ICSharpCode-Decompiler-CSharp-Syntax-AstNode-'></a>
+### VisitErrorNode(errorNode) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| errorNode | [ICSharpCode.Decompiler.CSharp.Syntax.AstNode](#T-ICSharpCode-Decompiler-CSharp-Syntax-AstNode 'ICSharpCode.Decompiler.CSharp.Syntax.AstNode') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitEventDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-EventDeclaration-'></a>
+### VisitEventDeclaration(eventDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| eventDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.EventDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-EventDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.EventDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitExpressionStatement-ICSharpCode-Decompiler-CSharp-Syntax-ExpressionStatement-'></a>
+### VisitExpressionStatement(expressionStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| expressionStatement | [ICSharpCode.Decompiler.CSharp.Syntax.ExpressionStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-ExpressionStatement 'ICSharpCode.Decompiler.CSharp.Syntax.ExpressionStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitExternAliasDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-ExternAliasDeclaration-'></a>
+### VisitExternAliasDeclaration(externAliasDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| externAliasDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.ExternAliasDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-ExternAliasDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.ExternAliasDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitFieldDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-FieldDeclaration-'></a>
+### VisitFieldDeclaration(fieldDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| fieldDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.FieldDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-FieldDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.FieldDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitFixedFieldDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-FixedFieldDeclaration-'></a>
+### VisitFixedFieldDeclaration(fixedFieldDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| fixedFieldDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.FixedFieldDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-FixedFieldDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.FixedFieldDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitFixedStatement-ICSharpCode-Decompiler-CSharp-Syntax-FixedStatement-'></a>
+### VisitFixedStatement(fixedStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| fixedStatement | [ICSharpCode.Decompiler.CSharp.Syntax.FixedStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-FixedStatement 'ICSharpCode.Decompiler.CSharp.Syntax.FixedStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitFixedVariableInitializer-ICSharpCode-Decompiler-CSharp-Syntax-FixedVariableInitializer-'></a>
+### VisitFixedVariableInitializer(fixedVariableInitializer) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| fixedVariableInitializer | [ICSharpCode.Decompiler.CSharp.Syntax.FixedVariableInitializer](#T-ICSharpCode-Decompiler-CSharp-Syntax-FixedVariableInitializer 'ICSharpCode.Decompiler.CSharp.Syntax.FixedVariableInitializer') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitForStatement-ICSharpCode-Decompiler-CSharp-Syntax-ForStatement-'></a>
+### VisitForStatement(forStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| forStatement | [ICSharpCode.Decompiler.CSharp.Syntax.ForStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-ForStatement 'ICSharpCode.Decompiler.CSharp.Syntax.ForStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitForeachStatement-ICSharpCode-Decompiler-CSharp-Syntax-ForeachStatement-'></a>
+### VisitForeachStatement(foreachStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| foreachStatement | [ICSharpCode.Decompiler.CSharp.Syntax.ForeachStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-ForeachStatement 'ICSharpCode.Decompiler.CSharp.Syntax.ForeachStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitFunctionPointerType-ICSharpCode-Decompiler-CSharp-Syntax-FunctionPointerType-'></a>
+### VisitFunctionPointerType(functionPointerType) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| functionPointerType | [ICSharpCode.Decompiler.CSharp.Syntax.FunctionPointerType](#T-ICSharpCode-Decompiler-CSharp-Syntax-FunctionPointerType 'ICSharpCode.Decompiler.CSharp.Syntax.FunctionPointerType') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitGotoCaseStatement-ICSharpCode-Decompiler-CSharp-Syntax-GotoCaseStatement-'></a>
+### VisitGotoCaseStatement(gotoCaseStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| gotoCaseStatement | [ICSharpCode.Decompiler.CSharp.Syntax.GotoCaseStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-GotoCaseStatement 'ICSharpCode.Decompiler.CSharp.Syntax.GotoCaseStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitGotoDefaultStatement-ICSharpCode-Decompiler-CSharp-Syntax-GotoDefaultStatement-'></a>
+### VisitGotoDefaultStatement(gotoDefaultStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| gotoDefaultStatement | [ICSharpCode.Decompiler.CSharp.Syntax.GotoDefaultStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-GotoDefaultStatement 'ICSharpCode.Decompiler.CSharp.Syntax.GotoDefaultStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitGotoStatement-ICSharpCode-Decompiler-CSharp-Syntax-GotoStatement-'></a>
+### VisitGotoStatement(gotoStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| gotoStatement | [ICSharpCode.Decompiler.CSharp.Syntax.GotoStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-GotoStatement 'ICSharpCode.Decompiler.CSharp.Syntax.GotoStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitIdentifier-ICSharpCode-Decompiler-CSharp-Syntax-Identifier-'></a>
+### VisitIdentifier(identifier) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| identifier | [ICSharpCode.Decompiler.CSharp.Syntax.Identifier](#T-ICSharpCode-Decompiler-CSharp-Syntax-Identifier 'ICSharpCode.Decompiler.CSharp.Syntax.Identifier') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitIdentifierExpression-ICSharpCode-Decompiler-CSharp-Syntax-IdentifierExpression-'></a>
+### VisitIdentifierExpression(identifierExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| identifierExpression | [ICSharpCode.Decompiler.CSharp.Syntax.IdentifierExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-IdentifierExpression 'ICSharpCode.Decompiler.CSharp.Syntax.IdentifierExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitIfElseStatement-ICSharpCode-Decompiler-CSharp-Syntax-IfElseStatement-'></a>
+### VisitIfElseStatement(ifElseStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| ifElseStatement | [ICSharpCode.Decompiler.CSharp.Syntax.IfElseStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-IfElseStatement 'ICSharpCode.Decompiler.CSharp.Syntax.IfElseStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitIndexerDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-IndexerDeclaration-'></a>
+### VisitIndexerDeclaration(indexerDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| indexerDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.IndexerDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-IndexerDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.IndexerDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitIndexerExpression-ICSharpCode-Decompiler-CSharp-Syntax-IndexerExpression-'></a>
+### VisitIndexerExpression(indexerExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| indexerExpression | [ICSharpCode.Decompiler.CSharp.Syntax.IndexerExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-IndexerExpression 'ICSharpCode.Decompiler.CSharp.Syntax.IndexerExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitInterpolatedStringExpression-ICSharpCode-Decompiler-CSharp-Syntax-InterpolatedStringExpression-'></a>
+### VisitInterpolatedStringExpression(interpolatedStringExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| interpolatedStringExpression | [ICSharpCode.Decompiler.CSharp.Syntax.InterpolatedStringExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-InterpolatedStringExpression 'ICSharpCode.Decompiler.CSharp.Syntax.InterpolatedStringExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitInterpolatedStringText-ICSharpCode-Decompiler-CSharp-Syntax-InterpolatedStringText-'></a>
+### VisitInterpolatedStringText(interpolatedStringText) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| interpolatedStringText | [ICSharpCode.Decompiler.CSharp.Syntax.InterpolatedStringText](#T-ICSharpCode-Decompiler-CSharp-Syntax-InterpolatedStringText 'ICSharpCode.Decompiler.CSharp.Syntax.InterpolatedStringText') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitInterpolation-ICSharpCode-Decompiler-CSharp-Syntax-Interpolation-'></a>
+### VisitInterpolation(interpolation) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| interpolation | [ICSharpCode.Decompiler.CSharp.Syntax.Interpolation](#T-ICSharpCode-Decompiler-CSharp-Syntax-Interpolation 'ICSharpCode.Decompiler.CSharp.Syntax.Interpolation') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitInvocationExpression-ICSharpCode-Decompiler-CSharp-Syntax-InvocationExpression-'></a>
+### VisitInvocationExpression(invocationExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| invocationExpression | [ICSharpCode.Decompiler.CSharp.Syntax.InvocationExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-InvocationExpression 'ICSharpCode.Decompiler.CSharp.Syntax.InvocationExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitIsExpression-ICSharpCode-Decompiler-CSharp-Syntax-IsExpression-'></a>
+### VisitIsExpression(isExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| isExpression | [ICSharpCode.Decompiler.CSharp.Syntax.IsExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-IsExpression 'ICSharpCode.Decompiler.CSharp.Syntax.IsExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitLabelStatement-ICSharpCode-Decompiler-CSharp-Syntax-LabelStatement-'></a>
+### VisitLabelStatement(labelStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| labelStatement | [ICSharpCode.Decompiler.CSharp.Syntax.LabelStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-LabelStatement 'ICSharpCode.Decompiler.CSharp.Syntax.LabelStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitLambdaExpression-ICSharpCode-Decompiler-CSharp-Syntax-LambdaExpression-'></a>
+### VisitLambdaExpression(lambdaExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| lambdaExpression | [ICSharpCode.Decompiler.CSharp.Syntax.LambdaExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-LambdaExpression 'ICSharpCode.Decompiler.CSharp.Syntax.LambdaExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitLocalFunctionDeclarationStatement-ICSharpCode-Decompiler-CSharp-Syntax-LocalFunctionDeclarationStatement-'></a>
+### VisitLocalFunctionDeclarationStatement(localFunctionDeclarationStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| localFunctionDeclarationStatement | [ICSharpCode.Decompiler.CSharp.Syntax.LocalFunctionDeclarationStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-LocalFunctionDeclarationStatement 'ICSharpCode.Decompiler.CSharp.Syntax.LocalFunctionDeclarationStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitLockStatement-ICSharpCode-Decompiler-CSharp-Syntax-LockStatement-'></a>
+### VisitLockStatement(lockStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| lockStatement | [ICSharpCode.Decompiler.CSharp.Syntax.LockStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-LockStatement 'ICSharpCode.Decompiler.CSharp.Syntax.LockStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitMemberReferenceExpression-ICSharpCode-Decompiler-CSharp-Syntax-MemberReferenceExpression-'></a>
+### VisitMemberReferenceExpression(memberReferenceExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| memberReferenceExpression | [ICSharpCode.Decompiler.CSharp.Syntax.MemberReferenceExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-MemberReferenceExpression 'ICSharpCode.Decompiler.CSharp.Syntax.MemberReferenceExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitMemberType-ICSharpCode-Decompiler-CSharp-Syntax-MemberType-'></a>
+### VisitMemberType(memberType) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| memberType | [ICSharpCode.Decompiler.CSharp.Syntax.MemberType](#T-ICSharpCode-Decompiler-CSharp-Syntax-MemberType 'ICSharpCode.Decompiler.CSharp.Syntax.MemberType') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitMethodDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-MethodDeclaration-'></a>
+### VisitMethodDeclaration(methodDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| methodDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.MethodDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-MethodDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.MethodDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitNamedArgumentExpression-ICSharpCode-Decompiler-CSharp-Syntax-NamedArgumentExpression-'></a>
+### VisitNamedArgumentExpression(namedArgumentExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| namedArgumentExpression | [ICSharpCode.Decompiler.CSharp.Syntax.NamedArgumentExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-NamedArgumentExpression 'ICSharpCode.Decompiler.CSharp.Syntax.NamedArgumentExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitNamedExpression-ICSharpCode-Decompiler-CSharp-Syntax-NamedExpression-'></a>
+### VisitNamedExpression(namedExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| namedExpression | [ICSharpCode.Decompiler.CSharp.Syntax.NamedExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-NamedExpression 'ICSharpCode.Decompiler.CSharp.Syntax.NamedExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitNamespaceDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-NamespaceDeclaration-'></a>
+### VisitNamespaceDeclaration(namespaceDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| namespaceDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.NamespaceDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-NamespaceDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.NamespaceDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitNullNode-ICSharpCode-Decompiler-CSharp-Syntax-AstNode-'></a>
+### VisitNullNode(nullNode) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| nullNode | [ICSharpCode.Decompiler.CSharp.Syntax.AstNode](#T-ICSharpCode-Decompiler-CSharp-Syntax-AstNode 'ICSharpCode.Decompiler.CSharp.Syntax.AstNode') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitNullReferenceExpression-ICSharpCode-Decompiler-CSharp-Syntax-NullReferenceExpression-'></a>
+### VisitNullReferenceExpression(nullReferenceExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| nullReferenceExpression | [ICSharpCode.Decompiler.CSharp.Syntax.NullReferenceExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-NullReferenceExpression 'ICSharpCode.Decompiler.CSharp.Syntax.NullReferenceExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitObjectCreateExpression-ICSharpCode-Decompiler-CSharp-Syntax-ObjectCreateExpression-'></a>
+### VisitObjectCreateExpression(objectCreateExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| objectCreateExpression | [ICSharpCode.Decompiler.CSharp.Syntax.ObjectCreateExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-ObjectCreateExpression 'ICSharpCode.Decompiler.CSharp.Syntax.ObjectCreateExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitOperatorDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-OperatorDeclaration-'></a>
+### VisitOperatorDeclaration(operatorDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| operatorDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.OperatorDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-OperatorDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.OperatorDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitOutVarDeclarationExpression-ICSharpCode-Decompiler-CSharp-Syntax-OutVarDeclarationExpression-'></a>
+### VisitOutVarDeclarationExpression(outVarDeclarationExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| outVarDeclarationExpression | [ICSharpCode.Decompiler.CSharp.Syntax.OutVarDeclarationExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-OutVarDeclarationExpression 'ICSharpCode.Decompiler.CSharp.Syntax.OutVarDeclarationExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitParameterDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-ParameterDeclaration-'></a>
+### VisitParameterDeclaration(parameterDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| parameterDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.ParameterDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-ParameterDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.ParameterDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitParenthesizedExpression-ICSharpCode-Decompiler-CSharp-Syntax-ParenthesizedExpression-'></a>
+### VisitParenthesizedExpression(parenthesizedExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| parenthesizedExpression | [ICSharpCode.Decompiler.CSharp.Syntax.ParenthesizedExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-ParenthesizedExpression 'ICSharpCode.Decompiler.CSharp.Syntax.ParenthesizedExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitParenthesizedVariableDesignation-ICSharpCode-Decompiler-CSharp-Syntax-ParenthesizedVariableDesignation-'></a>
+### VisitParenthesizedVariableDesignation(parenthesizedVariableDesignation) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| parenthesizedVariableDesignation | [ICSharpCode.Decompiler.CSharp.Syntax.ParenthesizedVariableDesignation](#T-ICSharpCode-Decompiler-CSharp-Syntax-ParenthesizedVariableDesignation 'ICSharpCode.Decompiler.CSharp.Syntax.ParenthesizedVariableDesignation') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitPatternPlaceholder-ICSharpCode-Decompiler-CSharp-Syntax-AstNode,ICSharpCode-Decompiler-CSharp-Syntax-PatternMatching-Pattern-'></a>
+### VisitPatternPlaceholder(placeholder,pattern) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| placeholder | [ICSharpCode.Decompiler.CSharp.Syntax.AstNode](#T-ICSharpCode-Decompiler-CSharp-Syntax-AstNode 'ICSharpCode.Decompiler.CSharp.Syntax.AstNode') | item to parse |
+| pattern | [ICSharpCode.Decompiler.CSharp.Syntax.PatternMatching.Pattern](#T-ICSharpCode-Decompiler-CSharp-Syntax-PatternMatching-Pattern 'ICSharpCode.Decompiler.CSharp.Syntax.PatternMatching.Pattern') |  |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitPointerReferenceExpression-ICSharpCode-Decompiler-CSharp-Syntax-PointerReferenceExpression-'></a>
+### VisitPointerReferenceExpression(pointerReferenceExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| pointerReferenceExpression | [ICSharpCode.Decompiler.CSharp.Syntax.PointerReferenceExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-PointerReferenceExpression 'ICSharpCode.Decompiler.CSharp.Syntax.PointerReferenceExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitPreProcessorDirective-ICSharpCode-Decompiler-CSharp-Syntax-PreProcessorDirective-'></a>
+### VisitPreProcessorDirective(preProcessorDirective) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| preProcessorDirective | [ICSharpCode.Decompiler.CSharp.Syntax.PreProcessorDirective](#T-ICSharpCode-Decompiler-CSharp-Syntax-PreProcessorDirective 'ICSharpCode.Decompiler.CSharp.Syntax.PreProcessorDirective') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitPrimitiveExpression-ICSharpCode-Decompiler-CSharp-Syntax-PrimitiveExpression-'></a>
+### VisitPrimitiveExpression(primitiveExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| primitiveExpression | [ICSharpCode.Decompiler.CSharp.Syntax.PrimitiveExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-PrimitiveExpression 'ICSharpCode.Decompiler.CSharp.Syntax.PrimitiveExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitPrimitiveType-ICSharpCode-Decompiler-CSharp-Syntax-PrimitiveType-'></a>
+### VisitPrimitiveType(primitiveType) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| primitiveType | [ICSharpCode.Decompiler.CSharp.Syntax.PrimitiveType](#T-ICSharpCode-Decompiler-CSharp-Syntax-PrimitiveType 'ICSharpCode.Decompiler.CSharp.Syntax.PrimitiveType') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitPropertyDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-PropertyDeclaration-'></a>
+### VisitPropertyDeclaration(propertyDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| propertyDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.PropertyDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-PropertyDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.PropertyDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitQueryContinuationClause-ICSharpCode-Decompiler-CSharp-Syntax-QueryContinuationClause-'></a>
+### VisitQueryContinuationClause(queryContinuationClause) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| queryContinuationClause | [ICSharpCode.Decompiler.CSharp.Syntax.QueryContinuationClause](#T-ICSharpCode-Decompiler-CSharp-Syntax-QueryContinuationClause 'ICSharpCode.Decompiler.CSharp.Syntax.QueryContinuationClause') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitQueryExpression-ICSharpCode-Decompiler-CSharp-Syntax-QueryExpression-'></a>
+### VisitQueryExpression(queryExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| queryExpression | [ICSharpCode.Decompiler.CSharp.Syntax.QueryExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-QueryExpression 'ICSharpCode.Decompiler.CSharp.Syntax.QueryExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitQueryFromClause-ICSharpCode-Decompiler-CSharp-Syntax-QueryFromClause-'></a>
+### VisitQueryFromClause(queryFromClause) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| queryFromClause | [ICSharpCode.Decompiler.CSharp.Syntax.QueryFromClause](#T-ICSharpCode-Decompiler-CSharp-Syntax-QueryFromClause 'ICSharpCode.Decompiler.CSharp.Syntax.QueryFromClause') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitQueryGroupClause-ICSharpCode-Decompiler-CSharp-Syntax-QueryGroupClause-'></a>
+### VisitQueryGroupClause(queryGroupClause) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| queryGroupClause | [ICSharpCode.Decompiler.CSharp.Syntax.QueryGroupClause](#T-ICSharpCode-Decompiler-CSharp-Syntax-QueryGroupClause 'ICSharpCode.Decompiler.CSharp.Syntax.QueryGroupClause') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitQueryJoinClause-ICSharpCode-Decompiler-CSharp-Syntax-QueryJoinClause-'></a>
+### VisitQueryJoinClause(queryJoinClause) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| queryJoinClause | [ICSharpCode.Decompiler.CSharp.Syntax.QueryJoinClause](#T-ICSharpCode-Decompiler-CSharp-Syntax-QueryJoinClause 'ICSharpCode.Decompiler.CSharp.Syntax.QueryJoinClause') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitQueryLetClause-ICSharpCode-Decompiler-CSharp-Syntax-QueryLetClause-'></a>
+### VisitQueryLetClause(queryLetClause) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| queryLetClause | [ICSharpCode.Decompiler.CSharp.Syntax.QueryLetClause](#T-ICSharpCode-Decompiler-CSharp-Syntax-QueryLetClause 'ICSharpCode.Decompiler.CSharp.Syntax.QueryLetClause') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitQueryOrderClause-ICSharpCode-Decompiler-CSharp-Syntax-QueryOrderClause-'></a>
+### VisitQueryOrderClause(queryOrderClause) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| queryOrderClause | [ICSharpCode.Decompiler.CSharp.Syntax.QueryOrderClause](#T-ICSharpCode-Decompiler-CSharp-Syntax-QueryOrderClause 'ICSharpCode.Decompiler.CSharp.Syntax.QueryOrderClause') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitQueryOrdering-ICSharpCode-Decompiler-CSharp-Syntax-QueryOrdering-'></a>
+### VisitQueryOrdering(queryOrdering) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| queryOrdering | [ICSharpCode.Decompiler.CSharp.Syntax.QueryOrdering](#T-ICSharpCode-Decompiler-CSharp-Syntax-QueryOrdering 'ICSharpCode.Decompiler.CSharp.Syntax.QueryOrdering') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitQuerySelectClause-ICSharpCode-Decompiler-CSharp-Syntax-QuerySelectClause-'></a>
+### VisitQuerySelectClause(querySelectClause) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| querySelectClause | [ICSharpCode.Decompiler.CSharp.Syntax.QuerySelectClause](#T-ICSharpCode-Decompiler-CSharp-Syntax-QuerySelectClause 'ICSharpCode.Decompiler.CSharp.Syntax.QuerySelectClause') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitQueryWhereClause-ICSharpCode-Decompiler-CSharp-Syntax-QueryWhereClause-'></a>
+### VisitQueryWhereClause(queryWhereClause) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| queryWhereClause | [ICSharpCode.Decompiler.CSharp.Syntax.QueryWhereClause](#T-ICSharpCode-Decompiler-CSharp-Syntax-QueryWhereClause 'ICSharpCode.Decompiler.CSharp.Syntax.QueryWhereClause') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitReturnStatement-ICSharpCode-Decompiler-CSharp-Syntax-ReturnStatement-'></a>
+### VisitReturnStatement(returnStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| returnStatement | [ICSharpCode.Decompiler.CSharp.Syntax.ReturnStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-ReturnStatement 'ICSharpCode.Decompiler.CSharp.Syntax.ReturnStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitSimpleType-ICSharpCode-Decompiler-CSharp-Syntax-SimpleType-'></a>
+### VisitSimpleType(simpleType) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| simpleType | [ICSharpCode.Decompiler.CSharp.Syntax.SimpleType](#T-ICSharpCode-Decompiler-CSharp-Syntax-SimpleType 'ICSharpCode.Decompiler.CSharp.Syntax.SimpleType') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitSingleVariableDesignation-ICSharpCode-Decompiler-CSharp-Syntax-SingleVariableDesignation-'></a>
+### VisitSingleVariableDesignation(singleVariableDesignation) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| singleVariableDesignation | [ICSharpCode.Decompiler.CSharp.Syntax.SingleVariableDesignation](#T-ICSharpCode-Decompiler-CSharp-Syntax-SingleVariableDesignation 'ICSharpCode.Decompiler.CSharp.Syntax.SingleVariableDesignation') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitSizeOfExpression-ICSharpCode-Decompiler-CSharp-Syntax-SizeOfExpression-'></a>
+### VisitSizeOfExpression(sizeOfExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| sizeOfExpression | [ICSharpCode.Decompiler.CSharp.Syntax.SizeOfExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-SizeOfExpression 'ICSharpCode.Decompiler.CSharp.Syntax.SizeOfExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitStackAllocExpression-ICSharpCode-Decompiler-CSharp-Syntax-StackAllocExpression-'></a>
+### VisitStackAllocExpression(stackAllocExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| stackAllocExpression | [ICSharpCode.Decompiler.CSharp.Syntax.StackAllocExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-StackAllocExpression 'ICSharpCode.Decompiler.CSharp.Syntax.StackAllocExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitSwitchExpression-ICSharpCode-Decompiler-CSharp-Syntax-SwitchExpression-'></a>
+### VisitSwitchExpression(switchExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| switchExpression | [ICSharpCode.Decompiler.CSharp.Syntax.SwitchExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-SwitchExpression 'ICSharpCode.Decompiler.CSharp.Syntax.SwitchExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitSwitchExpressionSection-ICSharpCode-Decompiler-CSharp-Syntax-SwitchExpressionSection-'></a>
+### VisitSwitchExpressionSection(switchExpressionSection) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| switchExpressionSection | [ICSharpCode.Decompiler.CSharp.Syntax.SwitchExpressionSection](#T-ICSharpCode-Decompiler-CSharp-Syntax-SwitchExpressionSection 'ICSharpCode.Decompiler.CSharp.Syntax.SwitchExpressionSection') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitSwitchSection-ICSharpCode-Decompiler-CSharp-Syntax-SwitchSection-'></a>
+### VisitSwitchSection(switchSection) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| switchSection | [ICSharpCode.Decompiler.CSharp.Syntax.SwitchSection](#T-ICSharpCode-Decompiler-CSharp-Syntax-SwitchSection 'ICSharpCode.Decompiler.CSharp.Syntax.SwitchSection') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitSwitchStatement-ICSharpCode-Decompiler-CSharp-Syntax-SwitchStatement-'></a>
+### VisitSwitchStatement(switchStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| switchStatement | [ICSharpCode.Decompiler.CSharp.Syntax.SwitchStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-SwitchStatement 'ICSharpCode.Decompiler.CSharp.Syntax.SwitchStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitSyntaxTree-ICSharpCode-Decompiler-CSharp-Syntax-SyntaxTree-'></a>
+### VisitSyntaxTree(syntaxTree) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| syntaxTree | [ICSharpCode.Decompiler.CSharp.Syntax.SyntaxTree](#T-ICSharpCode-Decompiler-CSharp-Syntax-SyntaxTree 'ICSharpCode.Decompiler.CSharp.Syntax.SyntaxTree') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitThisReferenceExpression-ICSharpCode-Decompiler-CSharp-Syntax-ThisReferenceExpression-'></a>
+### VisitThisReferenceExpression(thisReferenceExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| thisReferenceExpression | [ICSharpCode.Decompiler.CSharp.Syntax.ThisReferenceExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-ThisReferenceExpression 'ICSharpCode.Decompiler.CSharp.Syntax.ThisReferenceExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitThrowExpression-ICSharpCode-Decompiler-CSharp-Syntax-ThrowExpression-'></a>
+### VisitThrowExpression(throwExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| throwExpression | [ICSharpCode.Decompiler.CSharp.Syntax.ThrowExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-ThrowExpression 'ICSharpCode.Decompiler.CSharp.Syntax.ThrowExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitThrowStatement-ICSharpCode-Decompiler-CSharp-Syntax-ThrowStatement-'></a>
+### VisitThrowStatement(throwStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| throwStatement | [ICSharpCode.Decompiler.CSharp.Syntax.ThrowStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-ThrowStatement 'ICSharpCode.Decompiler.CSharp.Syntax.ThrowStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitTryCatchStatement-ICSharpCode-Decompiler-CSharp-Syntax-TryCatchStatement-'></a>
+### VisitTryCatchStatement(tryCatchStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| tryCatchStatement | [ICSharpCode.Decompiler.CSharp.Syntax.TryCatchStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-TryCatchStatement 'ICSharpCode.Decompiler.CSharp.Syntax.TryCatchStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitTupleExpression-ICSharpCode-Decompiler-CSharp-Syntax-TupleExpression-'></a>
+### VisitTupleExpression(tupleExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| tupleExpression | [ICSharpCode.Decompiler.CSharp.Syntax.TupleExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-TupleExpression 'ICSharpCode.Decompiler.CSharp.Syntax.TupleExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitTupleType-ICSharpCode-Decompiler-CSharp-Syntax-TupleAstType-'></a>
+### VisitTupleType(tupleType) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| tupleType | [ICSharpCode.Decompiler.CSharp.Syntax.TupleAstType](#T-ICSharpCode-Decompiler-CSharp-Syntax-TupleAstType 'ICSharpCode.Decompiler.CSharp.Syntax.TupleAstType') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitTupleTypeElement-ICSharpCode-Decompiler-CSharp-Syntax-TupleTypeElement-'></a>
+### VisitTupleTypeElement(tupleTypeElement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| tupleTypeElement | [ICSharpCode.Decompiler.CSharp.Syntax.TupleTypeElement](#T-ICSharpCode-Decompiler-CSharp-Syntax-TupleTypeElement 'ICSharpCode.Decompiler.CSharp.Syntax.TupleTypeElement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitTypeDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-TypeDeclaration-'></a>
+### VisitTypeDeclaration(typeDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| typeDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.TypeDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-TypeDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.TypeDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitTypeOfExpression-ICSharpCode-Decompiler-CSharp-Syntax-TypeOfExpression-'></a>
+### VisitTypeOfExpression(typeOfExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| typeOfExpression | [ICSharpCode.Decompiler.CSharp.Syntax.TypeOfExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-TypeOfExpression 'ICSharpCode.Decompiler.CSharp.Syntax.TypeOfExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitTypeParameterDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-TypeParameterDeclaration-'></a>
+### VisitTypeParameterDeclaration(typeParameterDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| typeParameterDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.TypeParameterDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-TypeParameterDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.TypeParameterDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitTypeReferenceExpression-ICSharpCode-Decompiler-CSharp-Syntax-TypeReferenceExpression-'></a>
+### VisitTypeReferenceExpression(typeReferenceExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| typeReferenceExpression | [ICSharpCode.Decompiler.CSharp.Syntax.TypeReferenceExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-TypeReferenceExpression 'ICSharpCode.Decompiler.CSharp.Syntax.TypeReferenceExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitUnaryOperatorExpression-ICSharpCode-Decompiler-CSharp-Syntax-UnaryOperatorExpression-'></a>
+### VisitUnaryOperatorExpression(unaryOperatorExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| unaryOperatorExpression | [ICSharpCode.Decompiler.CSharp.Syntax.UnaryOperatorExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-UnaryOperatorExpression 'ICSharpCode.Decompiler.CSharp.Syntax.UnaryOperatorExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitUncheckedExpression-ICSharpCode-Decompiler-CSharp-Syntax-UncheckedExpression-'></a>
+### VisitUncheckedExpression(uncheckedExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| uncheckedExpression | [ICSharpCode.Decompiler.CSharp.Syntax.UncheckedExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-UncheckedExpression 'ICSharpCode.Decompiler.CSharp.Syntax.UncheckedExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitUncheckedStatement-ICSharpCode-Decompiler-CSharp-Syntax-UncheckedStatement-'></a>
+### VisitUncheckedStatement(uncheckedStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| uncheckedStatement | [ICSharpCode.Decompiler.CSharp.Syntax.UncheckedStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-UncheckedStatement 'ICSharpCode.Decompiler.CSharp.Syntax.UncheckedStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitUndocumentedExpression-ICSharpCode-Decompiler-CSharp-Syntax-UndocumentedExpression-'></a>
+### VisitUndocumentedExpression(undocumentedExpression) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| undocumentedExpression | [ICSharpCode.Decompiler.CSharp.Syntax.UndocumentedExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-UndocumentedExpression 'ICSharpCode.Decompiler.CSharp.Syntax.UndocumentedExpression') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitUnsafeStatement-ICSharpCode-Decompiler-CSharp-Syntax-UnsafeStatement-'></a>
+### VisitUnsafeStatement(unsafeStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| unsafeStatement | [ICSharpCode.Decompiler.CSharp.Syntax.UnsafeStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-UnsafeStatement 'ICSharpCode.Decompiler.CSharp.Syntax.UnsafeStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitUsingAliasDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-UsingAliasDeclaration-'></a>
+### VisitUsingAliasDeclaration(usingAliasDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| usingAliasDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.UsingAliasDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-UsingAliasDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.UsingAliasDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitUsingDeclaration-ICSharpCode-Decompiler-CSharp-Syntax-UsingDeclaration-'></a>
+### VisitUsingDeclaration(usingDeclaration) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| usingDeclaration | [ICSharpCode.Decompiler.CSharp.Syntax.UsingDeclaration](#T-ICSharpCode-Decompiler-CSharp-Syntax-UsingDeclaration 'ICSharpCode.Decompiler.CSharp.Syntax.UsingDeclaration') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitUsingStatement-ICSharpCode-Decompiler-CSharp-Syntax-UsingStatement-'></a>
+### VisitUsingStatement(usingStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| usingStatement | [ICSharpCode.Decompiler.CSharp.Syntax.UsingStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-UsingStatement 'ICSharpCode.Decompiler.CSharp.Syntax.UsingStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitVariableDeclarationStatement-ICSharpCode-Decompiler-CSharp-Syntax-VariableDeclarationStatement-'></a>
+### VisitVariableDeclarationStatement(variableDeclarationStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| variableDeclarationStatement | [ICSharpCode.Decompiler.CSharp.Syntax.VariableDeclarationStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-VariableDeclarationStatement 'ICSharpCode.Decompiler.CSharp.Syntax.VariableDeclarationStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitVariableInitializer-ICSharpCode-Decompiler-CSharp-Syntax-VariableInitializer-'></a>
+### VisitVariableInitializer(variableInitializer) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| variableInitializer | [ICSharpCode.Decompiler.CSharp.Syntax.VariableInitializer](#T-ICSharpCode-Decompiler-CSharp-Syntax-VariableInitializer 'ICSharpCode.Decompiler.CSharp.Syntax.VariableInitializer') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitWhileStatement-ICSharpCode-Decompiler-CSharp-Syntax-WhileStatement-'></a>
+### VisitWhileStatement(whileStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| whileStatement | [ICSharpCode.Decompiler.CSharp.Syntax.WhileStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-WhileStatement 'ICSharpCode.Decompiler.CSharp.Syntax.WhileStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitYieldBreakStatement-ICSharpCode-Decompiler-CSharp-Syntax-YieldBreakStatement-'></a>
+### VisitYieldBreakStatement(yieldBreakStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| yieldBreakStatement | [ICSharpCode.Decompiler.CSharp.Syntax.YieldBreakStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-YieldBreakStatement 'ICSharpCode.Decompiler.CSharp.Syntax.YieldBreakStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-VisitYieldReturnStatement-ICSharpCode-Decompiler-CSharp-Syntax-YieldReturnStatement-'></a>
+### VisitYieldReturnStatement(yieldReturnStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| yieldReturnStatement | [ICSharpCode.Decompiler.CSharp.Syntax.YieldReturnStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-YieldReturnStatement 'ICSharpCode.Decompiler.CSharp.Syntax.YieldReturnStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-WriteAttributes-System-Collections-Generic-IEnumerable{ICSharpCode-Decompiler-CSharp-Syntax-AttributeSection}-'></a>
+### WriteAttributes(attributes) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| attributes | [System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.AttributeSection}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.AttributeSection}') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-WriteBlock-ICSharpCode-Decompiler-CSharp-Syntax-BlockStatement-'></a>
+### WriteBlock(blockStatement) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| blockStatement | [ICSharpCode.Decompiler.CSharp.Syntax.BlockStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-BlockStatement 'ICSharpCode.Decompiler.CSharp.Syntax.BlockStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-WriteCommaSeparatedList-System-Collections-Generic-IEnumerable{ICSharpCode-Decompiler-CSharp-Syntax-AstNode}-'></a>
+### WriteCommaSeparatedList(list) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| list | [System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.AstNode}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.AstNode}') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-WriteEmbeddedStatement-ICSharpCode-Decompiler-CSharp-Syntax-Statement,ICSharpCode-Decompiler-CSharp-OutputVisitor-NewLinePlacement-'></a>
+### WriteEmbeddedStatement(embeddedStatement,nlp) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| embeddedStatement | [ICSharpCode.Decompiler.CSharp.Syntax.Statement](#T-ICSharpCode-Decompiler-CSharp-Syntax-Statement 'ICSharpCode.Decompiler.CSharp.Syntax.Statement') | item to parse |
+| nlp | [ICSharpCode.Decompiler.CSharp.OutputVisitor.NewLinePlacement](#T-ICSharpCode-Decompiler-CSharp-OutputVisitor-NewLinePlacement 'ICSharpCode.Decompiler.CSharp.OutputVisitor.NewLinePlacement') |  |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-WriteIdentifier-System-String-'></a>
+### WriteIdentifier(identifier) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| identifier | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-WriteMethodBody-ICSharpCode-Decompiler-CSharp-Syntax-BlockStatement-'></a>
+### WriteMethodBody(body) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| body | [ICSharpCode.Decompiler.CSharp.Syntax.BlockStatement](#T-ICSharpCode-Decompiler-CSharp-Syntax-BlockStatement 'ICSharpCode.Decompiler.CSharp.Syntax.BlockStatement') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-WriteModifiers-System-Collections-Generic-IEnumerable{ICSharpCode-Decompiler-CSharp-Syntax-CSharpModifierToken}-'></a>
+### WriteModifiers(modifierTokens) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| modifierTokens | [System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.CSharpModifierToken}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.CSharpModifierToken}') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-WritePrivateImplementationType-ICSharpCode-Decompiler-CSharp-Syntax-AstType-'></a>
+### WritePrivateImplementationType(privateImplementationType) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| privateImplementationType | [ICSharpCode.Decompiler.CSharp.Syntax.AstType](#T-ICSharpCode-Decompiler-CSharp-Syntax-AstType 'ICSharpCode.Decompiler.CSharp.Syntax.AstType') |  |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-WriteTypeArguments-System-Collections-Generic-IEnumerable{ICSharpCode-Decompiler-CSharp-Syntax-AstType}-'></a>
+### WriteTypeArguments(typeArguments) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| typeArguments | [System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.AstType}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.AstType}') | item to parse |
+
+<a name='M-Bb-Decompilers-AstVisitorBase-WriteTypeParameters-System-Collections-Generic-IEnumerable{ICSharpCode-Decompiler-CSharp-Syntax-TypeParameterDeclaration}-'></a>
+### WriteTypeParameters(typeParameters) `method`
+
+##### Summary
+
+Visits the children of the node.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| typeParameters | [System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.TypeParameterDeclaration}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{ICSharpCode.Decompiler.CSharp.Syntax.TypeParameterDeclaration}') | item to parse |
 
 <a name='T-ICSharpCode-Decompiler-IL-ControlFlow-AsyncAwaitDecompiler'></a>
 ## AsyncAwaitDecompiler `type`
@@ -10423,7 +12762,7 @@ The created [Activity](http://msdn.microsoft.com/query/dev14.query?appId=Dev14ID
 | parentContext | [System.Diagnostics.ActivityContext](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Diagnostics.ActivityContext 'System.Diagnostics.ActivityContext') | The parent [ActivityContext](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Diagnostics.ActivityContext 'System.Diagnostics.ActivityContext') object to initialize the created Activity object with. |
 | tags | [System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.Object}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.Object}}') | The optional tags list to initialize the created Activity object with. |
 | links | [System.Collections.Generic.IEnumerable{System.Diagnostics.ActivityLink}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.Diagnostics.ActivityLink}') | The optional [ActivityLink](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Diagnostics.ActivityLink 'System.Diagnostics.ActivityLink') list to initialize the created Activity object with. |
-| startTime | [System.DateTimeOffset](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTimeOffset 'System.DateTimeOffset') | The optional start timestamp to set on the created Activity object. |
+| startTime | [System.DateTimeOffset](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTimeOffset 'System.DateTimeOffset') | The optional start timestamps to set on the created Activity object. |
 
 ##### Exceptions
 
@@ -10478,7 +12817,7 @@ The created [Activity](http://msdn.microsoft.com/query/dev14.query?appId=Dev14ID
 | parentContext | [System.Diagnostics.ActivityContext](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Diagnostics.ActivityContext 'System.Diagnostics.ActivityContext') | The parent [ActivityContext](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Diagnostics.ActivityContext 'System.Diagnostics.ActivityContext') object to initialize the created Activity object with. |
 | tags | [System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.Object}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.Collections.Generic.KeyValuePair{System.String,System.Object}}') | The optional tags list to initialize the created Activity object with. |
 | links | [System.Collections.Generic.IEnumerable{System.Diagnostics.ActivityLink}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.Diagnostics.ActivityLink}') | The optional [ActivityLink](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Diagnostics.ActivityLink 'System.Diagnostics.ActivityLink') list to initialize the created Activity object with. |
-| startTime | [System.DateTimeOffset](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTimeOffset 'System.DateTimeOffset') | The optional start timestamp to set on the created Activity object. |
+| startTime | [System.DateTimeOffset](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTimeOffset 'System.DateTimeOffset') | The optional start timestamps to set on the created Activity object. |
 | name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The operation name of the Activity. |
 
 ##### Exceptions
@@ -10938,6 +13277,138 @@ ICSharpCode.Decompiler.CSharp.Syntax
 ##### Summary
 
 Condition ? TrueExpression : FalseExpression
+
+<a name='T-Bb-ConfigurationFolder'></a>
+## ConfigurationFolder `type`
+
+##### Namespace
+
+Bb
+
+##### Summary
+
+Represents a collection of directories used for configuration purposes.
+
+<a name='P-Bb-ConfigurationFolder-Instance'></a>
+### Instance `property`
+
+##### Summary
+
+Gets the singleton instance of the ConfigurationFolder class.
+
+##### Remarks
+
+This property ensures that only one instance of the ConfigurationFolder class is created and used throughout the application.
+
+<a name='M-Bb-ConfigurationFolder-AddDirectory-System-String-'></a>
+### AddDirectory(folder) `method`
+
+##### Summary
+
+Adds the specified directory to the collection.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| folder | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the directory to add. |
+
+<a name='M-Bb-ConfigurationFolder-AddDirectory-System-IO-DirectoryInfo-'></a>
+### AddDirectory(folder) `method`
+
+##### Summary
+
+Adds the specified directory to the collection.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| folder | [System.IO.DirectoryInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.DirectoryInfo 'System.IO.DirectoryInfo') | The directory to add. |
+
+<a name='M-Bb-ConfigurationFolder-AddDirectoryIfExists-System-String-'></a>
+### AddDirectoryIfExists(folder) `method`
+
+##### Summary
+
+Adds the specified directory to the collection if it exists.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| folder | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the directory to add. |
+
+##### Remarks
+
+This method checks if the specified directory exists and adds it to the collection if it does.
+
+<a name='M-Bb-ConfigurationFolder-AddDirectoryIfExists-System-IO-DirectoryInfo-'></a>
+### AddDirectoryIfExists(folder) `method`
+
+##### Summary
+
+Adds the specified directory to the collection if it exists.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| folder | [System.IO.DirectoryInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.DirectoryInfo 'System.IO.DirectoryInfo') | The directory to add. |
+
+##### Remarks
+
+This method checks if the specified directory exists and adds it to the collection if it does.
+
+<a name='M-Bb-ConfigurationFolder-GetPaths'></a>
+### GetPaths() `method`
+
+##### Summary
+
+Gets an array of paths for all the directories in the collection.
+
+##### Returns
+
+An array of paths for all the directories in the collection.
+
+##### Parameters
+
+This method has no parameters.
+
+<a name='T-Bb-ComponentModel-Converters-ConnexionReaderExtension'></a>
+## ConnexionReaderExtension `type`
+
+##### Namespace
+
+Bb.ComponentModel.Converters
+
+<a name='M-Bb-ComponentModel-Converters-ConnexionReaderExtension-GetKeyValues-System-String-'></a>
+### GetKeyValues(payload) `method`
+
+##### Summary
+
+Retrieves the key-value pairs from the given payload.
+
+##### Returns
+
+A dictionary containing the key-value pairs.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| payload | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The payload string. |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | Thrown when the payload is null. |
+
+##### Remarks
+
+This method parses the payload string and extracts the key-value pairs. The payload string should be in a specific format where each key-value pair is separated by a delimiter.
+The method uses the DbConnectionOptions class to parse the payload string and retrieve the key-value pairs.
 
 <a name='T-ICSharpCode-Decompiler-Semantics-ConstantResolveResult'></a>
 ## ConstantResolveResult `type`
@@ -12856,6 +15327,40 @@ Convert a string to Decimal
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | value | [System.Char](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Char 'System.Char') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDictionaryObject-System-String-'></a>
+### ToDictionaryObject(self) `method`
+
+##### Summary
+
+Convert a string to dictionary
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+
+<a name='M-Bb-Expressions-ConverterHelper-ToDictionaryString-System-String-'></a>
+### ToDictionaryString(self) `method`
+
+##### Summary
+
+Convert a string to dictionary
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
 
 <a name='M-Bb-Expressions-ConverterHelper-ToDouble-System-Char-'></a>
 ### ToDouble(value) `method`
@@ -14946,12 +17451,12 @@ This method has no parameters.
 
 Bb.Diagnostics
 
-<a name='M-Bb-Diagnostics-DiagnosticProviderExtensions-GetActivityNames-System-String-'></a>
-### GetActivityNames(name) `method`
+<a name='M-Bb-Diagnostics-DiagnosticProviderExtensions-GetTagCollection-System-ValueTuple{System-String,System-String}[]-'></a>
+### GetTagCollection(tags) `method`
 
 ##### Summary
 
-return all name of activities are loaded
+return a collection of activity tags
 
 ##### Returns
 
@@ -14961,59 +17466,7 @@ return all name of activities are loaded
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
-
-<a name='M-Bb-Diagnostics-DiagnosticProviderExtensions-GetMeterName-System-Type-'></a>
-### GetMeterName(type) `method`
-
-##### Summary
-
-return the name of the meter
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
-
-<a name='M-Bb-Diagnostics-DiagnosticProviderExtensions-GetMeterNames-System-String-'></a>
-### GetMeterNames(name) `method`
-
-##### Summary
-
-return all name of meters are loaded
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
-
-<a name='M-Bb-Diagnostics-DiagnosticProviderExtensions-GetTypes-System-String,System-Type-'></a>
-### GetTypes(name,type) `method`
-
-##### Summary
-
-Return all types that contains a static field with specified name and type
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
-| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
+| tags | [System.ValueTuple{System.String,System.String}[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ValueTuple 'System.ValueTuple{System.String,System.String}[]') | list of key values |
 
 <a name='T-ICSharpCode-Decompiler-CSharp-Syntax-DirectionExpression'></a>
 ## DirectionExpression `type`
@@ -15630,26 +18083,12 @@ Bb.ComponentModel.Loaders
 
 Load assemblies from a folder
 
-<a name='P-Bb-ComponentModel-Loaders-ExposedAssemblyRepositoryByFolder-FileFilter'></a>
-### FileFilter `property`
-
-##### Summary
-
-Filter for loading assemblies
-
 <a name='P-Bb-ComponentModel-Loaders-ExposedAssemblyRepositoryByFolder-Path'></a>
 ### Path `property`
 
 ##### Summary
 
 Folder path for loading assemblies
-
-<a name='P-Bb-ComponentModel-Loaders-ExposedAssemblyRepositoryByFolder-Recursively'></a>
-### Recursively `property`
-
-##### Summary
-
-Load assemblies recursively
 
 <a name='T-Bb-ComponentModel-Loaders-ExposedAssemblyRepositoryByName'></a>
 ## ExposedAssemblyRepositoryByName `type`
@@ -24183,105 +26622,54 @@ initialize the initializer
 
 The context of the initialization
 
-<a name='P-Bb-ComponentModel-Loaders-Initializer-Creator'></a>
-### Creator `property`
+<a name='P-Bb-ComponentModel-Loaders-Initializer-GetFolderKeys'></a>
+### GetFolderKeys `property`
 
 ##### Summary
 
-Override the default creator
+Return the list configuration folders.
 
-<a name='P-Bb-ComponentModel-Loaders-Initializer-InjectRescue'></a>
-### InjectRescue `property`
-
-##### Summary
-
-called if the system can't resolve the value
-
-<a name='P-Bb-ComponentModel-Loaders-Initializer-Last'></a>
-### Last `property`
+<a name='P-Bb-ComponentModel-Loaders-Initializer-GetKeys'></a>
+### GetKeys `property`
 
 ##### Summary
 
-return the last initializer instance
+Return the list of stored keys
 
-<a name='M-Bb-ComponentModel-Loaders-Initializer-Add-Bb-ComponentModel-Factories-Factory-'></a>
-### Add() `method`
-
-##### Summary
-
-Add a factory in the service provider
-
-##### Returns
-
-[LocalServiceProvider](#T-Bb-ComponentModel-Factories-LocalServiceProvider 'Bb.ComponentModel.Factories.LocalServiceProvider')
-
-##### Parameters
-
-This method has no parameters.
-
-<a name='M-Bb-ComponentModel-Loaders-Initializer-AddInjectionAttribute-System-Type[]-'></a>
-### AddInjectionAttribute(types) `method`
+<a name='M-Bb-ComponentModel-Loaders-Initializer-AddFolder-System-String,System-String-'></a>
+### AddFolder(folderKey,folder) `method`
 
 ##### Summary
 
-Add a type to the list of types that will be resolved by the injection attribute
+Add a folder to use for a context use by specified key
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| types | [System.Type[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type[] 'System.Type[]') |  |
+| folderKey | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | folder context key |
+| folder | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | folder path |
 
-<a name='M-Bb-ComponentModel-Loaders-Initializer-Add``1'></a>
-### Add\`\`1() `method`
-
-##### Summary
-
-Get asked service
-
-##### Returns
-
-return the service
-
-##### Parameters
-
-This method has no parameters.
-
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| T | type to append |
-
-<a name='M-Bb-ComponentModel-Loaders-Initializer-Add``1-System-Type-'></a>
-### Add\`\`1(type) `method`
+<a name='M-Bb-ComponentModel-Loaders-Initializer-AddOrReplace-System-String,System-Object-'></a>
+### AddOrReplace(key,value) `method`
 
 ##### Summary
 
-Add a factory in the service provider
-
-##### Returns
-
-[LocalServiceProvider](#T-Bb-ComponentModel-Factories-LocalServiceProvider 'Bb.ComponentModel.Factories.LocalServiceProvider')
+Add or replace value to use for initialization
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | implementation of the service |
+| key | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | key |
+| value | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | value for the key |
 
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| T | type to append for resolve |
-
-<a name='M-Bb-ComponentModel-Loaders-Initializer-CanExecuteModule-System-String-'></a>
-### CanExecuteModule(friendlyName) `method`
+<a name='M-Bb-ComponentModel-Loaders-Initializer-ContainsFolder-System-String,System-String-'></a>
+### ContainsFolder(folderKey,folder) `method`
 
 ##### Summary
 
-return true if the module must be evaluated
+Return true if the folder is already referenced
 
 ##### Returns
 
@@ -24291,7 +26679,69 @@ return true if the module must be evaluated
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| friendlyName | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+| folderKey | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | folder context key |
+| folder | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | folder path |
+
+<a name='M-Bb-ComponentModel-Loaders-Initializer-ContainsFolder-System-String-'></a>
+### ContainsFolder(folder) `method`
+
+##### Summary
+
+Return true if the folder is already referenced
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| folder | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | folder path |
+
+<a name='M-Bb-ComponentModel-Loaders-Initializer-ContainsKey-System-String-'></a>
+### ContainsKey(key) `method`
+
+##### Summary
+
+Return true if the key is referenced
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| key | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | key to evaluate |
+
+<a name='M-Bb-ComponentModel-Loaders-Initializer-DelFolder-System-String,System-String-'></a>
+### DelFolder(folderKey,folder) `method`
+
+##### Summary
+
+remove a folder to use for a context use by specified key
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| folderKey | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | folder context key |
+| folder | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | folder path |
+
+<a name='M-Bb-ComponentModel-Loaders-Initializer-DelFolder-System-String-'></a>
+### DelFolder(folder) `method`
+
+##### Summary
+
+remove a folder to use for a context use by specified key
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| folder | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | folder path |
 
 <a name='M-Bb-ComponentModel-Loaders-Initializer-GetService-System-Type-'></a>
 ### GetService(serviceType) `method`
@@ -24328,25 +26778,11 @@ Discover all initializer and execute them for initializing the application
 | args | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') | arguments to push in the initialization process |
 
 <a name='M-Bb-ComponentModel-Loaders-Initializer-Initialize-System-Action{Bb-ComponentModel-Loaders-Initializer},System-String[]-'></a>
-### Initialize(args,init) `method`
+### Initialize(init,args) `method`
 
 ##### Summary
 
 Discover all initializer and execute them for initializing the application
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| args | [System.Action{Bb.ComponentModel.Loaders.Initializer}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.ComponentModel.Loaders.Initializer}') | arguments to push in the initialization process |
-| init | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') | method to configure the process of initialization |
-
-<a name='M-Bb-ComponentModel-Loaders-Initializer-Map-Bb-ComponentModel-IInjectBuilder{Bb-ComponentModel-Loaders-Initializer}-'></a>
-### Map(instance) `method`
-
-##### Summary
-
-Map a class with the command line args and environment variables
 
 ##### Returns
 
@@ -24356,13 +26792,284 @@ Map a class with the command line args and environment variables
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| instance | [Bb.ComponentModel.IInjectBuilder{Bb.ComponentModel.Loaders.Initializer}](#T-Bb-ComponentModel-IInjectBuilder{Bb-ComponentModel-Loaders-Initializer} 'Bb.ComponentModel.IInjectBuilder{Bb.ComponentModel.Loaders.Initializer}') |  |
+| init | [System.Action{Bb.ComponentModel.Loaders.Initializer}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.ComponentModel.Loaders.Initializer}') | method to configure the process of initialization |
+| args | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') | arguments to push in the initialization process |
+
+<a name='M-Bb-ComponentModel-Loaders-Initializer-Initialize-System-Action{Bb-ComponentModel-Loaders-Initializer},System-Action{Bb-ComponentModel-Loaders-InjectionLoader{Bb-ComponentModel-Loaders-Initializer}},System-Action{Bb-ComponentModel-IInjectBuilder{Bb-ComponentModel-Loaders-Initializer}},System-String[]-'></a>
+### Initialize(args,init,initializer,onInitialization) `method`
+
+##### Summary
+
+0.
+
+Discover all initializer and execute them for initializing the application
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| args | [System.Action{Bb.ComponentModel.Loaders.Initializer}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.ComponentModel.Loaders.Initializer}') | arguments to push in the initialization process |
+| init | [System.Action{Bb.ComponentModel.Loaders.InjectionLoader{Bb.ComponentModel.Loaders.Initializer}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.ComponentModel.Loaders.InjectionLoader{Bb.ComponentModel.Loaders.Initializer}}') | method to configure the process of initialization. the parameter can be null |
+| initializer | [System.Action{Bb.ComponentModel.IInjectBuilder{Bb.ComponentModel.Loaders.Initializer}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.ComponentModel.IInjectBuilder{Bb.ComponentModel.Loaders.Initializer}}') | method to configure every InjectionLoader. the parameter can be null |
+| onInitialization | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') | method to configure every InjectionLoader. the parameter can be null |
+
+<a name='M-Bb-ComponentModel-Loaders-Initializer-RemoveKey-System-String-'></a>
+### RemoveKey(key) `method`
+
+##### Summary
+
+Return true if the key is deleted or false if the key was not found
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| key | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | key to remove |
+
+<a name='M-Bb-ComponentModel-Loaders-Initializer-TryGetFolders-System-String,System-Collections-Generic-IEnumerable{System-String}@-'></a>
+### TryGetFolders(key,value) `method`
+
+##### Summary
+
+try to get the list of folder for the specified value.
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| key | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | key |
+| value | [System.Collections.Generic.IEnumerable{System.String}@](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.String}@') | value for the key |
+
+<a name='M-Bb-ComponentModel-Loaders-Initializer-TryGetValue-System-String,System-Object@-'></a>
+### TryGetValue(key,value) `method`
+
+##### Summary
+
+try to get the value for the specified value.
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| key | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | key |
+| value | [System.Object@](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object@ 'System.Object@') | value for the key |
+
+<a name='M-Bb-ComponentModel-Loaders-Initializer-WithService-System-IServiceProvider-'></a>
+### WithService(service) `method`
+
+##### Summary
+
+Add service provider
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| service | [System.IServiceProvider](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IServiceProvider 'System.IServiceProvider') | Service provider |
+
+<a name='T-Bb-Injections-InjectValueAttributeExtensions'></a>
+## InjectValueAttributeExtensions `type`
+
+##### Namespace
+
+Bb.Injections
+
+##### Summary
+
+Provides extension methods for the [InjectValueAttribute](#T-Bb-ComponentModel-InjectValueAttribute 'Bb.ComponentModel.InjectValueAttribute') class.
+
+<a name='M-Bb-Injections-InjectValueAttributeExtensions-GetKeys``1-System-Type-'></a>
+### GetKeys\`\`1(type) `method`
+
+##### Summary
+
+Retrieves the [InjectValueAttribute](#T-Bb-ComponentModel-InjectValueAttribute 'Bb.ComponentModel.InjectValueAttribute') instances defined on the properties of the specified type.
+
+##### Returns
+
+An enumerable collection of [InjectValueAttribute](#T-Bb-ComponentModel-InjectValueAttribute 'Bb.ComponentModel.InjectValueAttribute') instances.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | The type to retrieve the attributes from. |
 
 ##### Generic Types
 
 | Name | Description |
 | ---- | ----------- |
-| T |  |
+| T | The type to retrieve the attributes from. |
+
+##### Remarks
+
+This method retrieves the [InjectValueAttribute](#T-Bb-ComponentModel-InjectValueAttribute 'Bb.ComponentModel.InjectValueAttribute') instances defined on the properties of the specified type.
+
+<a name='M-Bb-Injections-InjectValueAttributeExtensions-InjectValue``1-``0,System-Func{System-String,System-String}-'></a>
+### InjectValue\`\`1(self,valueResolver) `method`
+
+##### Summary
+
+Injects values into the properties of the specified object using the provided value resolver.
+
+##### Returns
+
+The object with the injected values.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [\`\`0](#T-``0 '``0') | The object to inject values into. |
+| valueResolver | [System.Func{System.String,System.String}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.String,System.String}') | The value resolver function used to resolve the values. |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | The type of the object to inject values into. |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | Thrown when `self` or `valueResolver` is null. |
+
+##### Remarks
+
+This method injects values into the properties of the specified object using the provided value resolver.
+The value resolver function takes a variable name as input and returns the corresponding value.
+If a property has the [InjectValueAttribute](#T-Bb-ComponentModel-InjectValueAttribute 'Bb.ComponentModel.InjectValueAttribute') applied and the value resolver returns null,
+and the attribute's Required property is true, an [ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') is thrown.
+The value returned by the value resolver is converted to the property's type using the current culture.
+
+<a name='T-Bb-ComponentModel-Loaders-InjectionLoader'></a>
+## InjectionLoader `type`
+
+##### Namespace
+
+Bb.ComponentModel.Loaders
+
+##### Summary
+
+Injection loader
+
+<a name='M-Bb-ComponentModel-Loaders-InjectionLoader-#ctor-System-String,System-IServiceProvider-'></a>
+### #ctor(context,serviceProvider) `constructor`
+
+##### Summary
+
+Initializes a new instance of the [InjectionLoader](#T-Bb-ComponentModel-Loaders-InjectionLoader 'Bb.ComponentModel.Loaders.InjectionLoader') class.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| context | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The context. |
+| serviceProvider | [System.IServiceProvider](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IServiceProvider 'System.IServiceProvider') | The service provider. |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | Thrown when the `context` is null. |
+
+##### Remarks
+
+This constructor initializes a new instance of the [InjectionLoader](#T-Bb-ComponentModel-Loaders-InjectionLoader 'Bb.ComponentModel.Loaders.InjectionLoader') class.
+
+<a name='P-Bb-ComponentModel-Loaders-InjectionLoader-Context'></a>
+### Context `property`
+
+##### Summary
+
+Gets the context used to explore the assemblies.
+
+<a name='P-Bb-ComponentModel-Loaders-InjectionLoader-Executed'></a>
+### Executed `property`
+
+##### Summary
+
+Gets the list of builder instances initialized.
+
+<a name='P-Bb-ComponentModel-Loaders-InjectionLoader-InjectValue'></a>
+### InjectValue `property`
+
+##### Summary
+
+Gets or sets the method used to resolve the value by name to inject.
+
+<a name='P-Bb-ComponentModel-Loaders-InjectionLoader-ServiceProvider'></a>
+### ServiceProvider `property`
+
+##### Summary
+
+Gets or sets the service provider.
+
+<a name='P-Bb-ComponentModel-Loaders-InjectionLoader-Types'></a>
+### Types `property`
+
+##### Summary
+
+Gets the list of types builder found.
+
+<a name='M-Bb-ComponentModel-Loaders-InjectionLoader-AddInjectionAttribute-System-Type[]-'></a>
+### AddInjectionAttribute(types) `method`
+
+##### Summary
+
+Adds the specified types as injection attributes.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| types | [System.Type[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type[] 'System.Type[]') | The types to add as injection attributes. |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | Thrown when the `types` is null. |
+
+<a name='M-Bb-ComponentModel-Loaders-InjectionLoader-CanExecuteModule-System-String-'></a>
+### CanExecuteModule(friendlyName) `method`
+
+##### Summary
+
+Determines whether the module with the specified friendly name should be executed.
+
+##### Returns
+
+`true` if the module should be executed; otherwise, `false`.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| friendlyName | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The friendly name of the module. |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | Thrown when the `friendlyName` is null. |
 
 <a name='T-Bb-ComponentModel-Loaders-InjectionLoader`1'></a>
 ## InjectionLoader\`1 `type`
@@ -24371,23 +27078,23 @@ Map a class with the command line args and environment variables
 
 Bb.ComponentModel.Loaders
 
-<a name='M-Bb-ComponentModel-Loaders-InjectionLoader`1-#ctor-System-String,System-IServiceProvider-'></a>
-### #ctor() `constructor`
+<a name='M-Bb-ComponentModel-Loaders-InjectionLoader`1-#ctor-System-String,System-IServiceProvider,System-Action{Bb-ComponentModel-Loaders-InjectionLoader{`0}}-'></a>
+### #ctor(context,serviceProvider) `constructor`
 
 ##### Summary
 
-Initializes a new instance of the [](#!-InitializationLoader<T> 'InitializationLoader<T>') class.
+Initializes a new instance of the [InjectionLoader\`1](#T-Bb-ComponentModel-Loaders-InjectionLoader`1 'Bb.ComponentModel.Loaders.InjectionLoader`1') class.
 
 ##### Parameters
 
-This constructor has no parameters.
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| context | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The context. |
+| serviceProvider | [System.IServiceProvider](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IServiceProvider 'System.IServiceProvider') | The service provider. |
 
-<a name='P-Bb-ComponentModel-Loaders-InjectionLoader`1-Executed'></a>
-### Executed `property`
+##### Remarks
 
-##### Summary
-
-List of builder instances initialized
+This constructor initializes a new instance of the [InjectionLoader\`1](#T-Bb-ComponentModel-Loaders-InjectionLoader`1 'Bb.ComponentModel.Loaders.InjectionLoader`1') class.
 
 <a name='P-Bb-ComponentModel-Loaders-InjectionLoader`1-Instances'></a>
 ### Instances `property`
@@ -24395,13 +27102,6 @@ List of builder instances initialized
 ##### Summary
 
 List of builder instances
-
-<a name='P-Bb-ComponentModel-Loaders-InjectionLoader`1-Types'></a>
-### Types `property`
-
-##### Summary
-
-List of types builder found
 
 <a name='T-ICSharpCode-Decompiler-IL-Transforms-InlineReturnTransform'></a>
 ## InlineReturnTransform `type`
@@ -24789,6 +27489,328 @@ performing system calls, writing to local variables through pointers, etc.
 
 Throwing an exception or directly writing to local variables
 is not considered a side effect, and is modeled by separate flags.
+
+<a name='T-Bb-Decompilers-InterceptorAstVisitorExtension'></a>
+## InterceptorAstVisitorExtension `type`
+
+##### Namespace
+
+Bb.Decompilers
+
+<a name='M-Bb-Decompilers-InterceptorAstVisitorExtension-AsIdentifier-ICSharpCode-Decompiler-CSharp-Syntax-Expression-'></a>
+### AsIdentifier(self) `method`
+
+##### Summary
+
+Try to cast in IdentifierExpression
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [ICSharpCode.Decompiler.CSharp.Syntax.Expression](#T-ICSharpCode-Decompiler-CSharp-Syntax-Expression 'ICSharpCode.Decompiler.CSharp.Syntax.Expression') |  |
+
+<a name='M-Bb-Decompilers-InterceptorAstVisitorExtension-Match-ICSharpCode-Decompiler-CSharp-Syntax-ObjectCreateExpression,System-Type-'></a>
+### Match(self,type) `method`
+
+##### Summary
+
+Return true if the type of the object is the same as the type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [ICSharpCode.Decompiler.CSharp.Syntax.ObjectCreateExpression](#T-ICSharpCode-Decompiler-CSharp-Syntax-ObjectCreateExpression 'ICSharpCode.Decompiler.CSharp.Syntax.ObjectCreateExpression') |  |
+| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
+
+<a name='M-Bb-Decompilers-InterceptorAstVisitorExtension-Match-ICSharpCode-Decompiler-TypeSystem-ITypeDefinition,System-Type-'></a>
+### Match(self,type) `method`
+
+##### Summary
+
+Return true if the type of the object is the same as the type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [ICSharpCode.Decompiler.TypeSystem.ITypeDefinition](#T-ICSharpCode-Decompiler-TypeSystem-ITypeDefinition 'ICSharpCode.Decompiler.TypeSystem.ITypeDefinition') |  |
+| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
+
+<a name='M-Bb-Decompilers-InterceptorAstVisitorExtension-Match-ICSharpCode-Decompiler-TypeSystem-IMethod,System-Reflection-MethodBase-'></a>
+### Match(self,method) `method`
+
+##### Summary
+
+Return true if the type of the object is the same as the type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [ICSharpCode.Decompiler.TypeSystem.IMethod](#T-ICSharpCode-Decompiler-TypeSystem-IMethod 'ICSharpCode.Decompiler.TypeSystem.IMethod') |  |
+| method | [System.Reflection.MethodBase](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.MethodBase 'System.Reflection.MethodBase') |  |
+
+<a name='M-Bb-Decompilers-InterceptorAstVisitorExtension-Match-ICSharpCode-Decompiler-TypeSystem-IType,System-Type-'></a>
+### Match(self,type) `method`
+
+##### Summary
+
+Return true if the type of the object is the same as the type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [ICSharpCode.Decompiler.TypeSystem.IType](#T-ICSharpCode-Decompiler-TypeSystem-IType 'ICSharpCode.Decompiler.TypeSystem.IType') |  |
+| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
+
+<a name='M-Bb-Decompilers-InterceptorAstVisitorExtension-OnAccessor-Bb-Decompilers-InterceptorAstVisitor,System-Action{ICSharpCode-Decompiler-CSharp-Syntax-Accessor}-'></a>
+### OnAccessor(self,action) `method`
+
+##### Summary
+
+Intercept Accessor
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [Bb.Decompilers.InterceptorAstVisitor](#T-Bb-Decompilers-InterceptorAstVisitor 'Bb.Decompilers.InterceptorAstVisitor') |  |
+| action | [System.Action{ICSharpCode.Decompiler.CSharp.Syntax.Accessor}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{ICSharpCode.Decompiler.CSharp.Syntax.Accessor}') |  |
+
+<a name='M-Bb-Decompilers-InterceptorAstVisitorExtension-OnAnonymousMethodExpression-Bb-Decompilers-InterceptorAstVisitor,System-Action{ICSharpCode-Decompiler-CSharp-Syntax-AnonymousMethodExpression}-'></a>
+### OnAnonymousMethodExpression(self,action) `method`
+
+##### Summary
+
+Intercept AnonymousMethodExpression
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [Bb.Decompilers.InterceptorAstVisitor](#T-Bb-Decompilers-InterceptorAstVisitor 'Bb.Decompilers.InterceptorAstVisitor') |  |
+| action | [System.Action{ICSharpCode.Decompiler.CSharp.Syntax.AnonymousMethodExpression}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{ICSharpCode.Decompiler.CSharp.Syntax.AnonymousMethodExpression}') |  |
+
+<a name='M-Bb-Decompilers-InterceptorAstVisitorExtension-OnAnonymousTypeCreateExpression-Bb-Decompilers-InterceptorAstVisitor,System-Action{ICSharpCode-Decompiler-CSharp-Syntax-AnonymousTypeCreateExpression}-'></a>
+### OnAnonymousTypeCreateExpression(self,action) `method`
+
+##### Summary
+
+Intercept AnonymousTypeCreateExpression
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [Bb.Decompilers.InterceptorAstVisitor](#T-Bb-Decompilers-InterceptorAstVisitor 'Bb.Decompilers.InterceptorAstVisitor') |  |
+| action | [System.Action{ICSharpCode.Decompiler.CSharp.Syntax.AnonymousTypeCreateExpression}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{ICSharpCode.Decompiler.CSharp.Syntax.AnonymousTypeCreateExpression}') |  |
+
+<a name='M-Bb-Decompilers-InterceptorAstVisitorExtension-OnArrayCreateExpression-Bb-Decompilers-InterceptorAstVisitor,System-Action{ICSharpCode-Decompiler-CSharp-Syntax-ArrayCreateExpression}-'></a>
+### OnArrayCreateExpression(self,action) `method`
+
+##### Summary
+
+Intercept ArrayCreateExpression
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [Bb.Decompilers.InterceptorAstVisitor](#T-Bb-Decompilers-InterceptorAstVisitor 'Bb.Decompilers.InterceptorAstVisitor') |  |
+| action | [System.Action{ICSharpCode.Decompiler.CSharp.Syntax.ArrayCreateExpression}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{ICSharpCode.Decompiler.CSharp.Syntax.ArrayCreateExpression}') |  |
+
+<a name='M-Bb-Decompilers-InterceptorAstVisitorExtension-OnArrayInitializerExpression-Bb-Decompilers-InterceptorAstVisitor,System-Action{ICSharpCode-Decompiler-CSharp-Syntax-ArrayInitializerExpression}-'></a>
+### OnArrayInitializerExpression(self,action) `method`
+
+##### Summary
+
+Intercept ArrayInitializerExpression
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [Bb.Decompilers.InterceptorAstVisitor](#T-Bb-Decompilers-InterceptorAstVisitor 'Bb.Decompilers.InterceptorAstVisitor') |  |
+| action | [System.Action{ICSharpCode.Decompiler.CSharp.Syntax.ArrayInitializerExpression}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{ICSharpCode.Decompiler.CSharp.Syntax.ArrayInitializerExpression}') |  |
+
+<a name='M-Bb-Decompilers-InterceptorAstVisitorExtension-Reference-ICSharpCode-Decompiler-Metadata-PEFile,System-Type-'></a>
+### Reference(self,type) `method`
+
+##### Summary
+
+return true if the file reference the assembly of the specified type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [ICSharpCode.Decompiler.Metadata.PEFile](#T-ICSharpCode-Decompiler-Metadata-PEFile 'ICSharpCode.Decompiler.Metadata.PEFile') |  |
+| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
+
+<a name='M-Bb-Decompilers-InterceptorAstVisitorExtension-ResolveSemantic-ICSharpCode-Decompiler-CSharp-Syntax-IAnnotatable-'></a>
+### ResolveSemantic(self) `method`
+
+##### Summary
+
+Try to resolve the semantic of the object
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [ICSharpCode.Decompiler.CSharp.Syntax.IAnnotatable](#T-ICSharpCode-Decompiler-CSharp-Syntax-IAnnotatable 'ICSharpCode.Decompiler.CSharp.Syntax.IAnnotatable') |  |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.NotImplementedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotImplementedException 'System.NotImplementedException') |  |
+
+<a name='M-Bb-Decompilers-InterceptorAstVisitorExtension-ResolveSemantic``1-ICSharpCode-Decompiler-CSharp-Syntax-IAnnotatable-'></a>
+### ResolveSemantic\`\`1(self) `method`
+
+##### Summary
+
+Try to resolve the semantic of the object
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [ICSharpCode.Decompiler.CSharp.Syntax.IAnnotatable](#T-ICSharpCode-Decompiler-CSharp-Syntax-IAnnotatable 'ICSharpCode.Decompiler.CSharp.Syntax.IAnnotatable') |  |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T |  |
+
+<a name='M-Bb-Decompilers-InterceptorAstVisitorExtension-Search-ICSharpCode-Decompiler-CSharp-Syntax-SyntaxTree,System-Action{Bb-Decompilers-InterceptorAstVisitor}-'></a>
+### Search(self,action) `method`
+
+##### Summary
+
+parse a syntax tree.
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [ICSharpCode.Decompiler.CSharp.Syntax.SyntaxTree](#T-ICSharpCode-Decompiler-CSharp-Syntax-SyntaxTree 'ICSharpCode.Decompiler.CSharp.Syntax.SyntaxTree') | syntax to parse |
+| action | [System.Action{Bb.Decompilers.InterceptorAstVisitor}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.Decompilers.InterceptorAstVisitor}') |  |
+
+<a name='T-Bb-InternetConnectivityChecker'></a>
+## InternetConnectivityChecker `type`
+
+##### Namespace
+
+Bb
+
+##### Summary
+
+Internet connectivity checker
+
+<a name='M-Bb-InternetConnectivityChecker-IsConnectedToInternet'></a>
+### IsConnectedToInternet() `method`
+
+##### Summary
+
+return true if connected to Internet
+
+##### Returns
+
+
+
+##### Parameters
+
+This method has no parameters.
+
+<a name='M-Bb-InternetConnectivityChecker-IsNetworkInterfaceConnected'></a>
+### IsNetworkInterfaceConnected() `method`
+
+##### Summary
+
+Return true if network interface is connected
+
+##### Returns
+
+
+
+##### Parameters
+
+This method has no parameters.
+
+<a name='M-Bb-InternetConnectivityChecker-SetMock-System-Func{System-Threading-Tasks-Task{System-Boolean}}-'></a>
+### SetMock(method) `method`
+
+##### Summary
+
+Set a mock for the method [IsConnectedToInternet](#M-Bb-InternetConnectivityChecker-IsConnectedToInternet 'Bb.InternetConnectivityChecker.IsConnectedToInternet')
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| method | [System.Func{System.Threading.Tasks.Task{System.Boolean}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.Threading.Tasks.Task{System.Boolean}}') |  |
 
 <a name='T-ICSharpCode-Decompiler-TypeSystem-InterningProvider'></a>
 ## InterningProvider `type`
@@ -27417,6 +30439,66 @@ Form of a C# literal.
 
 Bb.ComponentModel.Loaders
 
+##### Summary
+
+Initialize an instance with class that will be discovered
+
+##### Example
+
+Create a class that will be discovered
+
+```Csharp
+[ExposeClass(ConstantsCore.Initialization, ExposedType = typeof(IInjectBuilder&lt;MyClass&gt;), LifeCycle = IocScopeEnum.Transiant)]
+public class TestInitializer : IInjectBuilder&lt;MyClass&gt;
+{
+    public string FriendlyName =&gt; typeof(TestInitializer).Name;
+    public Type Type =&gt; typeof(MyClass);
+    public bool CanExecute(MyClass context) =&gt; context.CanExecuteModule(FriendlyName);
+    public bool CanExecute(object context) =&gt; CanExecute((MyClass)context);
+    public object Execute(object context) =&gt; Execute((MyClass)context);
+    public object Execute(MyClass context)
+    {
+        // execute your code here
+        return null;
+    }
+}
+```
+
+Run the initializer
+
+```Csharp
+    var context = ConstantsCore.Initialization;
+    new TestInitializer().Configure(serviceProvider, context);
+    ((IServiceProvider)provider).GetInitializedService(typeof(TestInitializer)).Initialize();
+```
+
+<a name='M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-Configure``1-``0,System-IServiceProvider,System-String,System-Action{Bb-ComponentModel-Loaders-InjectionLoader{``0}},System-Action{Bb-ComponentModel-IInjectBuilder{``0}}-'></a>
+### Configure\`\`1(self,serviceProvider,context,initializer,onInitializationAction) `method`
+
+##### Summary
+
+Initialize the specified instance with classes that will be discovered
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [\`\`0](#T-``0 '``0') | instance to initialize |
+| serviceProvider | [System.IServiceProvider](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IServiceProvider 'System.IServiceProvider') | [IServiceProvider](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IServiceProvider 'System.IServiceProvider') |
+| context | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | by default the value is "Initialization" |
+| initializer | [System.Action{Bb.ComponentModel.Loaders.InjectionLoader{\`\`0}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.ComponentModel.Loaders.InjectionLoader{``0}}') | action to execute for every loader |
+| onInitializationAction | [System.Action{Bb.ComponentModel.IInjectBuilder{\`\`0}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.ComponentModel.IInjectBuilder{``0}}') | action to initialize for every loader |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | Type of object must by resolved by discovery |
+
 <a name='M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-Execute``1-Bb-ComponentModel-Loaders-InjectionLoader{``0},``0-'></a>
 ### Execute\`\`1(self,builder) `method`
 
@@ -27447,8 +30529,8 @@ Initialize the builder with all application builder found
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') |  |
 
-<a name='M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-GetInitializedService-System-IServiceProvider,System-Type,System-String,System-Action{Bb-ComponentModel-IInjectBuilder}-'></a>
-### GetInitializedService(serviceProvider,context,initializer) `method`
+<a name='M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-GetConfiguredService``1-System-IServiceProvider,System-String,System-Action{Bb-ComponentModel-Loaders-InjectionLoader{``0}},System-Action{Bb-ComponentModel-IInjectBuilder{``0}}-'></a>
+### GetConfiguredService\`\`1(serviceProvider,context,initializer,action) `method`
 
 ##### Summary
 
@@ -27462,66 +30544,16 @@ create instance and initialize service from service provider
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| serviceProvider | [System.IServiceProvider](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IServiceProvider 'System.IServiceProvider') |  |
-| context | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
-| initializer | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
-
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| T | type of the service asked |
-
-<a name='M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-GetInitializedService``1-System-IServiceProvider,System-String,System-Action{Bb-ComponentModel-IInjectBuilder{``0}}-'></a>
-### GetInitializedService\`\`1(serviceProvider,context,initializer) `method`
-
-##### Summary
-
-create instance and initialize service from service provider
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| serviceProvider | [System.IServiceProvider](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IServiceProvider 'System.IServiceProvider') |  |
-| context | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
-| initializer | [System.Action{Bb.ComponentModel.IInjectBuilder{\`\`0}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.ComponentModel.IInjectBuilder{``0}}') |  |
-
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| T | type of the service asked |
-
-<a name='M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-Initialize``1-``0,System-IServiceProvider,System-String,System-Action{Bb-ComponentModel-IInjectBuilder{``0}}-'></a>
-### Initialize\`\`1(self,serviceProvider,context,action) `method`
-
-##### Summary
-
-Initialize the specified instance with classes that will be discovered
-
-##### Returns
-
-
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| self | [\`\`0](#T-``0 '``0') | instance to initialize |
 | serviceProvider | [System.IServiceProvider](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IServiceProvider 'System.IServiceProvider') | [IServiceProvider](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IServiceProvider 'System.IServiceProvider') |
 | context | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | by default the value is "Initialization" |
-| action | [System.Action{Bb.ComponentModel.IInjectBuilder{\`\`0}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.ComponentModel.IInjectBuilder{``0}}') | action to execute for every loader |
+| initializer | [System.Action{Bb.ComponentModel.Loaders.InjectionLoader{\`\`0}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.ComponentModel.Loaders.InjectionLoader{``0}}') | action to execute for every loader |
+| action | [System.Action{Bb.ComponentModel.IInjectBuilder{\`\`0}}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.ComponentModel.IInjectBuilder{``0}}') | action to initialize for every loader |
 
 ##### Generic Types
 
 | Name | Description |
 | ---- | ----------- |
-| T | Type of object must by resolved by discovery |
+| T | type of the service asked |
 
 <a name='M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-LoadModules``1-Bb-ComponentModel-Loaders-InjectionLoader{``0},System-Action{Bb-ComponentModel-IInjectBuilder{``0}}-'></a>
 ### LoadModules\`\`1(self) `method`
@@ -27545,6 +30577,176 @@ Load assemblies and initialize the loader
 | Name | Description |
 | ---- | ----------- |
 | T |  |
+
+<a name='M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-Map``1-Bb-ComponentModel-IInjectBuilder{``0},System-Func{System-String,System-Object},System-Func{System-ComponentModel-PropertyDescriptor,System-String,Bb-ComponentModel-IInjectBuilder{``0},System-Object},Bb-ComponentModel-Loaders-CommandLineParser-'></a>
+### Map\`\`1(instance) `method`
+
+##### Summary
+
+Map a class with the command line args and environment variables
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| instance | [Bb.ComponentModel.IInjectBuilder{\`\`0}](#T-Bb-ComponentModel-IInjectBuilder{``0} 'Bb.ComponentModel.IInjectBuilder{``0}') |  |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T |  |
+
+<a name='M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-WithArguments``1-Bb-ComponentModel-Loaders-InjectionLoader{``0},System-String[]-'></a>
+### WithArguments\`\`1(self,args) `method`
+
+##### Summary
+
+Apply argument on the loader
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [Bb.ComponentModel.Loaders.InjectionLoader{\`\`0}](#T-Bb-ComponentModel-Loaders-InjectionLoader{``0} 'Bb.ComponentModel.Loaders.InjectionLoader{``0}') |  |
+| args | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') |  |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T |  |
+
+<a name='M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-WithInjectRescue``1-Bb-ComponentModel-Loaders-InjectionLoader{``0},System-Func{System-ComponentModel-PropertyDescriptor,System-String,Bb-ComponentModel-IInjectBuilder{``0},System-Object}-'></a>
+### WithInjectRescue\`\`1(self,injectRescue) `method`
+
+##### Summary
+
+Sets the inject value rescue function.
+
+##### Returns
+
+The current instance of [InjectionLoader\`1](#T-Bb-ComponentModel-Loaders-InjectionLoader`1 'Bb.ComponentModel.Loaders.InjectionLoader`1').
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [Bb.ComponentModel.Loaders.InjectionLoader{\`\`0}](#T-Bb-ComponentModel-Loaders-InjectionLoader{``0} 'Bb.ComponentModel.Loaders.InjectionLoader{``0}') | instance to initialize |
+| injectRescue | [System.Func{System.ComponentModel.PropertyDescriptor,System.String,Bb.ComponentModel.IInjectBuilder{\`\`0},System.Object}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.ComponentModel.PropertyDescriptor,System.String,Bb.ComponentModel.IInjectBuilder{``0},System.Object}') | The inject rescue function. |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | Type of object must by resolved by discovery |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | Thrown when `injectRescue` is null. |
+
+##### Remarks
+
+This method sets the function that will be called when the system cannot resolve the value to inject.
+The function takes a [PropertyDescriptor](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.PropertyDescriptor 'System.ComponentModel.PropertyDescriptor') representing the property being injected,
+a string representing the context, and an [IInjectBuilder\`1](#T-Bb-ComponentModel-IInjectBuilder`1 'Bb.ComponentModel.IInjectBuilder`1') instance.
+It should return the value to be injected.
+
+<a name='M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-WithInjectValue``1-Bb-ComponentModel-Loaders-InjectionLoader{``0},System-Func{System-String,System-Object}-'></a>
+### WithInjectValue\`\`1(self,injectValue) `method`
+
+##### Summary
+
+Sets the inject value function.
+
+##### Returns
+
+The current instance of [InjectionLoader\`1](#T-Bb-ComponentModel-Loaders-InjectionLoader`1 'Bb.ComponentModel.Loaders.InjectionLoader`1').
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [Bb.ComponentModel.Loaders.InjectionLoader{\`\`0}](#T-Bb-ComponentModel-Loaders-InjectionLoader{``0} 'Bb.ComponentModel.Loaders.InjectionLoader{``0}') | loader to configure |
+| injectValue | [System.Func{System.String,System.Object}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.String,System.Object}') | The inject value function. |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T |  |
+
+##### Remarks
+
+This method sets the function that will be called to retrieve the value to be injected.
+The function takes a [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') representing the inject value and should return the value to be injected.
+
+<a name='M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-WithServices``1-Bb-ComponentModel-Loaders-InjectionLoader{``0},System-IServiceProvider-'></a>
+### WithServices\`\`1(self,serviceProvider) `method`
+
+##### Summary
+
+Sets the services for the injection loader.
+
+##### Returns
+
+The current instance of [InjectionLoader\`1](#T-Bb-ComponentModel-Loaders-InjectionLoader`1 'Bb.ComponentModel.Loaders.InjectionLoader`1').
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [Bb.ComponentModel.Loaders.InjectionLoader{\`\`0}](#T-Bb-ComponentModel-Loaders-InjectionLoader{``0} 'Bb.ComponentModel.Loaders.InjectionLoader{``0}') | instance to initialize |
+| serviceProvider | [System.IServiceProvider](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IServiceProvider 'System.IServiceProvider') | The service provider. |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | Type of object must by resolved by discovery |
+
+##### Remarks
+
+This method sets the `serviceProvider` for the injection loader.
+
+<a name='M-Bb-ComponentModel-Loaders-LoaderInjectionExtensions-WithServices``1-Bb-ComponentModel-Loaders-InjectionLoader{``0},System-IServiceProvider,System-Action{Bb-ComponentModel-Factories-LocalServiceProvider}-'></a>
+### WithServices\`\`1(self,serviceProvider,initializer) `method`
+
+##### Summary
+
+Sets the services for the injection loader.
+
+##### Returns
+
+The current instance of [InjectionLoader\`1](#T-Bb-ComponentModel-Loaders-InjectionLoader`1 'Bb.ComponentModel.Loaders.InjectionLoader`1').
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| self | [Bb.ComponentModel.Loaders.InjectionLoader{\`\`0}](#T-Bb-ComponentModel-Loaders-InjectionLoader{``0} 'Bb.ComponentModel.Loaders.InjectionLoader{``0}') | instance to initialize |
+| serviceProvider | [System.IServiceProvider](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IServiceProvider 'System.IServiceProvider') | The service provider. |
+| initializer | [System.Action{Bb.ComponentModel.Factories.LocalServiceProvider}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{Bb.ComponentModel.Factories.LocalServiceProvider}') | service initializer |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | Type of object must by resolved by discovery |
+
+##### Remarks
+
+This method sets the `serviceProvider` for the injection loader.
 
 <a name='T-ICSharpCode-Decompiler-IL-LocAlloc'></a>
 ## LocAlloc `type`
@@ -27710,6 +30912,97 @@ return the service
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | serviceType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | type to append |
+
+<a name='T-Bb-LockExtensions'></a>
+## LockExtensions `type`
+
+##### Namespace
+
+Bb
+
+<a name='M-Bb-LockExtensions-LockForRead-System-Threading-ReaderWriterLockSlim,System-Action-'></a>
+### LockForRead(locker,finallyBlock) `method`
+
+##### Summary
+
+Locks the ReaderWriterLockSlim object for read access.
+
+##### Returns
+
+An IDisposable object that represents the read lock.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| locker | [System.Threading.ReaderWriterLockSlim](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.ReaderWriterLockSlim 'System.Threading.ReaderWriterLockSlim') | The ReaderWriterLockSlim object to lock. |
+| finallyBlock | [System.Action](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action') | An optional action to be executed after the lock is released. |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | Thrown when the locker parameter is null. |
+
+##### Remarks
+
+This method acquires a read lock on the ReaderWriterLockSlim object, allowing multiple threads to read the protected resource simultaneously.
+
+<a name='M-Bb-LockExtensions-LockForUpgradeableRead-System-Threading-ReaderWriterLockSlim,System-Action-'></a>
+### LockForUpgradeableRead(locker,finallyBlock) `method`
+
+##### Summary
+
+Locks the ReaderWriterLockSlim object for upgradeable read access.
+
+##### Returns
+
+An IDisposable object that represents the upgradeable read lock.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| locker | [System.Threading.ReaderWriterLockSlim](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.ReaderWriterLockSlim 'System.Threading.ReaderWriterLockSlim') | The ReaderWriterLockSlim object to lock. |
+| finallyBlock | [System.Action](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action') | An optional action to be executed after the lock is released. |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | Thrown when the locker parameter is null. |
+
+##### Remarks
+
+This method acquires an upgradeable read lock on the ReaderWriterLockSlim object, allowing multiple threads to read the protected resource simultaneously or a single thread to upgrade to a write lock.
+
+<a name='M-Bb-LockExtensions-LockForWrite-System-Threading-ReaderWriterLockSlim,System-Action-'></a>
+### LockForWrite(locker,finallyBlock) `method`
+
+##### Summary
+
+Locks the ReaderWriterLockSlim object for write access.
+
+##### Returns
+
+An IDisposable object that represents the write lock.
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| locker | [System.Threading.ReaderWriterLockSlim](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.ReaderWriterLockSlim 'System.Threading.ReaderWriterLockSlim') | The ReaderWriterLockSlim object to lock. |
+| finallyBlock | [System.Action](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action') | An optional action to be executed after the lock is released. |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | Thrown when the locker parameter is null. |
+
+##### Remarks
+
+This method acquires a write lock on the ReaderWriterLockSlim object, allowing exclusive write access to the protected resource.
 
 <a name='T-ICSharpCode-Decompiler-IL-LockInstruction'></a>
 ## LockInstruction `type`
@@ -29619,12 +32912,42 @@ create a new instance of [MethodTypeConverter](#T-Bb-Converters-MethodTypeConver
 | ---- | ---- | ----------- |
 | type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | managed source type |
 
+<a name='P-Bb-Converters-MethodTypeConverter-Item-System-Type-'></a>
+### Item `property`
+
+##### Summary
+
+Get the list of conversion functions for the target type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| key | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
+
 <a name='P-Bb-Converters-MethodTypeConverter-SourceType'></a>
 ### SourceType `property`
 
 ##### Summary
 
 Managed source type
+
+<a name='M-Bb-Converters-MethodTypeConverter-Add-Bb-Converters-MethodConverter-'></a>
+### Add(newMethod) `method`
+
+##### Summary
+
+Add a conversion function
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| newMethod | [Bb.Converters.MethodConverter](#T-Bb-Converters-MethodConverter 'Bb.Converters.MethodConverter') |  |
 
 <a name='M-Bb-Converters-MethodTypeConverter-AddFunction-System-Type,System-Func{System-Object,Bb-Converters-ConverterContext,System-Object}-'></a>
 ### AddFunction(targetType,func) `method`
@@ -29672,6 +32995,24 @@ Try to get the conversion function for the target type
 | ---- | ---- | ----------- |
 | targetType | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
 | result | [System.Func{System.Object,Bb.Converters.ConverterContext,System.Object}@](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.Object,Bb.Converters.ConverterContext,System.Object}@') |  |
+
+<a name='M-Bb-Converters-MethodTypeConverter-TryGetValue-System-Type,System-Collections-Generic-List{Bb-Converters-MethodConverter}@-'></a>
+### TryGetValue(key,value) `method`
+
+##### Summary
+
+Try to get the list of conversion functions for the target type
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| key | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') |  |
+| value | [System.Collections.Generic.List{Bb.Converters.MethodConverter}@](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.List 'System.Collections.Generic.List{Bb.Converters.MethodConverter}@') |  |
 
 <a name='T-ICSharpCode-Decompiler-TypeSystem-Implementation-MinimalCorlib'></a>
 ## MinimalCorlib `type`
@@ -31193,7 +34534,7 @@ Note if the generic is different of the declaring type of the ctor do a cast and
 | T | is the type that contains the constructor with the specified arguments types |
 
 <a name='M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetActivator``1'></a>
-### GetActivator\`\`1(type,types) `method`
+### GetActivator\`\`1() `method`
 
 ##### Summary
 
@@ -31206,9 +34547,7 @@ Note if the generic is different of the declaring type of the ctor do a cast and
 
 ##### Parameters
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| type | [M:Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetActivator\`\`1](#T-M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetActivator``1 'M:Bb.ComponentModel.Factories.ObjectCreatorByIoc.GetActivator``1') | type must see from external method call |
+This method has no parameters.
 
 ##### Generic Types
 
@@ -31217,7 +34556,7 @@ Note if the generic is different of the declaring type of the ctor do a cast and
 | T | is the type that contains the constructor with the specified arguments types |
 
 <a name='M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetActivator``1-System-Type-'></a>
-### GetActivator\`\`1(type,types) `method`
+### GetActivator\`\`1(type) `method`
 
 ##### Summary
 
@@ -31241,7 +34580,7 @@ Note if the generic is different of the declaring type of the ctor do a cast and
 | T | is the type that contains the constructor with the specified arguments types |
 
 <a name='M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetActivator``1-System-Reflection-ConstructorInfo,Bb-ComponentModel-Factories-MethodDescription-'></a>
-### GetActivator\`\`1(ctor) `method`
+### GetActivator\`\`1(methodBase,description) `method`
 
 ##### Summary
 
@@ -31256,7 +34595,8 @@ Note if the generic is different of the declaring type of the ctor do a cast and
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ctor | [System.Reflection.ConstructorInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.ConstructorInfo 'System.Reflection.ConstructorInfo') | The ctor. |
+| methodBase | [System.Reflection.ConstructorInfo](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.ConstructorInfo 'System.Reflection.ConstructorInfo') | The ctor. |
+| description | [Bb.ComponentModel.Factories.MethodDescription](#T-Bb-ComponentModel-Factories-MethodDescription 'Bb.ComponentModel.Factories.MethodDescription') | description of the method |
 
 ##### Generic Types
 
@@ -31289,7 +34629,7 @@ Note if the generic is different of the declaring type of the ctor a cast is inj
 | T |  |
 
 <a name='M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-GetCallMethod``1-System-Reflection-MethodBase,Bb-ComponentModel-Factories-MethodDescription-'></a>
-### GetCallMethod\`\`1(ctor) `method`
+### GetCallMethod\`\`1(methodBase,description) `method`
 
 ##### Summary
 
@@ -31304,7 +34644,8 @@ Note if the generic is different of the declaring type of the ctor do a cast and
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ctor | [System.Reflection.MethodBase](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.MethodBase 'System.Reflection.MethodBase') | The ctor. |
+| methodBase | [System.Reflection.MethodBase](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.MethodBase 'System.Reflection.MethodBase') | The ctor. |
+| description | [Bb.ComponentModel.Factories.MethodDescription](#T-Bb-ComponentModel-Factories-MethodDescription 'Bb.ComponentModel.Factories.MethodDescription') | description of the method |
 
 ##### Generic Types
 
@@ -31313,7 +34654,7 @@ Note if the generic is different of the declaring type of the ctor do a cast and
 | T | is the type that contains the method |
 
 <a name='M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-SetInjectionAttribute-System-Type-'></a>
-### SetInjectionAttribute() `method`
+### SetInjectionAttribute(type) `method`
 
 ##### Summary
 
@@ -31321,13 +34662,9 @@ Set attribute to looking for inject instance
 
 ##### Parameters
 
-This method has no parameters.
-
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| T1 | Type of attribute to looking for |
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| type | [System.Type](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Type 'System.Type') | Type of attribute to looking for |
 
 <a name='M-Bb-ComponentModel-Factories-ObjectCreatorByIoc-SetInjectionAttribute``1'></a>
 ### SetInjectionAttribute\`\`1() `method`
@@ -31344,7 +34681,7 @@ This method has no parameters.
 
 | Name | Description |
 | ---- | ----------- |
-| T1 | Type of attribute to looking for |
+| T | Type of attribute to looking for |
 
 <a name='T-Bb-ComponentModel-Factories-ObjectCreator`1'></a>
 ## ObjectCreator\`1 `type`
@@ -31372,6 +34709,90 @@ define a factory
 | Name | Description |
 | ---- | ----------- |
 | T |  |
+
+<a name='T-Bb-ComponentModel-Factories-ObjectMapperExtension'></a>
+## ObjectMapperExtension `type`
+
+##### Namespace
+
+Bb.ComponentModel.Factories
+
+##### Summary
+
+Object mapper extension
+
+<a name='M-Bb-ComponentModel-Factories-ObjectMapperExtension-GetPropertiesToMap-System-Object-'></a>
+### GetPropertiesToMap(source) `method`
+
+##### Summary
+
+Resolve the properties to map. If your property is not in the list, you must add an attribute [InjectAttribute](#T-InjectAttribute 'InjectAttribute')
+
+##### Returns
+
+List of property with [InjectAttribute](#T-InjectAttribute 'InjectAttribute')
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| source | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | Item to evaluate |
+
+<a name='M-Bb-ComponentModel-Factories-ObjectMapperExtension-MapInjectProperties``1-``0,System-IServiceProvider,System-Func{``0,System-ComponentModel-PropertyDescriptor,System-Object}-'></a>
+### MapInjectProperties\`\`1(source,serviceProvider,lastChanceFunction) `method`
+
+##### Summary
+
+Map the method with attribute
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| source | [\`\`0](#T-``0 '``0') | source to map |
+| serviceProvider | [System.IServiceProvider](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IServiceProvider 'System.IServiceProvider') | Provider of service |
+| lastChanceFunction | [System.Func{\`\`0,System.ComponentModel.PropertyDescriptor,System.Object}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{``0,System.ComponentModel.PropertyDescriptor,System.Object}') | if the provider has not the Type, you can help to resolve |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | Type of the source to map |
+
+##### Exceptions
+
+| Name | Description |
+| ---- | ----------- |
+| [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') |  |
+
+<a name='M-Bb-ComponentModel-Factories-ObjectMapperExtension-MapProperty``1-``0,System-IServiceProvider,System-ComponentModel-PropertyDescriptor,System-Func{``0,System-ComponentModel-PropertyDescriptor,System-Object}-'></a>
+### MapProperty\`\`1(source,serviceProvider,lastChanceFunction) `method`
+
+##### Summary
+
+Map the property
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| source | [\`\`0](#T-``0 '``0') | source to map |
+| serviceProvider | [System.IServiceProvider](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IServiceProvider 'System.IServiceProvider') | Provider of service |
+| lastChanceFunction | [System.ComponentModel.PropertyDescriptor](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ComponentModel.PropertyDescriptor 'System.ComponentModel.PropertyDescriptor') | if the provider has not the Type, you can help to resolve |
+
+##### Generic Types
+
+| Name | Description |
+| ---- | ----------- |
+| T | Type of the source to map |
 
 <a name='T-ICSharpCode-Decompiler-IL-OpCode'></a>
 ## OpCode `type`
@@ -32546,6 +35967,21 @@ Every file on disk can be loaded into a standalone PEFile instance.
 
 A PEFile can be combined with its referenced assemblies/modules to form a type system,
 in that case the [MetadataModule](#T-ICSharpCode-Decompiler-TypeSystem-MetadataModule 'ICSharpCode.Decompiler.TypeSystem.MetadataModule') class is used instead.
+
+##### Example
+
+Find all method of the libraey
+
+```C#
+using (var peFile = new ICSharpCode.Decompiler.Metadata.PEFile(assemblyPath))
+{
+    var metadata = peFile.Metadata;
+    foreach (var handle in metadata.MethodDefinitions)
+    {
+        var m = peFile.Module.GetDefinition((MethodDefinitionHandle)handle);
+    }
+}
+```
 
 ##### Remarks
 
@@ -38149,7 +41585,7 @@ Add a new directory for search types
 | configuration | [System.IO.DirectoryInfo[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.DirectoryInfo[] 'System.IO.DirectoryInfo[]') |  |
 
 <a name='M-Bb-ComponentModel-TypeDiscovery-Collect-System-Func{System-Type,System-Boolean},System-Reflection-Assembly[]-'></a>
-### Collect(assemblies) `method`
+### Collect(typeFilter,assemblies) `method`
 
 ##### Summary
 
@@ -38159,7 +41595,8 @@ Registers the specified assemblies.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| assemblies | [System.Func{System.Type,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.Type,System.Boolean}') | The assemblies. |
+| typeFilter | [System.Func{System.Type,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.Type,System.Boolean}') | filter to apply on the type to validate. |
+| assemblies | [System.Reflection.Assembly[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.Assembly[] 'System.Reflection.Assembly[]') | The assemblies. |
 
 <a name='M-Bb-ComponentModel-TypeDiscovery-CreateFromWithTypes``1-System-Type,System-Type[]-'></a>
 ### CreateFromWithTypes\`\`1(type,types) `method`
@@ -38300,8 +41737,8 @@ Gets the already assemblies loaded that match with specified namespaces.
 | ---- | ---- | ----------- |
 | namespaces | [System.Collections.Generic.IEnumerable{System.String}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.String}') | The namespaces filter. |
 
-<a name='M-Bb-ComponentModel-TypeDiscovery-GetAssembly-System-Reflection-AssemblyName,System-Boolean-'></a>
-### GetAssembly(name,AcceptAllVersion) `method`
+<a name='M-Bb-ComponentModel-TypeDiscovery-GetAssembly-System-String,System-Boolean-'></a>
+### GetAssembly(name,acceptAllVersion) `method`
 
 ##### Summary
 
@@ -38315,8 +41752,26 @@ Get assembly if already loaded
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| name | [System.Reflection.AssemblyName](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.AssemblyName 'System.Reflection.AssemblyName') |  |
-| AcceptAllVersion | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') |  |
+| name | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | assemblyName |
+| acceptAllVersion | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') |  |
+
+<a name='M-Bb-ComponentModel-TypeDiscovery-GetAssembly-System-Reflection-AssemblyName,System-Boolean-'></a>
+### GetAssembly(name,acceptAllVersion) `method`
+
+##### Summary
+
+Get assembly if already loaded
+
+##### Returns
+
+
+
+##### Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| name | [System.Reflection.AssemblyName](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.AssemblyName 'System.Reflection.AssemblyName') | assembly name |
+| acceptAllVersion | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') |  |
 
 <a name='M-Bb-ComponentModel-TypeDiscovery-GetDirectoryPathFromAssemblies'></a>
 ### GetDirectoryPathFromAssemblies() `method`
@@ -38491,7 +41946,7 @@ Return a list of type that match with the specified filter
 | typeFilter | [System.Func{System.Type,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.Type,System.Boolean}') | filter for select types |
 
 <a name='M-Bb-ComponentModel-TypeDiscovery-GetTypes-System-Reflection-Assembly,System-Func{System-Type,System-Boolean}-'></a>
-### GetTypes(ass) `method`
+### GetTypes(ass,typeFilter) `method`
 
 ##### Summary
 
@@ -38502,6 +41957,7 @@ Register all exported type in the specified assembly
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | ass | [System.Reflection.Assembly](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Reflection.Assembly 'System.Reflection.Assembly') |  |
+| typeFilter | [System.Func{System.Type,System.Boolean}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.Type,System.Boolean}') | filter to apply on the type to validate. |
 
 <a name='M-Bb-ComponentModel-TypeDiscovery-GetTypesAssignableFrom-System-Type-'></a>
 ### GetTypesAssignableFrom(typeFilter) `method`
@@ -39344,41 +42800,6 @@ The `System.Void` type.
 ##### Namespace
 
 Bb.ComponentModel
-
-<a name='P-Bb-ComponentModel-TypeMatched-Assembly'></a>
-### Assembly `property`
-
-##### Summary
-
-Gets the assembly of the type. Call the method Load for load the assembly.
-
-<a name='P-Bb-ComponentModel-TypeMatched-AssemblyIsLoaded'></a>
-### AssemblyIsLoaded `property`
-
-##### Summary
-
-Gets a value indicating whether [assembly is loaded].
-
-<a name='P-Bb-ComponentModel-TypeMatched-AssemblyLocation'></a>
-### AssemblyLocation `property`
-
-##### Summary
-
-Gets the assembly location.
-
-<a name='P-Bb-ComponentModel-TypeMatched-AssemblyName'></a>
-### AssemblyName `property`
-
-##### Summary
-
-Gets the name of the assembly.
-
-<a name='P-Bb-ComponentModel-TypeMatched-AssemblyVersion'></a>
-### AssemblyVersion `property`
-
-##### Summary
-
-Gets the assembly version.
 
 <a name='P-Bb-ComponentModel-TypeMatched-DeclaringTypeFullName'></a>
 ### DeclaringTypeFullName `property`
